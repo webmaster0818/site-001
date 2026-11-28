@@ -234,6 +234,51 @@ export default async function ReviewDetailPage({ params }: { params: Promise<{ s
         </section>
       )}
 
+      {/* 追加の表（各社の公式値のみ） */}
+      {(p.extraTables ?? []).map((t) => (
+        <section key={t.heading} className="py-12 md:py-16 bg-white">
+          <div className="container mx-auto px-4 max-w-5xl">
+            <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-2">{t.heading}</h2>
+            <p className="text-sm text-gray-600 mb-6">{t.intro}</p>
+            <div className="overflow-x-auto">
+              <table className="w-full min-w-[720px] text-sm border-collapse">
+                <thead>
+                  <tr className="bg-gray-50 text-left">
+                    {t.head.map((h) => (
+                      <th key={h} className="p-3 border border-gray-200 font-bold text-gray-700">{h}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {t.rows.map((r) => (
+                    <tr key={r[0]} className={r[0].startsWith(p.name.replace(/（.*$/, "")) ? "bg-sky-50" : undefined}>
+                      {r.map((c, i) =>
+                        i === 0 ? (
+                          <th key={i} className="p-3 border border-gray-200 text-left font-bold text-gray-900 align-top">{c}</th>
+                        ) : (
+                          <td key={i} className="p-3 border border-gray-200 text-gray-800 leading-relaxed align-top">{c}</td>
+                        )
+                      )}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            {t.note && <p className="text-xs text-gray-500 mt-3">{t.note}</p>}
+            {t.links && t.links.length > 0 && (
+              <p className="text-sm text-gray-700 mt-3">
+                {t.links.filter((l) => l.href !== `/review/${p.slug}/`).map((l, i) => (
+                  <span key={l.href}>
+                    {i > 0 ? "／" : ""}
+                    <a href={l.href} className="text-sky-600 hover:underline font-bold">{l.label}</a>
+                  </span>
+                ))}
+              </p>
+            )}
+          </div>
+        </section>
+      ))}
+
       {/* 同じメニューの公式料金を他社と比べる */}
       {priceCols.length > 0 && (
         <section className="py-12 md:py-16 bg-gray-50">
