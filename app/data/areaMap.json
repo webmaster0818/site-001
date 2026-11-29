@@ -246,6 +246,38 @@
   "children": [],
   "count": 3
  },
+ "asahikawa": {
+  "slug": "asahikawa",
+  "kind": "city",
+  "label": "旭川市",
+  "pref": "北海道",
+  "prefSlug": "hokkaido",
+  "match": [
+   "旭川市"
+  ],
+  "areaTerms": [
+   "旭川市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 12
+ },
+ "hakodate": {
+  "slug": "hakodate",
+  "kind": "city",
+  "label": "函館市",
+  "pref": "北海道",
+  "prefSlug": "hokkaido",
+  "match": [
+   "函館市"
+  ],
+  "areaTerms": [
+   "函館市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 6
+ },
  "sendai": {
   "slug": "sendai",
   "kind": "city",
@@ -1032,6 +1064,10 @@
    {
     "slug": "yokosuka",
     "name": "横須賀市"
+   },
+   {
+    "slug": "chigasaki",
+    "name": "茅ヶ崎市"
    }
   ],
   "count": 241
@@ -1724,6 +1760,38 @@
   "parent": null,
   "children": [],
   "count": 8
+ },
+ "chigasaki": {
+  "slug": "chigasaki",
+  "kind": "city",
+  "label": "茅ヶ崎市",
+  "pref": "神奈川県",
+  "prefSlug": "kanagawa",
+  "match": [
+   "茅ヶ崎市"
+  ],
+  "areaTerms": [
+   "茅ヶ崎市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 5
+ },
+ "takasaki": {
+  "slug": "takasaki",
+  "kind": "city",
+  "label": "高崎市",
+  "pref": "群馬県",
+  "prefSlug": "gunma",
+  "match": [
+   "高崎市"
+  ],
+  "areaTerms": [
+   "高崎市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 13
  },
  "saitama": {
   "slug": "saitama",
@@ -2549,6 +2617,10 @@
    {
     "slug": "shizuoka-shimizu",
     "name": "静岡市清水区"
+   },
+   {
+    "slug": "hamamatsu",
+    "name": "浜松市"
    }
   ],
   "count": 100
@@ -2600,6 +2672,22 @@
   "parent": null,
   "children": [],
   "count": 7
+ },
+ "hamamatsu": {
+  "slug": "hamamatsu",
+  "kind": "city",
+  "label": "浜松市",
+  "pref": "静岡県",
+  "prefSlug": "shizuoka",
+  "match": [
+   "浜松市"
+  ],
+  "areaTerms": [
+   "浜松市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 22
  },
  "aichi": {
   "slug": "aichi",
@@ -5039,6 +5127,14 @@
    {
     "slug": "sapporo-teine",
     "name": "札幌市手稲区"
+   },
+   {
+    "slug": "asahikawa",
+    "name": "旭川市"
+   },
+   {
+    "slug": "hakodate",
+    "name": "函館市"
    }
   ],
   "count": 129
@@ -5191,7 +5287,12 @@
    "群馬県"
   ],
   "parent": null,
-  "children": [],
+  "children": [
+   {
+    "slug": "takasaki",
+    "name": "高崎市"
+   }
+  ],
   "count": 52
  },
  "toyama-ken": {

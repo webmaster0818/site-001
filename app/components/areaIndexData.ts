@@ -1,5 +1,5 @@
 // 地域索引データ（都道府県 → 市区グルーピング）
-// app/areas/ 配下の実在238ディレクトリ・public/sitemap.xml と1対1で突合済み。
+// app/areas/ 配下の実在ディレクトリ（2026-11-29 kwexp で旭川・函館・茅ヶ崎・高崎・浜松の5市を追加）・public/sitemap.xml と1対1で突合済み。
 // slugを追加・削除する場合は必ず app/areas/ の実在ディレクトリと sitemap.xml を更新すること。
 
 export type AreaLink = { slug: string; name: string };
@@ -34,6 +34,14 @@ export const AREA_INDEX: PrefGroup[] = [
           { slug: "sapporo-minami", name: "南区" },
           { slug: "sapporo-nishi", name: "西区" },
           { slug: "sapporo-teine", name: "手稲区" },
+        ],
+      },
+      {
+        city: "その他の市",
+        prefix: "",
+        areas: [
+          { slug: "asahikawa", name: "旭川市" },
+          { slug: "hakodate", name: "函館市" },
         ],
       },
     ],
@@ -164,9 +172,14 @@ export const AREA_INDEX: PrefGroup[] = [
         areas: [
           { slug: "fujisawa", name: "藤沢市" },
           { slug: "yokosuka", name: "横須賀市" },
+          { slug: "chigasaki", name: "茅ヶ崎市" },
         ],
       },
     ],
+  },
+  {
+    pref: "群馬県",
+    cities: [{ city: "", prefix: "", areas: [{ slug: "takasaki", name: "高崎市" }] }],
   },
   {
     pref: "埼玉県",
@@ -301,6 +314,11 @@ export const AREA_INDEX: PrefGroup[] = [
           { slug: "shizuoka-suruga", name: "駿河区" },
           { slug: "shizuoka-shimizu", name: "清水区" },
         ],
+      },
+      {
+        city: "その他の市",
+        prefix: "",
+        areas: [{ slug: "hamamatsu", name: "浜松市" }],
       },
     ],
   },
