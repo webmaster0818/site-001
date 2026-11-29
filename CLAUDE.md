@@ -813,7 +813,7 @@ GSC実数診断:
 - 事実は 11/30 公式のみ: 3社料金（本舗 house-cleaning/aircon/wall・kitchen/fan・kitchen/kitchen・water/bathroom・water/toilet、ダスキン sm000010/70/80/90/100、革命 /price/）全一致。ダスキン ハウスワイド＝茨城・埼玉 A／長崎・山口 B（sm000180）。掲載43店の公式店舗ページ 41 が 200
 - 公式404（冒頭の店名から外し照合表に明記・掲載から外す/301 は朝ルーチンの判断待ち）: honpo-21131 つくば谷田部インター店（新規・公式つくば市一覧 8220 に無し）・honpo-20612 新下関店（11/26 既出・公式下関市一覧 35201 に無し）
 - 公式一覧との照合: つくば 本舗8220 4一致・ダスキン3（データム学園店 1300318 は当サイト未掲載）、草加 本舗11221 7（草加新栄店 21531 は未掲載）・ダスキン1 一致、佐世保 本舗42202 2一致＋佐世保駅前店 21468 は一覧に無いが公式店舗ページ 200・活動拠点 佐世保市栄町（照合表に明記して掲載）・ダスキン1 一致、下関 本舗35201 3・ダスキン3 一致、水戸 本舗8201 3・ダスキン8 一致。革命7店は公式店舗ページの住所で確認
-- sitemap: 新規5（2026-11-30）・ibaraki/saitama/nagasaki/yamaguchi の lastmod 2026-11-30
+- sitemap: 新規5（2026-11-30）・ibaraki/saitama/nagasaki/yamaguchi の lastmod 2026-11-30。out: 3,950 HTML・precheck 全項目OK・heading-lint 要確認1（既存 provider の誤検知）。029cde11 → 本番5頁 04:14 200・h1・sitemap.xml 確認・trust-audit --dry 新規5 指摘0
 
 ### 2026-11-19 20:00 kwexp（競合 ouchipro.com・作成初日）: 「自分で掃除する」段階のガイド5本（1デプロイ）
 - 新設: /guide-detail/aircon-self-cleaning/（エアコン掃除 自分で 59,200）・aircon-water-leak/（エアコン 水漏れ 48,400）・aircon-smell/（エアコン 臭い 17,760）・washer-drain-cleaning/（洗濯機 排水口 掃除 17,760）・washer-lifespan/（洗濯機 寿命 14,480）。共通部品 app/components/DiyGuideArticle.tsx＋データ app/data/diyGuides.ts（Breadcrumb・WebPage・FAQPage）
