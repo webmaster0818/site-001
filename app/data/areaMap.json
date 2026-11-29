@@ -2366,6 +2366,10 @@
    {
     "slug": "niigata-nishikan",
     "name": "新潟市西蒲区"
+   },
+   {
+    "slug": "nagaoka",
+    "name": "長岡市"
    }
   ],
   "count": 52
@@ -2497,6 +2501,22 @@
   "parent": null,
   "children": [],
   "count": 3
+ },
+ "nagaoka": {
+  "slug": "nagaoka",
+  "kind": "city",
+  "label": "長岡市",
+  "pref": "新潟県",
+  "prefSlug": "niigata",
+  "match": [
+   "長岡市"
+  ],
+  "areaTerms": [
+   "長岡市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 7
  },
  "toyama": {
   "slug": "toyama",
@@ -3484,6 +3504,10 @@
    {
     "slug": "higashiosaka",
     "name": "東大阪市"
+   },
+   {
+    "slug": "sakai",
+    "name": "堺市"
    }
   ],
   "count": 254
@@ -3952,6 +3976,22 @@
   "children": [],
   "count": 12
  },
+ "sakai": {
+  "slug": "sakai",
+  "kind": "city",
+  "label": "堺市",
+  "pref": "大阪府",
+  "prefSlug": "osaka",
+  "match": [
+   "堺市"
+  ],
+  "areaTerms": [
+   "堺市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 25
+ },
  "hyogo": {
   "slug": "hyogo",
   "kind": "pref",
@@ -4223,6 +4263,22 @@
   "children": [],
   "count": 11
  },
+ "matsue": {
+  "slug": "matsue",
+  "kind": "city",
+  "label": "松江市",
+  "pref": "島根県",
+  "prefSlug": "shimane",
+  "match": [
+   "松江市"
+  ],
+  "areaTerms": [
+   "松江市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 7
+ },
  "okayama": {
   "slug": "okayama",
   "kind": "city",
@@ -4331,6 +4387,22 @@
   },
   "children": [],
   "count": 3
+ },
+ "kurashiki": {
+  "slug": "kurashiki",
+  "kind": "city",
+  "label": "倉敷市",
+  "pref": "岡山県",
+  "prefSlug": "okayama-ken",
+  "match": [
+   "倉敷市"
+  ],
+  "areaTerms": [
+   "倉敷市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 8
  },
  "hiroshima": {
   "slug": "hiroshima",
@@ -4648,6 +4720,10 @@
    {
     "slug": "kitakyushu-yahatanishi",
     "name": "北九州市八幡西区"
+   },
+   {
+    "slug": "kurume",
+    "name": "久留米市"
    }
   ],
   "count": 155
@@ -4871,6 +4947,22 @@
   ],
   "areaTerms": [
    "北九州市八幡西区"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 7
+ },
+ "kurume": {
+  "slug": "kurume",
+  "kind": "city",
+  "label": "久留米市",
+  "pref": "福岡県",
+  "prefSlug": "fukuoka",
+  "match": [
+   "久留米市"
+  ],
+  "areaTerms": [
+   "久留米市"
   ],
   "parent": null,
   "children": [],
@@ -5495,7 +5587,12 @@
    "島根県"
   ],
   "parent": null,
-  "children": [],
+  "children": [
+   {
+    "slug": "matsue",
+    "name": "松江市"
+   }
+  ],
   "count": 16
  },
  "okayama-ken": {
@@ -5529,6 +5626,10 @@
    {
     "slug": "okayama-minami",
     "name": "岡山市南区"
+   },
+   {
+    "slug": "kurashiki",
+    "name": "倉敷市"
    }
   ],
   "count": 40

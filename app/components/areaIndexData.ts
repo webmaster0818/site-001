@@ -1,5 +1,5 @@
 // 地域索引データ（都道府県 → 市区グルーピング）
-// app/areas/ 配下の実在ディレクトリ（2026-11-29 kwexp で旭川・函館・茅ヶ崎・高崎・浜松の5市を追加）・public/sitemap.xml と1対1で突合済み。
+// app/areas/ 配下の実在ディレクトリ（2026-11-29 kwexp で旭川・函館・茅ヶ崎・高崎・浜松、2026-11-30 深夜02時 kwexp で長岡・久留米・倉敷・堺・松江の各市を追加）・public/sitemap.xml と1対1で突合済み。
 // slugを追加・削除する場合は必ず app/areas/ の実在ディレクトリと sitemap.xml を更新すること。
 
 export type AreaLink = { slug: string; name: string };
@@ -272,6 +272,11 @@ export const AREA_INDEX: PrefGroup[] = [
           { slug: "niigata-nishikan", name: "西蒲区" },
         ],
       },
+      {
+        city: "その他の市",
+        prefix: "",
+        areas: [{ slug: "nagaoka", name: "長岡市" }],
+      },
     ],
   },
   {
@@ -429,6 +434,7 @@ export const AREA_INDEX: PrefGroup[] = [
           { slug: "takatsuki", name: "高槻市" },
           { slug: "hirakata", name: "枚方市" },
           { slug: "higashiosaka", name: "東大阪市" },
+          { slug: "sakai", name: "堺市" },
         ],
       },
     ],
@@ -472,6 +478,10 @@ export const AREA_INDEX: PrefGroup[] = [
     cities: [{ city: "", prefix: "", areas: [{ slug: "wakayama", name: "和歌山市" }] }],
   },
   {
+    pref: "島根県",
+    cities: [{ city: "", prefix: "", areas: [{ slug: "matsue", name: "松江市" }] }],
+  },
+  {
     pref: "岡山県",
     cities: [
       {
@@ -484,6 +494,11 @@ export const AREA_INDEX: PrefGroup[] = [
           { slug: "okayama-higashi", name: "東区" },
           { slug: "okayama-minami", name: "南区" },
         ],
+      },
+      {
+        city: "その他の市",
+        prefix: "",
+        areas: [{ slug: "kurashiki", name: "倉敷市" }],
       },
     ],
   },
@@ -552,6 +567,11 @@ export const AREA_INDEX: PrefGroup[] = [
           { slug: "kitakyushu-yahatahigashi", name: "八幡東区" },
           { slug: "kitakyushu-yahatanishi", name: "八幡西区" },
         ],
+      },
+      {
+        city: "その他の市",
+        prefix: "",
+        areas: [{ slug: "kurume", name: "久留米市" }],
       },
     ],
   },

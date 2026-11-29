@@ -800,6 +800,13 @@ GSC実数診断:
 - skip: 前橋＝/areas/gunma/・宇都宮＝/areas/tochigi/・盛岡＝/areas/iwate/ の冒頭で県庁所在市の店と料金を答え済み（GSC もそのページに表示）
 - sitemap: 新規5（2026-11-29）・hokkaido/gunma/kanagawa/shizuoka の lastmod 2026-11-29。out: 3,940 HTML・precheck 全項目OK・heading-lint 要確認1（既存 provider の誤検知）
 
+### 2026-11-30 深夜02時 kwexp（競合 osouji.support・エリア語の2回目）: ページの無かった5市の市ページ（1デプロイ）
+- 新設（11/29 の CityAreaPage.tsx と同じ型）: /areas/nagaoka/（ハウスクリーニング 長岡 88）・kurume/（久留米 88）・kurashiki/（倉敷 88）・sakai/（エアコンクリーニング 堺 72＝AirconPriceAnswer）・matsue/（松江 72）
+- areaIndexData.ts に新潟「その他の市」長岡・大阪「その他の市」に堺・岡山「その他の市」倉敷・島根県（松江＝AREA_INDEX に島根県を新設）・福岡「その他の市」久留米 → gen-area-map.py（entries 284・dirs 248）
+- 事実は 11/30 公式のみ: 3社料金（本舗 aircon/wall・kitchen・bathroom・toilet・fan、ダスキン sm000010/70/80/90/100/180、革命 /price/）全一致。ダスキン ハウスワイドは新潟・福岡・岡山・島根 B／大阪 A（sm000180 の地域区分）。掲載53店の公式店舗ページ 52 が 200、honpo-21253 堺鉄砲町店のみ 404＋公式の堺区一覧（27141）に無し → 高崎片岡店と同じ扱い（冒頭の店名から外し照合表に明記・掲載から外す/301 は朝ルーチンの判断待ち）
+- 公式一覧との照合: 長岡 本舗15202 6店（長岡押切店 21533 は当サイト未掲載）・ダスキン2 一致、久留米 本舗40203 4・ダスキン2 一致、倉敷 本舗33202 4・ダスキン3 一致、松江 本舗32201 3・ダスキン3 一致、堺 本舗 27141〜27147 計12（美原区0）・ダスキン sakai_sakai/naka/nishi/kita/mihara 計9 一致（東区・南区は公式ページなし＝404）。革命6店は公式店舗ページの住所で確認
+- sitemap: 新規5（2026-11-30）・niigata/fukuoka/okayama-ken/osaka/shimane の lastmod 2026-11-30。out: 3,945 HTML・precheck 全項目OK・heading-lint 要確認1（既存 provider の誤検知）・新規5頁 copy-audit NG 語 0
+
 ### 2026-11-19 20:00 kwexp（競合 ouchipro.com・作成初日）: 「自分で掃除する」段階のガイド5本（1デプロイ）
 - 新設: /guide-detail/aircon-self-cleaning/（エアコン掃除 自分で 59,200）・aircon-water-leak/（エアコン 水漏れ 48,400）・aircon-smell/（エアコン 臭い 17,760）・washer-drain-cleaning/（洗濯機 排水口 掃除 17,760）・washer-lifespan/（洗濯機 寿命 14,480）。共通部品 app/components/DiyGuideArticle.tsx＋データ app/data/diyGuides.ts（Breadcrumb・WebPage・FAQPage）
 - 事実は公式のみ（11/19 確認）: 日立 kadenfan FAQ・ダイキン CLUB DAIKIN/大切なお知らせ（FNシリーズ水漏れ無償修理 2025-11-28）・シャープ コールセンターからのアドバイス・NITE 2020-06-25（内部洗浄の火災20件）・内閣府 消費動向調査 2026年3月（洗濯機 10.1年・時系列22回を当サイトで抜粋）・東芝/シャープ 部品保有期間6年・SANEI 排水トラップ取説。各ページに「業者に依頼する目安」と業者公式料金（本舗 エアコン14,300/完全分解+8,800・洗濯機 縦12,100/ドラム18,700/洗濯パン+2,200、ダスキン エアコン15,400/26,400・洗濯機15,400/22,000、革命 9,980/18,700）
