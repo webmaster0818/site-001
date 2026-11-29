@@ -1777,6 +1777,38 @@
   "children": [],
   "count": 5
  },
+ "mito": {
+  "slug": "mito",
+  "kind": "city",
+  "label": "水戸市",
+  "pref": "茨城県",
+  "prefSlug": "ibaraki",
+  "match": [
+   "水戸市"
+  ],
+  "areaTerms": [
+   "水戸市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 14
+ },
+ "tsukuba": {
+  "slug": "tsukuba",
+  "kind": "city",
+  "label": "つくば市",
+  "pref": "茨城県",
+  "prefSlug": "ibaraki",
+  "match": [
+   "つくば市"
+  ],
+  "areaTerms": [
+   "つくば市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 9
+ },
  "takasaki": {
   "slug": "takasaki",
   "kind": "city",
@@ -1860,6 +1892,10 @@
    {
     "slug": "koshigaya",
     "name": "越谷市"
+   },
+   {
+    "slug": "soka",
+    "name": "草加市"
    }
   ],
   "count": 201
@@ -2087,6 +2123,22 @@
   "parent": null,
   "children": [],
   "count": 12
+ },
+ "soka": {
+  "slug": "soka",
+  "kind": "city",
+  "label": "草加市",
+  "pref": "埼玉県",
+  "prefSlug": "saitama",
+  "match": [
+   "草加市"
+  ],
+  "areaTerms": [
+   "草加市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 9
  },
  "chiba": {
   "slug": "chiba",
@@ -4605,6 +4657,22 @@
   "children": [],
   "count": 3
  },
+ "shimonoseki": {
+  "slug": "shimonoseki",
+  "kind": "city",
+  "label": "下関市",
+  "pref": "山口県",
+  "prefSlug": "yamaguchi",
+  "match": [
+   "下関市"
+  ],
+  "areaTerms": [
+   "下関市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 7
+ },
  "takamatsu": {
   "slug": "takamatsu",
   "kind": "city",
@@ -4967,6 +5035,22 @@
   "parent": null,
   "children": [],
   "count": 7
+ },
+ "sasebo": {
+  "slug": "sasebo",
+  "kind": "city",
+  "label": "佐世保市",
+  "pref": "長崎県",
+  "prefSlug": "nagasaki",
+  "match": [
+   "佐世保市"
+  ],
+  "areaTerms": [
+   "佐世保市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 4
  },
  "kumamoto": {
   "slug": "kumamoto",
@@ -5351,7 +5435,16 @@
    "茨城県"
   ],
   "parent": null,
-  "children": [],
+  "children": [
+   {
+    "slug": "mito",
+    "name": "水戸市"
+   },
+   {
+    "slug": "tsukuba",
+    "name": "つくば市"
+   }
+  ],
   "count": 84
  },
  "tochigi": {
@@ -5696,7 +5789,12 @@
    "山口県"
   ],
   "parent": null,
-  "children": [],
+  "children": [
+   {
+    "slug": "shimonoseki",
+    "name": "下関市"
+   }
+  ],
   "count": 31
  },
  "tokushima": {
@@ -5795,7 +5893,12 @@
    "長崎県"
   ],
   "parent": null,
-  "children": [],
+  "children": [
+   {
+    "slug": "sasebo",
+    "name": "佐世保市"
+   }
+  ],
   "count": 22
  },
  "kumamoto-ken": {

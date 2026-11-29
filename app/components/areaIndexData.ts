@@ -1,5 +1,5 @@
 // 地域索引データ（都道府県 → 市区グルーピング）
-// app/areas/ 配下の実在ディレクトリ（2026-11-29 kwexp で旭川・函館・茅ヶ崎・高崎・浜松、2026-11-30 深夜02時 kwexp で長岡・久留米・倉敷・堺・松江の各市を追加）・public/sitemap.xml と1対1で突合済み。
+// app/areas/ 配下の実在ディレクトリ（2026-11-29 kwexp で旭川・函館・茅ヶ崎・高崎・浜松、2026-11-30 深夜02時 kwexp で長岡・久留米・倉敷・堺・松江、同 深夜04時 kwexp でつくば・草加・佐世保・下関・水戸の各市を追加）・public/sitemap.xml と1対1で突合済み。
 // slugを追加・削除する場合は必ず app/areas/ の実在ディレクトリと sitemap.xml を更新すること。
 
 export type AreaLink = { slug: string; name: string };
@@ -178,6 +178,10 @@ export const AREA_INDEX: PrefGroup[] = [
     ],
   },
   {
+    pref: "茨城県",
+    cities: [{ city: "", prefix: "", areas: [{ slug: "mito", name: "水戸市" }, { slug: "tsukuba", name: "つくば市" }] }],
+  },
+  {
     pref: "群馬県",
     cities: [{ city: "", prefix: "", areas: [{ slug: "takasaki", name: "高崎市" }] }],
   },
@@ -213,6 +217,7 @@ export const AREA_INDEX: PrefGroup[] = [
           { slug: "kawagoe", name: "川越市" },
           { slug: "tokorozawa", name: "所沢市" },
           { slug: "koshigaya", name: "越谷市" },
+          { slug: "soka", name: "草加市" },
         ],
       },
     ],
@@ -523,6 +528,10 @@ export const AREA_INDEX: PrefGroup[] = [
     ],
   },
   {
+    pref: "山口県",
+    cities: [{ city: "", prefix: "", areas: [{ slug: "shimonoseki", name: "下関市" }] }],
+  },
+  {
     pref: "香川県",
     cities: [{ city: "", prefix: "", areas: [{ slug: "takamatsu", name: "高松市" }] }],
   },
@@ -574,6 +583,10 @@ export const AREA_INDEX: PrefGroup[] = [
         areas: [{ slug: "kurume", name: "久留米市" }],
       },
     ],
+  },
+  {
+    pref: "長崎県",
+    cities: [{ city: "", prefix: "", areas: [{ slug: "sasebo", name: "佐世保市" }] }],
   },
   {
     pref: "熊本県",
