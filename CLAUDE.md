@@ -831,6 +831,14 @@ GSC実数診断:
 - 公式一覧との照合（全て一致・当サイト未掲載の店なし・公式404 0）: いわき 本舗7204 6・ダスキン2、岡崎 本舗23202 5・ダスキン4、八戸 本舗2203 3・ダスキン3、寝屋川 本舗27215 2・ダスキン1（革命の市内店なし＝照合表に革命行なし）、加古川 本舗28210 4・ダスキン1。掲載40店の公式店舗ページ 40 が 200・革命9店は公式店舗ページの住所で確認
 - sitemap: 新規5（2026-12-01）・areas/fukushima/aichi/aomori/osaka/hyogo の lastmod 2026-12-01（3,945 URL）。out: 3,957 HTML・precheck 全項目OK。b7b8b1ff → 本番5頁 02:13 200・h1・sitemap.xml 確認・trust-audit --dry 指摘0・新規5頁 NG 語 0
 
+### 2026-12-01 深夜04時 kwexp（競合 osouji.support・エリア語の6回目）: ページの無かった4市の市ページ（1デプロイ）
+- 新設（CityAreaPage.tsx の同じ型・全て house）: /areas/chofu/（ハウスクリーニング 調布 32＝東京都調布市）・ibaraki-shi/（茨木 24＝大阪府茨木市。/areas/ibaraki/ は茨城県のため slug を ibaraki-shi に）・kure/（呉 16）・kasugai/（春日井 16）。生成は /tmp の使い捨てスクリプト（02時の回の gen.py を流用）
+- areaIndexData.ts に東京都「市部」調布・大阪「その他の市」茨木・広島県「その他の市」（呉＝新設）・愛知「その他の市」春日井 → gen-area-map.py（entries 303・dirs 267）。/areas/・tokyo/osaka/aichi/hiroshima-ken からの被リンクを out で確認
+- 事実は 12/1 04時台の公式のみ: 3社料金（本舗 aircon/wall・kitchen/fan・kitchen/kitchen・water/bathroom・water/toilet、ダスキン sm000010/70/80/90/100、革命 /price/）全一致。ダスキン ハウスワイド＝東京 S／大阪・愛知 A／広島 B（sm000180）
+- 公式一覧との照合（掲載29店の公式店舗ページ 29 が 200・公式404 0）: 調布 本舗13208 4・ダスキン3 一致・革命 調布多摩川店（公式東京都一覧の調布市1店と一致）、茨木 本舗27211 4・ダスキン6 一致・革命 茨木彩都店は掲載／公式大阪府一覧の茨木駅前店（/ibaraki_ekimae/・西駅前町）は当サイト未掲載＝照合表に明記、呉 本舗34202 2 一致・ダスキンは /store/hiroshima/kure/ 404＝公式広島県一覧に呉市なし・革命の広島県一覧にも呉市なし（冒頭に明記）、春日井 本舗23206 5・ダスキン5 一致（革命の愛知県一覧に春日井市なし）
+- 朝に確認（任意）: 革命 茨木駅前店を providers.json に追加するか
+- sitemap: 新規4（2026-12-01）・areas/tokyo/hiroshima-ken の lastmod 2026-12-01（3,949 URL）。out: 3,958頁・precheck 全項目OK。918cb577 → 本番4頁 04:12 200・h1・sitemap.xml 確認・trust-audit --dry 通知0・新規4頁 NG 語 0。queue 空欄 0
+
 ### 2026-11-19 20:00 kwexp（競合 ouchipro.com・作成初日）: 「自分で掃除する」段階のガイド5本（1デプロイ）
 - 新設: /guide-detail/aircon-self-cleaning/（エアコン掃除 自分で 59,200）・aircon-water-leak/（エアコン 水漏れ 48,400）・aircon-smell/（エアコン 臭い 17,760）・washer-drain-cleaning/（洗濯機 排水口 掃除 17,760）・washer-lifespan/（洗濯機 寿命 14,480）。共通部品 app/components/DiyGuideArticle.tsx＋データ app/data/diyGuides.ts（Breadcrumb・WebPage・FAQPage）
 - 事実は公式のみ（11/19 確認）: 日立 kadenfan FAQ・ダイキン CLUB DAIKIN/大切なお知らせ（FNシリーズ水漏れ無償修理 2025-11-28）・シャープ コールセンターからのアドバイス・NITE 2020-06-25（内部洗浄の火災20件）・内閣府 消費動向調査 2026年3月（洗濯機 10.1年・時系列22回を当サイトで抜粋）・東芝/シャープ 部品保有期間6年・SANEI 排水トラップ取説。各ページに「業者に依頼する目安」と業者公式料金（本舗 エアコン14,300/完全分解+8,800・洗濯機 縦12,100/ドラム18,700/洗濯パン+2,200、ダスキン エアコン15,400/26,400・洗濯機15,400/22,000、革命 9,980/18,700）
