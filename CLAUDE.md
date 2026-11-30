@@ -824,6 +824,13 @@ GSC実数診断:
 - skip: 福山＝/areas/hiroshima-ken/ の冒頭で福山市9店と料金を答え済み（前橋・宇都宮と同じ扱い）／府中＝東京都府中市か広島県府中市か判断が要る（要確認）
 - sitemap: 新規5（2026-11-30）・hyogo/mie/aichi/kanagawa/fukushima の lastmod 2026-11-30（3,940 URL）。out: 3,952 HTML・precheck 全項目OK・heading-lint 要確認1（既存 provider の誤検知）。5474b407 → 本番5頁 20:10 200・h1・sitemap.xml 確認・trust-audit --dry 新規5 指摘0・copy-audit NG 0
 
+### 2026-12-01 深夜02時 kwexp（競合 osouji.support・エリア語の5回目）: ページの無かった5市の市ページ（1デプロイ）
+- 新設（CityAreaPage.tsx の同じ型・全て house）: /areas/iwaki/（ハウスクリーニング いわき 56）・okazaki/（岡崎 56）・hachinohe/（八戸 40）・neyagawa/（寝屋川 40）・kakogawa/（加古川 40）。生成は /tmp の使い捨てスクリプト（providers.json の住所で市内の店を抽出）
+- areaIndexData.ts に福島県 いわき・愛知「その他の市」岡崎・青森県（八戸＝新設）・大阪「その他の市」寝屋川・兵庫「その他の市」加古川 → gen-area-map.py（entries 299・dirs 263）
+- 事実は 12/1 02時台の公式のみ: 3社料金（本舗 aircon/wall・kitchen/fan・kitchen/kitchen・water/bathroom・water/toilet、ダスキン sm000010/70/80/90/100、革命 /price/）全一致。ダスキン ハウスワイド＝福島・青森 B／愛知・大阪・兵庫 A（sm000180）
+- 公式一覧との照合（全て一致・当サイト未掲載の店なし・公式404 0）: いわき 本舗7204 6・ダスキン2、岡崎 本舗23202 5・ダスキン4、八戸 本舗2203 3・ダスキン3、寝屋川 本舗27215 2・ダスキン1（革命の市内店なし＝照合表に革命行なし）、加古川 本舗28210 4・ダスキン1。掲載40店の公式店舗ページ 40 が 200・革命9店は公式店舗ページの住所で確認
+- sitemap: 新規5（2026-12-01）・areas/fukushima/aichi/aomori/osaka/hyogo の lastmod 2026-12-01（3,945 URL）。out: 3,957 HTML・precheck 全項目OK。b7b8b1ff → 本番5頁 02:13 200・h1・sitemap.xml 確認・trust-audit --dry 指摘0・新規5頁 NG 語 0
+
 ### 2026-11-19 20:00 kwexp（競合 ouchipro.com・作成初日）: 「自分で掃除する」段階のガイド5本（1デプロイ）
 - 新設: /guide-detail/aircon-self-cleaning/（エアコン掃除 自分で 59,200）・aircon-water-leak/（エアコン 水漏れ 48,400）・aircon-smell/（エアコン 臭い 17,760）・washer-drain-cleaning/（洗濯機 排水口 掃除 17,760）・washer-lifespan/（洗濯機 寿命 14,480）。共通部品 app/components/DiyGuideArticle.tsx＋データ app/data/diyGuides.ts（Breadcrumb・WebPage・FAQPage）
 - 事実は公式のみ（11/19 確認）: 日立 kadenfan FAQ・ダイキン CLUB DAIKIN/大切なお知らせ（FNシリーズ水漏れ無償修理 2025-11-28）・シャープ コールセンターからのアドバイス・NITE 2020-06-25（内部洗浄の火災20件）・内閣府 消費動向調査 2026年3月（洗濯機 10.1年・時系列22回を当サイトで抜粋）・東芝/シャープ 部品保有期間6年・SANEI 排水トラップ取説。各ページに「業者に依頼する目安」と業者公式料金（本舗 エアコン14,300/完全分解+8,800・洗濯機 縦12,100/ドラム18,700/洗濯パン+2,200、ダスキン エアコン15,400/26,400・洗濯機15,400/22,000、革命 9,980/18,700）
