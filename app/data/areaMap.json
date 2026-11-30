@@ -410,6 +410,22 @@
   "children": [],
   "count": 8
  },
+ "koriyama": {
+  "slug": "koriyama",
+  "kind": "city",
+  "label": "郡山市",
+  "pref": "福島県",
+  "prefSlug": "fukushima",
+  "match": [
+   "郡山市"
+  ],
+  "areaTerms": [
+   "郡山市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 16
+ },
  "tokyo": {
   "slug": "tokyo",
   "kind": "pref",
@@ -1068,6 +1084,10 @@
    {
     "slug": "chigasaki",
     "name": "茅ヶ崎市"
+   },
+   {
+    "slug": "hiratsuka",
+    "name": "平塚市"
    }
   ],
   "count": 241
@@ -1776,6 +1796,22 @@
   "parent": null,
   "children": [],
   "count": 5
+ },
+ "hiratsuka": {
+  "slug": "hiratsuka",
+  "kind": "city",
+  "label": "平塚市",
+  "pref": "神奈川県",
+  "prefSlug": "kanagawa",
+  "match": [
+   "平塚市"
+  ],
+  "areaTerms": [
+   "平塚市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 9
  },
  "mito": {
   "slug": "mito",
@@ -2836,6 +2872,10 @@
    {
     "slug": "nagoya-tempaku",
     "name": "名古屋市天白区"
+   },
+   {
+    "slug": "toyohashi",
+    "name": "豊橋市"
    }
   ],
   "count": 201
@@ -3095,6 +3135,38 @@
   "parent": null,
   "children": [],
   "count": 6
+ },
+ "toyohashi": {
+  "slug": "toyohashi",
+  "kind": "city",
+  "label": "豊橋市",
+  "pref": "愛知県",
+  "prefSlug": "aichi",
+  "match": [
+   "豊橋市"
+  ],
+  "areaTerms": [
+   "豊橋市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 6
+ },
+ "yokkaichi": {
+  "slug": "yokkaichi",
+  "kind": "city",
+  "label": "四日市市",
+  "pref": "三重県",
+  "prefSlug": "mie",
+  "match": [
+   "四日市市"
+  ],
+  "areaTerms": [
+   "四日市市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 9
  },
  "kyoto": {
   "slug": "kyoto",
@@ -4103,6 +4175,10 @@
    {
     "slug": "amagasaki",
     "name": "尼崎市"
+   },
+   {
+    "slug": "akashi",
+    "name": "明石市"
    }
   ],
   "count": 143
@@ -4298,6 +4374,22 @@
   "parent": null,
   "children": [],
   "count": 16
+ },
+ "akashi": {
+  "slug": "akashi",
+  "kind": "city",
+  "label": "明石市",
+  "pref": "兵庫県",
+  "prefSlug": "hyogo",
+  "match": [
+   "明石市"
+  ],
+  "areaTerms": [
+   "明石市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 7
  },
  "wakayama": {
   "slug": "wakayama",
@@ -5421,7 +5513,12 @@
    "福島県"
   ],
   "parent": null,
-  "children": [],
+  "children": [
+   {
+    "slug": "koriyama",
+    "name": "郡山市"
+   }
+  ],
   "count": 58
  },
  "ibaraki": {
@@ -5605,7 +5702,12 @@
    "三重県"
   ],
   "parent": null,
-  "children": [],
+  "children": [
+   {
+    "slug": "yokkaichi",
+    "name": "四日市市"
+   }
+  ],
   "count": 45
  },
  "shiga": {
