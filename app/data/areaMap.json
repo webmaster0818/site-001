@@ -569,6 +569,10 @@
    {
     "slug": "machida",
     "name": "町田市"
+   },
+   {
+    "slug": "chofu",
+    "name": "調布市"
    }
   ],
   "count": 534
@@ -972,6 +976,22 @@
   "parent": null,
   "children": [],
   "count": 15
+ },
+ "chofu": {
+  "slug": "chofu",
+  "kind": "city",
+  "label": "調布市",
+  "pref": "東京都",
+  "prefSlug": "tokyo",
+  "match": [
+   "調布市"
+  ],
+  "areaTerms": [
+   "調布市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 8
  },
  "kanagawa": {
   "slug": "kanagawa",
@@ -2912,6 +2932,10 @@
    {
     "slug": "okazaki",
     "name": "岡崎市"
+   },
+   {
+    "slug": "kasugai",
+    "name": "春日井市"
    }
   ],
   "count": 201
@@ -3203,6 +3227,22 @@
   "parent": null,
   "children": [],
   "count": 11
+ },
+ "kasugai": {
+  "slug": "kasugai",
+  "kind": "city",
+  "label": "春日井市",
+  "pref": "愛知県",
+  "prefSlug": "aichi",
+  "match": [
+   "春日井市"
+  ],
+  "areaTerms": [
+   "春日井市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 10
  },
  "yokkaichi": {
   "slug": "yokkaichi",
@@ -3688,6 +3728,10 @@
    {
     "slug": "neyagawa",
     "name": "寝屋川市"
+   },
+   {
+    "slug": "ibaraki-shi",
+    "name": "茨木市"
    }
   ],
   "count": 254
@@ -4187,6 +4231,22 @@
   "parent": null,
   "children": [],
   "count": 3
+ },
+ "ibaraki-shi": {
+  "slug": "ibaraki-shi",
+  "kind": "city",
+  "label": "茨木市",
+  "pref": "大阪府",
+  "prefSlug": "osaka",
+  "match": [
+   "茨木市"
+  ],
+  "areaTerms": [
+   "茨木市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 11
  },
  "hyogo": {
   "slug": "hyogo",
@@ -4840,6 +4900,22 @@
   },
   "children": [],
   "count": 3
+ },
+ "kure": {
+  "slug": "kure",
+  "kind": "city",
+  "label": "呉市",
+  "pref": "広島県",
+  "prefSlug": "hiroshima-ken",
+  "match": [
+   "呉市"
+  ],
+  "areaTerms": [
+   "呉市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 2
  },
  "shimonoseki": {
   "slug": "shimonoseki",
@@ -5977,6 +6053,10 @@
    {
     "slug": "hiroshima-saeki",
     "name": "広島市佐伯区"
+   },
+   {
+    "slug": "kure",
+    "name": "呉市"
    }
   ],
   "count": 55

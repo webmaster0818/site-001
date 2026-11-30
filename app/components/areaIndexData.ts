@@ -1,5 +1,5 @@
 // 地域索引データ（都道府県 → 市区グルーピング）
-// app/areas/ 配下の実在ディレクトリ（2026-11-29 kwexp で旭川・函館・茅ヶ崎・高崎・浜松、2026-11-30 深夜02時 kwexp で長岡・久留米・倉敷・堺・松江、同 深夜04時 kwexp でつくば・草加・佐世保・下関・水戸、同 20時 kwexp で明石・四日市・豊橋・平塚・郡山、2026-12-01 深夜02時 kwexp でいわき・岡崎・八戸・寝屋川・加古川の各市を追加）・public/sitemap.xml と1対1で突合済み。
+// app/areas/ 配下の実在ディレクトリ（2026-11-29 kwexp で旭川・函館・茅ヶ崎・高崎・浜松、2026-11-30 深夜02時 kwexp で長岡・久留米・倉敷・堺・松江、同 深夜04時 kwexp でつくば・草加・佐世保・下関・水戸、同 20時 kwexp で明石・四日市・豊橋・平塚・郡山、2026-12-01 深夜02時 kwexp でいわき・岡崎・八戸・寝屋川・加古川、同 深夜04時 kwexp で調布・茨木・呉・春日井の各市を追加）・public/sitemap.xml と1対1で突合済み。
 // slugを追加・削除する場合は必ず app/areas/ の実在ディレクトリと sitemap.xml を更新すること。
 
 export type AreaLink = { slug: string; name: string };
@@ -114,6 +114,7 @@ export const AREA_INDEX: PrefGroup[] = [
         areas: [
           { slug: "hachioji", name: "八王子市" },
           { slug: "machida", name: "町田市" },
+          { slug: "chofu", name: "調布市" },
         ],
       },
     ],
@@ -374,7 +375,7 @@ export const AREA_INDEX: PrefGroup[] = [
       {
         city: "その他の市",
         prefix: "",
-        areas: [{ slug: "toyohashi", name: "豊橋市" }, { slug: "okazaki", name: "岡崎市" }],
+        areas: [{ slug: "toyohashi", name: "豊橋市" }, { slug: "okazaki", name: "岡崎市" }, { slug: "kasugai", name: "春日井市" }],
       },
     ],
   },
@@ -459,6 +460,7 @@ export const AREA_INDEX: PrefGroup[] = [
           { slug: "higashiosaka", name: "東大阪市" },
           { slug: "sakai", name: "堺市" },
           { slug: "neyagawa", name: "寝屋川市" },
+          { slug: "ibaraki-shi", name: "茨木市" },
         ],
       },
     ],
@@ -545,6 +547,11 @@ export const AREA_INDEX: PrefGroup[] = [
           { slug: "hiroshima-aki", name: "安芸区" },
           { slug: "hiroshima-saeki", name: "佐伯区" },
         ],
+      },
+      {
+        city: "その他の市",
+        prefix: "",
+        areas: [{ slug: "kure", name: "呉市" }],
       },
     ],
   },
