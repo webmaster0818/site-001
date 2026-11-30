@@ -1,5 +1,5 @@
 // 地域索引データ（都道府県 → 市区グルーピング）
-// app/areas/ 配下の実在ディレクトリ（2026-11-29 kwexp で旭川・函館・茅ヶ崎・高崎・浜松、2026-11-30 深夜02時 kwexp で長岡・久留米・倉敷・堺・松江、同 深夜04時 kwexp でつくば・草加・佐世保・下関・水戸、同 20時 kwexp で明石・四日市・豊橋・平塚・郡山の各市を追加）・public/sitemap.xml と1対1で突合済み。
+// app/areas/ 配下の実在ディレクトリ（2026-11-29 kwexp で旭川・函館・茅ヶ崎・高崎・浜松、2026-11-30 深夜02時 kwexp で長岡・久留米・倉敷・堺・松江、同 深夜04時 kwexp でつくば・草加・佐世保・下関・水戸、同 20時 kwexp で明石・四日市・豊橋・平塚・郡山、2026-12-01 深夜02時 kwexp でいわき・岡崎・八戸・寝屋川・加古川の各市を追加）・public/sitemap.xml と1対1で突合済み。
 // slugを追加・削除する場合は必ず app/areas/ の実在ディレクトリと sitemap.xml を更新すること。
 
 export type AreaLink = { slug: string; name: string };
@@ -47,6 +47,10 @@ export const AREA_INDEX: PrefGroup[] = [
     ],
   },
   {
+    pref: "青森県",
+    cities: [{ city: "", prefix: "", areas: [{ slug: "hachinohe", name: "八戸市" }] }],
+  },
+  {
     pref: "宮城県",
     cities: [
       {
@@ -65,7 +69,7 @@ export const AREA_INDEX: PrefGroup[] = [
   },
   {
     pref: "福島県",
-    cities: [{ city: "", prefix: "", areas: [{ slug: "koriyama", name: "郡山市" }] }],
+    cities: [{ city: "", prefix: "", areas: [{ slug: "koriyama", name: "郡山市" }, { slug: "iwaki", name: "いわき市" }] }],
   },
   {
     pref: "東京都",
@@ -370,7 +374,7 @@ export const AREA_INDEX: PrefGroup[] = [
       {
         city: "その他の市",
         prefix: "",
-        areas: [{ slug: "toyohashi", name: "豊橋市" }],
+        areas: [{ slug: "toyohashi", name: "豊橋市" }, { slug: "okazaki", name: "岡崎市" }],
       },
     ],
   },
@@ -454,6 +458,7 @@ export const AREA_INDEX: PrefGroup[] = [
           { slug: "hirakata", name: "枚方市" },
           { slug: "higashiosaka", name: "東大阪市" },
           { slug: "sakai", name: "堺市" },
+          { slug: "neyagawa", name: "寝屋川市" },
         ],
       },
     ],
@@ -489,6 +494,7 @@ export const AREA_INDEX: PrefGroup[] = [
           { slug: "nishinomiya", name: "西宮市" },
           { slug: "amagasaki", name: "尼崎市" },
           { slug: "akashi", name: "明石市" },
+          { slug: "kakogawa", name: "加古川市" },
         ],
       },
     ],

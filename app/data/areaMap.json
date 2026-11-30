@@ -278,6 +278,22 @@
   "children": [],
   "count": 6
  },
+ "hachinohe": {
+  "slug": "hachinohe",
+  "kind": "city",
+  "label": "八戸市",
+  "pref": "青森県",
+  "prefSlug": "aomori",
+  "match": [
+   "八戸市"
+  ],
+  "areaTerms": [
+   "八戸市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 8
+ },
  "sendai": {
   "slug": "sendai",
   "kind": "city",
@@ -425,6 +441,22 @@
   "parent": null,
   "children": [],
   "count": 16
+ },
+ "iwaki": {
+  "slug": "iwaki",
+  "kind": "city",
+  "label": "いわき市",
+  "pref": "福島県",
+  "prefSlug": "fukushima",
+  "match": [
+   "いわき市"
+  ],
+  "areaTerms": [
+   "いわき市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 12
  },
  "tokyo": {
   "slug": "tokyo",
@@ -2876,6 +2908,10 @@
    {
     "slug": "toyohashi",
     "name": "豊橋市"
+   },
+   {
+    "slug": "okazaki",
+    "name": "岡崎市"
    }
   ],
   "count": 201
@@ -3151,6 +3187,22 @@
   "parent": null,
   "children": [],
   "count": 6
+ },
+ "okazaki": {
+  "slug": "okazaki",
+  "kind": "city",
+  "label": "岡崎市",
+  "pref": "愛知県",
+  "prefSlug": "aichi",
+  "match": [
+   "岡崎市"
+  ],
+  "areaTerms": [
+   "岡崎市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 11
  },
  "yokkaichi": {
   "slug": "yokkaichi",
@@ -3632,6 +3684,10 @@
    {
     "slug": "sakai",
     "name": "堺市"
+   },
+   {
+    "slug": "neyagawa",
+    "name": "寝屋川市"
    }
   ],
   "count": 254
@@ -4116,6 +4172,22 @@
   "children": [],
   "count": 25
  },
+ "neyagawa": {
+  "slug": "neyagawa",
+  "kind": "city",
+  "label": "寝屋川市",
+  "pref": "大阪府",
+  "prefSlug": "osaka",
+  "match": [
+   "寝屋川市"
+  ],
+  "areaTerms": [
+   "寝屋川市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 3
+ },
  "hyogo": {
   "slug": "hyogo",
   "kind": "pref",
@@ -4179,6 +4251,10 @@
    {
     "slug": "akashi",
     "name": "明石市"
+   },
+   {
+    "slug": "kakogawa",
+    "name": "加古川市"
    }
   ],
   "count": 143
@@ -4390,6 +4466,22 @@
   "parent": null,
   "children": [],
   "count": 7
+ },
+ "kakogawa": {
+  "slug": "kakogawa",
+  "kind": "city",
+  "label": "加古川市",
+  "pref": "兵庫県",
+  "prefSlug": "hyogo",
+  "match": [
+   "加古川市"
+  ],
+  "areaTerms": [
+   "加古川市"
+  ],
+  "parent": null,
+  "children": [],
+  "count": 6
  },
  "wakayama": {
   "slug": "wakayama",
@@ -5418,7 +5510,12 @@
    "青森県"
   ],
   "parent": null,
-  "children": [],
+  "children": [
+   {
+    "slug": "hachinohe",
+    "name": "八戸市"
+   }
+  ],
   "count": 31
  },
  "iwate": {
@@ -5517,6 +5614,10 @@
    {
     "slug": "koriyama",
     "name": "郡山市"
+   },
+   {
+    "slug": "iwaki",
+    "name": "いわき市"
    }
   ],
   "count": 58
