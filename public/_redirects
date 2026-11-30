@@ -14,3 +14,7 @@
 /provider/honpo-20954/ /areas/kumamoto-ken/ 301
 # 公式店舗ページ 404・公式の葛飾区の店舗一覧（7店）に無い本舗 葛飾高砂店を掲載から外す（2026-11-28 再確認・11/27 宣言の既定案）→葛飾区のエリアページへ
 /provider/honpo-21340/ /areas/tokyo-katsushika/ 301
+# 公式店舗ページ 404・公式の区市の店舗一覧に無い本舗3店を掲載から外す（2026-11-30 再確認・11/29 宣言の既定案）→その店を載せていた区市のエリアページへ
+/provider/honpo-21063/ /areas/tokyo-shibuya/ 301
+/provider/honpo-18166/ /areas/koshigaya/ 301
+/provider/honpo-19466/ /areas/hachioji/ 301

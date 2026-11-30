@@ -523,7 +523,7 @@
     "name": "町田市"
    }
   ],
-  "count": 536
+  "count": 534
  },
  "tokyo-chiyoda": {
   "slug": "tokyo-chiyoda",
@@ -731,7 +731,7 @@
   ],
   "parent": null,
   "children": [],
-  "count": 11
+  "count": 10
  },
  "tokyo-nakano": {
   "slug": "tokyo-nakano",
@@ -907,7 +907,7 @@
   ],
   "parent": null,
   "children": [],
-  "count": 19
+  "count": 18
  },
  "machida": {
   "slug": "machida",
@@ -1898,7 +1898,7 @@
     "name": "草加市"
    }
   ],
-  "count": 201
+  "count": 200
  },
  "saitama-nishi": {
   "slug": "saitama-nishi",
@@ -2122,7 +2122,7 @@
   ],
   "parent": null,
   "children": [],
-  "count": 12
+  "count": 11
  },
  "soka": {
   "slug": "soka",

@@ -48762,21 +48762,6 @@
   "rating_checked_at": "2026-11-01"
  },
  {
-  "slug": "honpo-18166",
-  "brand": "honpo",
-  "brand_name": "おそうじ本舗",
-  "name": "おそうじ本舗 せんげん台店",
-  "pref_ja": "埼玉県",
-  "pref": "saitama",
-  "address": "埼玉県越谷市千間台",
-  "hours": "9:00～17:00",
-  "holiday": "不定休",
-  "rating_official": null,
-  "review_count_official": 1,
-  "source_url": "https://www.osoujihonpo.com/shop/detail/18166/",
-  "verified_at": "2026-08-15"
- },
- {
   "slug": "honpo-18168",
   "brand": "honpo",
   "brand_name": "おそうじ本舗",
@@ -53726,21 +53711,6 @@
   "source_url": "https://www.osoujihonpo.com/shop/detail/19463/",
   "verified_at": "2026-08-15",
   "rating_checked_at": "2026-11-01"
- },
- {
-  "slug": "honpo-19466",
-  "brand": "honpo",
-  "brand_name": "おそうじ本舗",
-  "name": "おそうじ本舗 八王子宇津木台店",
-  "pref_ja": "東京都",
-  "pref": "tokyo",
-  "address": "東京都八王子市久保山町",
-  "hours": "7:00～21:00",
-  "holiday": "不定休",
-  "review_count_official": 0,
-  "source_url": "https://www.osoujihonpo.com/shop/detail/19466/",
-  "verified_at": "2026-08-15",
-  "rating_checked_at": "2026-10-16"
  },
  {
   "slug": "honpo-19470",
@@ -62757,21 +62727,6 @@
   "source_url": "https://www.osoujihonpo.com/shop/detail/21062/",
   "verified_at": "2026-08-15",
   "rating_checked_at": "2026-11-01"
- },
- {
-  "slug": "honpo-21063",
-  "brand": "honpo",
-  "brand_name": "おそうじ本舗",
-  "name": "おそうじ本舗 代官山店",
-  "pref_ja": "東京都",
-  "pref": "tokyo",
-  "address": "東京都渋谷区猿楽町",
-  "hours": "9:00～18:00",
-  "holiday": "不定休",
-  "rating_official": null,
-  "review_count_official": 2,
-  "source_url": "https://www.osoujihonpo.com/shop/detail/21063/",
-  "verified_at": "2026-08-15"
  },
  {
   "slug": "honpo-21064",
