@@ -56,6 +56,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title,
     description,
     alternates: { canonical },
+    // 2026-12-01 GSC 急落（11/22〜 表示95%減・全ページ順位 60〜100位）への対処：店舗一覧の書き写しだけの店舗ページは noindex。
+    // 公式で確かめた固有の内容を足した店舗（PROVIDER_EXTRAS）だけ index。ページは残す（利用者の導線は不変）。sitemap.xml からも外す
+    ...(extra ? {} : { robots: { index: false, follow: true } }),
     // og/twitter の title・description・url は各頁の title・description・canonical と同じ値に（2026-10-20。それまで layout 既定＝TOPと同じだった）
     openGraph: { ...SITE_OPEN_GRAPH, title, description, url: canonical },
     twitter: { ...SITE_TWITTER, title, description },

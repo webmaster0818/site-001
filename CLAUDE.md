@@ -1075,3 +1075,12 @@ GSC実数診断:
 - 公式再確認（12/1 09:1x 生HTML・UA 指定なし）: 店舗ページ 20612 新下関・17715 米子大山・19505 池袋本町とも 404（対照 21064 は 200）。一覧にも無し＝下関市 /shop/chugoku/yamaguchi/35201/ 3店（20825・21183・21369）・西伯郡大山町 /shop/chugoku/tottori/31386/ 0店・豊島区 /shop/kanto/tokyo/13116/ 5店（12903・14868・17792・20964・21054）。復活した店なし
 - 手順は c44cb904 と同じ: providers.json から削除、_redirects で 20612→/areas/shimonoseki/・17715→/areas/tottori/（大山町のページなし）・19505→/areas/tokyo-toshima/ 301。HONPO_HUB_NOTE 1,864→1,861。areaMap 再生成（shimonoseki 7→6・tokyo-toshima 10→9・tottori 11→10・yamaguchi 31→30・tokyo 534→533）。下関市ページの本舗照合「当サイト4店・新下関店は…」→3店とも一致・注記削除／豊島区ページの「下の一覧にある池袋本町店は…」注記→公式一覧5店（12/1 確認）
 - 件数: 全 3,512→3,509店・本舗 1,864→1,861。out 3,961→3,958 HTML・本文が変わったのは68頁・sitemap 3,949→3,946 URL・lastmod 68（2026-12-01）。計測リンク 850→850。precheck 全項目OK。push 3a4681f1（09:21）→ CF 反映 09:44（約22分・空コミット不要）→ 本番 ?cb= で3店 301・TOP/brand/5エリアに旧店名・1,864・3,512 が0件・TOP 新値6件・brand 18件・sitemap 3,946。Indexing API 2本（shimonoseki・tokyo-toshima）
+
+### 2026-12-01 GSC 急落の原因調査と対処（MediaXAI「GSC数値下落要因調査して、改善実行徹底的にやって」）
+- 事実: 11/22 に1日で表示 427→46、以後 1日20前後（約95%減）。全ページ種別が同時に平均 10〜35位→60〜100位。URL 検査はサンプル9頁とも「送信済み・登録済み」＝インデックスは残り順位だけ下げられた。noindex・robots・canonical・sitemap・200 はすべて正常（技術事故ではない）。同期間に全約60プロパティ中ほぼ全部が横ばい〜上昇、11/22 に落ちたのは cleaning と canada-eta-ro のみ＝Google 全体の更新ではなくサイト固有
+- 作り物（aggregateRating・Review/Person schema・★・体験の主張）は0件。ガイド67本は固有の文字数の中央値 約2,300字（型の使い回しではない）
+- 原因の見立て: URL の約9割（provider 3,509頁）がチェーン公式の店舗一覧の書き写し（店名・町名までの住所・一部の電話/時間＋ブランド共通の料金。providers.json の項目＝tel 1,627・hours 1,690）。11/2 の対照比較（spam-audit/contrast/SUMMARY.md）の原因②と同型。11/22 に切り替わったきっかけ自体は未特定（直前 11/18〜22 にガイド約50本・ASP リンク追加。他サイトでは同じことで落ちていない）
+- 対処: provider/[slug] の generateMetadata で PROVIDER_EXTRAS（公式で確かめた固有の内容を足した66店）以外を robots noindex,follow に。public/sitemap.xml から 3,443 URL を削除（3,946→503）。ページ自体・内部リンク・エリア/ブランド一覧は不変
+- 戻すとき: page.tsx の `...(extra ? {} : { robots: ... })` 行を消し、sitemap を git の前の版に戻す
+- out: 3,955頁・provider noindex 3,443／index 66（不一致0）・他種別の robots 不変・precheck 全項目OK
+- MediaXAI に GSC「手動による対策」画面の確認を依頼（API では見られない）
