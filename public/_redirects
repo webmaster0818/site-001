@@ -18,3 +18,7 @@
 /provider/honpo-21063/ /areas/tokyo-shibuya/ 301
 /provider/honpo-18166/ /areas/koshigaya/ 301
 /provider/honpo-19466/ /areas/hachioji/ 301
+# 公式店舗ページ 404・公式の市区町の店舗一覧に無い本舗3店を掲載から外す（2026-12-01 再確認・11/30 宣言の既定案）→その店を載せていた最も狭いエリアページへ
+/provider/honpo-20612/ /areas/shimonoseki/ 301
+/provider/honpo-17715/ /areas/tottori/ 301
+/provider/honpo-19505/ /areas/tokyo-toshima/ 301

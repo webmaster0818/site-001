@@ -575,7 +575,7 @@
     "name": "調布市"
    }
   ],
-  "count": 534
+  "count": 533
  },
  "tokyo-chiyoda": {
   "slug": "tokyo-chiyoda",
@@ -831,7 +831,7 @@
   ],
   "parent": null,
   "children": [],
-  "count": 10
+  "count": 9
  },
  "tokyo-kita": {
   "slug": "tokyo-kita",
@@ -4931,7 +4931,7 @@
   ],
   "parent": null,
   "children": [],
-  "count": 7
+  "count": 6
  },
  "takamatsu": {
   "slug": "takamatsu",
@@ -5946,7 +5946,7 @@
   ],
   "parent": null,
   "children": [],
-  "count": 11
+  "count": 10
  },
  "shimane": {
   "slug": "shimane",
@@ -6078,7 +6078,7 @@
     "name": "下関市"
    }
   ],
-  "count": 31
+  "count": 30
  },
  "tokushima": {
   "slug": "tokushima",

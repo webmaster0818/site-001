@@ -50,8 +50,8 @@ const PROPS = {
     {
       "brand": "おそうじ本舗",
       "official": "3店",
-      "listed": 4,
-      "note": "3店が一致。当サイト掲載の新下関店は公式店舗ページが表示されず、公式の下関市の一覧にもないため、上の店名には含めておりません",
+      "listed": 3,
+      "note": "3店とも一致",
       "sources": [
         {
           "name": "下関市の一覧",
@@ -86,8 +86,7 @@ const PROPS = {
       "href": "/areas/kitakyushu-kokurakita/"
     }
   ],
-  "duskinAreaLabel": "山口県",
-  "storesNote": "（おそうじ本舗 新下関店は公式の店舗ページが表示されず、公式の下関市の店舗一覧にもないため、ここには掲載しておりません・2026年11月30日確認）"
+  "duskinAreaLabel": "山口県"
 } as const;
 
 export default function Area_shimonoseki() {

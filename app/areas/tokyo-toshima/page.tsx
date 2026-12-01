@@ -196,7 +196,7 @@ export default function TokyoToshimaArea() {
    { name: "ダスキンサービスマスター南長崎店", href: "/provider/duskin-1405960/" },
    { name: "ダスキン雑司が谷サービスマスター", href: "/provider/duskin-3402043/" },
   ]}
-  storesNote="おそうじ本舗の公式の豊島区の店舗一覧は上の5店で、下の一覧にある池袋本町店は2026年11月15日時点で公式店舗ページが表示されず（404）、公式一覧にも載っていません。"
+  storesNote="おそうじ本舗の公式の豊島区の店舗一覧は上の5店です（2026年12月1日確認）。"
  />
  <AreaProvidersLead slug="tokyo-toshima" />
  {/* パンくずリスト */}
