@@ -1070,3 +1070,8 @@ GSC実数診断:
 - 手順は bd10e2d4 と同じ: providers.json から削除、_redirects で 21063→/areas/tokyo-shibuya/・18166→/areas/koshigaya/・19466→/areas/hachioji/ 301。HONPO_HUB_NOTE「全国1,867店舗」→1,864。areaMap.json 再生成（tokyo 536→534・saitama 201→200 ほか）
 - 件数: 全 3,515→3,512店・本舗 1,867→1,864。out 3,950→3,947 HTML・本文が変わったのは68頁・sitemap 3,938→3,935 URL・lastmod 68（2026-11-30）。計測リンク href 1,394→1,394。precheck 全項目OK。c44cb904＋8b414e4b は CF Build failed（ログは CF ダッシュボードのみ）→ 空コミット 7db9b003 で成功 → 本番 ?cb= で3店 301・TOP/brand/5エリアに旧店名・1,867・3,515 が0件・TOP 新値6件・brand 1,864 18件・sitemap 3,935
 - 報告のみ（外していない）: honpo-21194 高崎片岡店（公式 404・高崎市一覧 10202 7店に無し）・honpo-21253 堺鉄砲町店（公式 404・堺区一覧 27141 2店に無し）＝11/30 確認
+
+### 2026-12-01 朝ルーチン: 公式404の本舗3店を掲載から外し 301（11/30 宣言の既定案）
+- 公式再確認（12/1 09:1x 生HTML・UA 指定なし）: 店舗ページ 20612 新下関・17715 米子大山・19505 池袋本町とも 404（対照 21064 は 200）。一覧にも無し＝下関市 /shop/chugoku/yamaguchi/35201/ 3店（20825・21183・21369）・西伯郡大山町 /shop/chugoku/tottori/31386/ 0店・豊島区 /shop/kanto/tokyo/13116/ 5店（12903・14868・17792・20964・21054）。復活した店なし
+- 手順は c44cb904 と同じ: providers.json から削除、_redirects で 20612→/areas/shimonoseki/・17715→/areas/tottori/（大山町のページなし）・19505→/areas/tokyo-toshima/ 301。HONPO_HUB_NOTE 1,864→1,861。areaMap 再生成（shimonoseki 7→6・tokyo-toshima 10→9・tottori 11→10・yamaguchi 31→30・tokyo 534→533）。下関市ページの本舗照合「当サイト4店・新下関店は…」→3店とも一致・注記削除／豊島区ページの「下の一覧にある池袋本町店は…」注記→公式一覧5店（12/1 確認）
+- 件数: 全 3,512→3,509店・本舗 1,864→1,861。out 3,961→3,958 HTML・本文が変わったのは68頁・sitemap 3,949→3,946 URL・lastmod 68（2026-12-01）。計測リンク 850→850。precheck 全項目OK。push 3a4681f1（09:21）→ CF 反映 09:44（約22分・空コミット不要）→ 本番 ?cb= で3店 301・TOP/brand/5エリアに旧店名・1,864・3,512 が0件・TOP 新値6件・brand 18件・sitemap 3,946。Indexing API 2本（shimonoseki・tokyo-toshima）
