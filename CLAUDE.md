@@ -1084,3 +1084,8 @@ GSC実数診断:
 - 戻すとき: page.tsx の `...(extra ? {} : { robots: ... })` 行を消し、sitemap を git の前の版に戻す
 - out: 3,955頁・provider noindex 3,443／index 66（不一致0）・他種別の robots 不変・precheck 全項目OK
 - MediaXAI に GSC「手動による対策」画面の確認を依頼（API では見られない）
+
+### 2026-12-02 朝ルーチン: kwexp の /guide-detail/ 新規作成を一時停止（12/1 宣言の既定案）＋noindex（fe8638ec）の本番確認＋本舗 判断待ち2店の公式404確認
+- 一時停止（サイトは不変・既存 /guide-detail/ は触らない）: kw-expansion/sites-tomomi-2.md の cleaning 行を「⏸ 12/2〜 /guide-detail/ の新規作成は一時停止」にし、末尾に「cleaning の一時停止」節（理由＝11/22 の GSC 急落・観測 2〜3週＝〜12/16〜23 目安／棚卸しまではよいが guide-detail 型の語は queue status を `hold:12/2 既定案で guide-detail 一時停止（GSC 急落の観測期間 2〜3週）` にして空欄にしない／再開は MediaXAI の指示で hold を空欄へ）。run-scheduled-job.sh の kwexp 指示文（深夜02/04時の kwexp-night も同じ文を BASE として使う＝awk 抽出で1件含まれることを確認）にも同じ1行。queue.csv は空欄0（ouchipro done55/skip39・osouji.support done34/skip152）＝今夜作る語なし。次の競合3案（matchru・odakyu・kuraberu＝いずれも解説語中心）は選定待ち 1577295830694498436
+- noindex 本番確認（12/2 09:1x ?cb=）: index 対象外の provider 3頁（duskin-1333125・honpo-19253・duskin-1635418）とも 200・`noindex, follow`／PROVIDER_EXTRAS 66店から2頁（duskin-1351440・honpo-15533）は `index, follow`／トップ・/areas/・/areas/tokyo/・/areas/osaka/・/areas/tokyo-shibuya/ は 200・`index, follow`・canonical 自己参照／/guide-detail/washer-lifespan/ 200・index。sitemap.xml 503 URL（provider は66件）。robots.txt は / を Allow（noindex がクロールで見える）。X-Robots-Tag ヘッダなし
+- 本舗 判断待ち2店（触らない）: 公式店舗ページ 21194 高崎片岡店・21253 堺鉄砲町店とも 12/2 09:19 も 404（対照 21064 は 200）。公式一覧にも無し＝高崎市 /shop/kanto/gunma/10202/ 7店（15232・17979・18633・19751・20786・20888・20902）・堺区 /shop/kinki/osaka/27141/ 2店（19291・19462）。当サイトは2頁とも 200 のまま（noindex 対象＝PROVIDER_EXTRAS 外）
