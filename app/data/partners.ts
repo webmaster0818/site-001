@@ -37,6 +37,7 @@ export type Partner = {
   affiliateLabel?: string; // 計測リンクのテキスト(felmat指定文言・改変不可)
   affiliatePixel?: string; // インプレッション計測用1x1画像(必須)
   extraAffiliates?: { href: string; label: string; pixel: string; note?: string }[]; // 同じ会社の別プラン用の計測リンク（ASP提供の文言・1x1をそのまま使う）
+  extraAffiliatesHeading?: string; // extraAffiliates の小見出し（無ければ「時間パックで申し込む場合」）
   banner?: { href: string; img: string; width: number; height: number; pixel?: string }; // バナー(あれば検証ページに併設)。pixel=A8等でバナー別に計測画像がある場合
   // 2026-10-09 追加: 検証ページ固有の情報(すべて公式の生HTMLで確認したもののみ)
   publishedAt?: string; // 検証ページ初出日(YYYY-MM-DD)
@@ -374,6 +375,11 @@ export const PARTNERS: Partner[] = [
     affiliateUrl: "https://t.felmat.net/fmcl?ak=P70497.1.S111184H.C1396789",
     affiliateLabel: "ハウスクリーニングはまとめてお任せください！【ナックダスキン】",
     affiliatePixel: "https://t.felmat.net/fmimp/P70497.S111184H.C1396789",
+    // 2026-12-02 afb 14759（～暮らしに助かる～ ハウスクリーニングなら【DUSKIN（ダスキン）】・サイト 993623）。原稿の文言「（ナック ダスキン事業部）」＝同じ株式会社ナックの窓口。href・1x1・文言は afb 提供コードのまま
+    extraAffiliatesHeading: "ハウスクリーニングをまとめて申し込む場合",
+    extraAffiliates: [
+      { href: "https://t.afi-b.com/visit.php?a=F14759Q-c4833373&p=9993623k", label: "家中まるごと！ダスキンのハウスクリーニング（ナック ダスキン事業部） ", pixel: "https://t.afi-b.com/lead/F14759Q/9993623k/c4833373" },
+    ],
     banner: { href: "https://t.felmat.net/fmcl?ak=P70497.1.H148180V.C1396789", img: "https://t.felmat.net/fmimg/P70497.H148180V.C1396789", width: 300, height: 250 },
   },
   {
@@ -813,6 +819,11 @@ export const PARTNERS: Partner[] = [
     // affiliateLabel は付けない：felmat のテキスト原稿の文言が「アールメイド契約獲得プロモーション」（社内向けの案件名）のため。
     //   felmat はリンクコードの URL だけを自前のボタンで使う形を認めている（広告取得画面「URLのみ ※用意した画像・ボタンで使うならコチラ」）→ ボタンは既定文言。
     affiliatePixel: "https://t.felmat.net/fmimp/H4805E.Y85772Z.C1396789",
+    // 2026-12-02 レントラックス p_code=14496（申込促進）・サイト392835 のテキストリンク。href・1x1・文言は提供コードのまま（felmat 4805 は契約が成果条件）
+    extraAffiliatesHeading: "アールメイドに申し込む場合",
+    extraAffiliates: [
+      { href: "https://www.rentracks.jp/adx/r.html?idx=0.72174.392835.10147.14496&dna=166279", label: "アールメイド", pixel: "https://www.rentracks.jp/adx/p.gifx?idx=0.72174.392835.10147.14496&dna=166279" },
+    ],
   },
   {
     // 2026-11-18 追加（A8.net【ダスキン】エアコンクリーニング s00000008131011・サイト030 のリンクコード受領・MediaXAI）。公式サイト生HTMLで確認

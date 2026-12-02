@@ -388,7 +388,7 @@ export default async function ReviewDetailPage({ params }: { params: Promise<{ s
               {p.affiliatePixel && <img width={1} height={1} src={p.affiliatePixel} alt="" style={{ border: "none" }} />}
               {p.extraAffiliates && p.extraAffiliates.length > 0 && (
                 <div className="mt-4 space-y-2 text-sm">
-                  <p className="text-xs font-bold text-gray-600">時間パックで申し込む場合</p>
+                  <p className="text-xs font-bold text-gray-600">{p.extraAffiliatesHeading ?? "時間パックで申し込む場合"}</p>
                   {p.extraAffiliates.map((x) => (
                     <p key={x.href}>
                       {x.note && <span className="text-gray-600">{x.note}：</span>}
