@@ -372,15 +372,10 @@ export const PARTNERS: Partner[] = [
     officialFaqs: [{"q": "ナックダスキンのエアコンクリーニングでにおいは取れますか？", "a": "公式ページでは、ほとんどのにおいは取れるものの、完全分解ではないため残る場合があると記載されています。"}, {"q": "ナックダスキンのエアコンクリーニングで薬剤は残りませんか？", "a": "公式ページのよくあるご質問では、十分に水ですすぐため薬剤は残らないとされています。ただし作業中は薬剤を噴霧しているため、近くに寄らないよう案内していると記載されています。"}, {"q": "ナックダスキンのハウスワイドサービスで掃除できない場所は？", "a": "外壁・屋根などの屋外、高所や危険な場所、配管・ダクト内部は対象外と公式ページに記載されています。料金は地域・間取りで変動します。"}, {"q": "ナックダスキンの「おそうじ定額」はどのくらいの頻度で頼めますか？", "a": "4週間・2か月・3か月ごとから選び、1回3か所までと公式ページに記載されています（4週間に1回・3か所で20,900円（税込）〜）。"}],
     checkedPages: ["トップ", "支店一覧", "エアコンクリーニング", "浴室・洗面所", "キッチン・レンジフード", "トイレ", "ハウスワイドサービス", "おそうじ定額", "家事代行", "特定商取引法に基づく表記", "株式会社ナック 会社情報"],
     confirmedAt: "2026年11月29日",
-    affiliateUrl: "https://t.felmat.net/fmcl?ak=P70497.1.S111184H.C1396789",
-    affiliateLabel: "ハウスクリーニングはまとめてお任せください！【ナックダスキン】",
-    affiliatePixel: "https://t.felmat.net/fmimp/P70497.S111184H.C1396789",
-    // 2026-12-02 afb 14759（～暮らしに助かる～ ハウスクリーニングなら【DUSKIN（ダスキン）】・サイト 993623）。原稿の文言「（ナック ダスキン事業部）」＝同じ株式会社ナックの窓口。href・1x1・文言は afb 提供コードのまま
-    extraAffiliatesHeading: "ハウスクリーニングをまとめて申し込む場合",
-    extraAffiliates: [
-      { href: "https://t.afi-b.com/visit.php?a=F14759Q-c4833373&p=9993623k", label: "家中まるごと！ダスキンのハウスクリーニング（ナック ダスキン事業部） ", pixel: "https://t.afi-b.com/lead/F14759Q/9993623k/c4833373" },
-    ],
-    banner: { href: "https://t.felmat.net/fmcl?ak=P70497.1.H148180V.C1396789", img: "https://t.felmat.net/fmimg/P70497.H148180V.C1396789", width: 300, height: 250 },
+    // 2026-12-02 同一案件のASP選び（MediaXAI 11/19：高単価側）で felmat 1,691円 → afb 14759 3,300円に一本化。href・1x1・文言は afb 提供コードのまま（サイト 993623）
+    affiliateUrl: "https://t.afi-b.com/visit.php?a=F14759Q-c4833373&p=9993623k",
+    affiliateLabel: "家中まるごと！ダスキンのハウスクリーニング（ナック ダスキン事業部） ",
+    affiliatePixel: "https://t.afi-b.com/lead/F14759Q/9993623k/c4833373",
   },
   {
     slug: "four-l",
@@ -815,15 +810,10 @@ export const PARTNERS: Partner[] = [
     checkedPages: ["トップ", "サービス一覧", "ベーシックコース", "プレミアムコース", "シニアサポートサービス", "まるっとお掃除+お料理コース", "トライアルコース", "片付け代行サービス", "オフィスサポートサービス", "よくある質問", "ご利用いただくまでの流れ", "営業エリア", "会社概要", "安全・安心宣言", "ご優待価格", "初めての方へ", "スタッフ紹介", "家事代行認証制度とは", "運営会社コーポレートサイト"],
     confirmedAt: "2026年11月29日",
     extraTables: [KAJI_COMPARE],
-    affiliateUrl: "https://t.felmat.net/fmcl?ak=H4805E.1.Y85772Z.C1396789",
-    // affiliateLabel は付けない：felmat のテキスト原稿の文言が「アールメイド契約獲得プロモーション」（社内向けの案件名）のため。
-    //   felmat はリンクコードの URL だけを自前のボタンで使う形を認めている（広告取得画面「URLのみ ※用意した画像・ボタンで使うならコチラ」）→ ボタンは既定文言。
-    affiliatePixel: "https://t.felmat.net/fmimp/H4805E.Y85772Z.C1396789",
-    // 2026-12-02 レントラックス p_code=14496（申込促進）・サイト392835 のテキストリンク。href・1x1・文言は提供コードのまま（felmat 4805 は契約が成果条件）
-    extraAffiliatesHeading: "アールメイドに申し込む場合",
-    extraAffiliates: [
-      { href: "https://www.rentracks.jp/adx/r.html?idx=0.72174.392835.10147.14496&dna=166279", label: "アールメイド", pixel: "https://www.rentracks.jp/adx/p.gifx?idx=0.72174.392835.10147.14496&dna=166279" },
-    ],
+    // 2026-12-02 同一案件のASP選び（MediaXAI 11/19：成果条件が違えば申込側）で felmat 4805（契約）→ レントラックス 14496（申込）に一本化。href・1x1・文言は提供コードのまま（サイト392835）
+    affiliateUrl: "https://www.rentracks.jp/adx/r.html?idx=0.72174.392835.10147.14496&dna=166279",
+    affiliateLabel: "アールメイド",
+    affiliatePixel: "https://www.rentracks.jp/adx/p.gifx?idx=0.72174.392835.10147.14496&dna=166279",
   },
   {
     // 2026-11-18 追加（A8.net【ダスキン】エアコンクリーニング s00000008131011・サイト030 のリンクコード受領・MediaXAI）。公式サイト生HTMLで確認
