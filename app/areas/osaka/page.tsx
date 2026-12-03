@@ -1,5 +1,6 @@
 import Link from "next/link";
 import AreaProvidersLead from "../../components/AreaProvidersLead";
+import AreaCoverageTable from "../../components/AreaCoverageTable";
 import {Building2, CheckCircle, Star, MapPin, Phone, Mail, Sparkles, Award, Shield, Zap, Crown } from "lucide-react";
 import CompanyShot from "../../components/CompanyShot";
 
@@ -279,77 +280,11 @@ export default function OsakaArea() {
  </div>
  </section>
 
- {/* 業者比較表 */}
- <section className="py-16 bg-base-200">
- <div className="container mx-auto px-4">
- <h2 className="text-3xl font-bold text-center mb-12">大阪府おすすめハウスクリーニング業者 比較一覧</h2>
- <div className="overflow-x-auto">
- <table className="table table-zebra w-full max-w-6xl mx-auto bg-white">
- <thead>
- <tr>
- <th>業者名</th>
- <th>キッチン</th>
- <th>浴室</th>
- <th>トイレ</th>
- 
- 
- </tr>
- </thead>
- <tbody>
- {companies.map((company, index) =>(
- <tr key={index}>
- <td className="font-bold">{company.name}</td>
- <td>{company.kitchen}</td>
- <td>{company.bathroom}</td>
- <td>{company.toilet}</td>
- 
- 
- </tr>
- ))}
- </tbody>
- </table>
- </div>
- </div>
- </section>
 
- {/* 各業者詳細 */}
- <section className="py-16">
- <div className="container mx-auto px-4">
- <h2 className="text-3xl font-bold text-center mb-12">各業者の詳細</h2>
- <div className="space-y-8 max-w-4xl mx-auto">
- {companies.map((company, index) =>{
- const Icon = companyIcons[index % companyIcons.length];
- const gradient = companyColors[index % companyColors.length];
- return (
- <div key={index} className="card bg-base-100 shadow-xl hover:shadow-2xl transition-all">
- <div className="card-body">
- <div className="flex items-start gap-4">
- <CompanyShot name={company.name} />
- <div className="flex-1">
- <h3 className="card-title text-2xl">{company.name}</h3>
- {company.name === "おそうじ革命" && <a href="/review/osoujikakumei/" className="link link-primary text-sm">おそうじ革命の口コミ・評判を公式情報で検証</a>}
- <p className="text-sm text-gray-600 mt-1">{company.description}</p>
- </div>
- </div>
- <div className="divider"></div>
- <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
- <div>
- <h4 className="font-bold mb-2">料金</h4>
- <ul className="space-y-1">
- <li>• キッチン: {company.kitchen}</li>
- <li>• 浴室: {company.bathroom}</li>
- <li>• トイレ: {company.toilet}</li>
- </ul>
- </div>
- 
- </div>
- </div>
- </div>
- );
- })}
- </div>
- </div>
- </section>
+ <AreaCoverageTable slug="osaka" />
+
+
+
 
  {/* 大阪特有のポイント */}
  <section className="py-16 bg-base-200">
@@ -407,32 +342,7 @@ export default function OsakaArea() {
  </div>
  </section>
 
- {/* 料金相場 */}
- <section className="py-16 bg-base-200">
- <div className="container mx-auto px-4">
- <div className="prose max-w-4xl mx-auto">
- <h2 className="text-3xl font-bold mb-8">大阪府のハウスクリーニング料金相場</h2>
- 
- <h3 className="text-2xl font-bold mb-4">間取り別料金相場</h3>
- <ul className="space-y-2">
- <li>• 1LDK以下：39,000円〜74,000円</li>
- <li>• 1LDK／2DK：50,000円〜92,000円</li>
- <li>• 2LDK／3DK：63,000円〜123,000円</li>
- <li>• 3LDK／4DK：79,000円〜220,000円</li>
- <li>• 4LDK/5DK：94,000円〜211,000円</li>
- </ul>
 
- <h3 className="text-2xl font-bold mb-4 mt-8">場所別の料金相場</h3>
- <ul className="space-y-2">
- <li>• エアコンクリーニング：10,000円〜15,000円</li>
- <li>• キッチンクリーニング：18,000円〜20,000円</li>
- <li>• 浴室クリーニング：19,000円〜22,000円</li>
- <li>• トイレクリーニング：9,000円〜10,000円</li>
- <li>• 洗面所クリーニング：9,000円〜10,000円</li>
- </ul>
- </div>
- </div>
- </section>
 
  {/* 費用を抑えて依頼する方法 */}
  <section className="py-16">
@@ -643,7 +553,7 @@ export default function OsakaArea() {
  Q. 大阪でハウスクリーニングの料金相場はいくらですか？
  </div>
  <div className="collapse-content">
- <p className="text-lg">エアコンクリーニングは8,000円〜15,000円、浴室クリーニングは12,000円〜20,000円、キッチンクリーニングは10,000円〜18,000円が相場です。大阪は全国平均よりやや安めの傾向があります。</p>
+ <p className="text-lg">上の表で大阪府への対応を確認できた社（「要問い合わせ」を除く19社）のうち、壁掛けエアコン（お掃除機能なし）1台の料金を税込の定額で公表している13社の公式料金は9,800円〜15,400円です（2026年12月3日確認・12月に加算がある社は加算後の料金）。浴室・キッチンを含む各社の公式料金と条件は、<a href="#coverage" className="underline text-primary">大阪府で依頼できる業者（各社公式で確認）</a>の表をご覧ください。</p>
  </div>
  </div>
 

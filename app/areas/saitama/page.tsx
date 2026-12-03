@@ -1,5 +1,6 @@
 import Link from "next/link";
 import AreaProvidersLead from "../../components/AreaProvidersLead";
+import AreaCoverageTable from "../../components/AreaCoverageTable";
 import OosoujiPriceAnswer from "../../components/OosoujiPriceAnswer";
 import SeasonalCleaningNote from "../../components/SeasonalCleaningNote";
 import {MapPin, Sparkles, Award, Shield, Zap } from "lucide-react";
@@ -236,54 +237,11 @@ export default function SaitamaArea() {
  <p className="text-lg max-w-4xl mx-auto">埼玉県は東京のベッドタウンとして発展しており、ファミリー世帯が多く、ハウスクリーニングの需要が高いエリアです。</p>
  </div>
  </section>
- <section className="py-16 bg-base-200">
- <div className="container mx-auto px-4">
- <h2 className="text-3xl font-bold text-center mb-12">おすすめ業者比較</h2>
- <table className="table w-full max-w-5xl mx-auto bg-white">
- <thead><tr><th>業者名</th><th>キッチン</th><th>浴室</th><th>トイレ</th></tr></thead>
- <tbody>{companies.map((c,i) =><tr key={i}><td>{c.name}</td><td>{c.kitchen}</td><td>{c.bathroom}</td><td>{c.toilet}</td></tr>)}</tbody>
- </table>
- </div>
- </section>
 
- {/* 各業者詳細 */}
- <section className="py-16">
- <div className="container mx-auto px-4">
- <h2 className="text-3xl font-bold text-center mb-12">おすすめ業者詳細</h2>
- <div className="space-y-8 max-w-4xl mx-auto">
- {companies.map((company, index) =>{
- const Icon = companyIcons[index % companyIcons.length];
- const gradient = companyColors[index % companyColors.length];
- return (
- <div key={index} className="card bg-base-100 shadow-xl hover:shadow-2xl transition-all">
- <div className="card-body">
- <div className="flex items-start gap-4">
- <CompanyShot name={company.name} />
- <div className="flex-1">
- <h3 className="card-title text-2xl">{company.name}</h3>
- {company.name === "おそうじ革命" && <a href="/review/osoujikakumei/" className="link link-primary text-sm">おそうじ革命の口コミ・評判を公式情報で検証</a>}
- 
- </div>
- </div>
- <div className="divider"></div>
- <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
- <div>
- <h4 className="font-bold mb-2">料金</h4>
- <ul className="space-y-1">
- <li>• キッチン: {company.kitchen}</li>
- <li>• 浴室: {company.bathroom}</li>
- <li>• トイレ: {company.toilet}</li>
- </ul>
- </div>
- 
- </div>
- </div>
- </div>
- );
- })}
- </div>
- </div>
- </section>
+ <AreaCoverageTable slug="saitama" />
+
+
+
 
  <section className="py-16">
  <div className="container mx-auto px-4">
@@ -436,7 +394,7 @@ export default function SaitamaArea() {
  Q. 埼玉でハウスクリーニングの料金相場はいくらですか？
  </div>
  <div className="collapse-content">
- <p className="text-lg">エアコンクリーニングは8,000円〜15,000円、浴室クリーニングは12,000円〜20,000円、キッチンクリーニングは10,000円〜18,000円が相場です。東京隣接エリア（さいたま市・川口市など）は業者が多く競争が激しいため、全国平均並みかやや安めの傾向があります。</p>
+ <p className="text-lg">上の表で埼玉県への対応を確認できた社（「要問い合わせ」を除く22社）のうち、壁掛けエアコン（お掃除機能なし）1台の料金を税込の定額で公表している14社の公式料金は9,980円〜15,400円です（2026年12月3日確認・12月に加算がある社は加算後の料金）。浴室・キッチンを含む各社の公式料金と条件は、<a href="#coverage" className="underline text-primary">埼玉県で依頼できる業者（各社公式で確認）</a>の表をご覧ください。</p>
  </div>
  </div>
 

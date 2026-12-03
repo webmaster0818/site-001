@@ -1,0 +1,31 @@
+rank	slug	label	kind	pref	parent_city	match_terms	pre_drop_impr_1024_1120	post_drop_impr_1122_1201	store_count_pages_tsv	url
+1	kawasaki	川崎市	city	神奈川県		川崎市	356	4	40	https://cleaning-choices.com/areas/kawasaki/
+2	kanagawa	神奈川県	pref	神奈川県			221	2	241	https://cleaning-choices.com/areas/kanagawa/
+3	tokyo	東京都	pref	東京都			159	1	533	https://cleaning-choices.com/areas/tokyo/
+4	saitama	埼玉県	pref	埼玉県			147	3	200	https://cleaning-choices.com/areas/saitama/
+5	sapporo	札幌市	city	北海道		札幌市	141	3	50	https://cleaning-choices.com/areas/sapporo/
+6	yokohama-minami	横浜市南区	ward	神奈川県	横浜市	横浜市南区	124	2	9	https://cleaning-choices.com/areas/yokohama-minami/
+7	osaka	大阪府	pref	大阪府			108	2	254	https://cleaning-choices.com/areas/osaka/
+8	yokohama	横浜市	city	神奈川県		横浜市	103	0	103	https://cleaning-choices.com/areas/yokohama/
+9	kyoto	京都府	pref	京都府			99	1	71	https://cleaning-choices.com/areas/kyoto/
+10	chiba	千葉県	pref	千葉県			95	3	181	https://cleaning-choices.com/areas/chiba/
+11	fukuoka	福岡県	pref	福岡県			83	1	155	https://cleaning-choices.com/areas/fukuoka/
+12	hyogo	兵庫県	pref	兵庫県			78	4	143	https://cleaning-choices.com/areas/hyogo/
+13	gunma	群馬県	pref	群馬県			66	0	52	https://cleaning-choices.com/areas/gunma/
+14	kagawa	香川県	pref	香川県			65	0	27	https://cleaning-choices.com/areas/kagawa/
+15	niigata	新潟県	pref	新潟県			65	0	52	https://cleaning-choices.com/areas/niigata/
+16	aichi	愛知県	pref	愛知県			53	1	201	https://cleaning-choices.com/areas/aichi/
+17	tokyo-bunkyo	文京区	ward	東京都		東京都文京区	51	1	10	https://cleaning-choices.com/areas/tokyo-bunkyo/
+18	kawaguchi	川口市	city	埼玉県		川口市	50	3	15	https://cleaning-choices.com/areas/kawaguchi/
+19	miyagi	宮城県	pref	宮城県			50	0	75	https://cleaning-choices.com/areas/miyagi/
+20	kashiwa	柏市	city	千葉県		柏市	47	0	12	https://cleaning-choices.com/areas/kashiwa/
+21	nagoya-kita	名古屋市北区	ward	愛知県		名古屋市北区	47	11	4	https://cleaning-choices.com/areas/nagoya-kita/
+22	shiga	滋賀県	pref	滋賀県			46	1	33	https://cleaning-choices.com/areas/shiga/
+23	tochigi	栃木県	pref	栃木県			44	0	57	https://cleaning-choices.com/areas/tochigi/
+24	kawasaki-kawasaki	川崎市川崎区	ward	神奈川県	川崎市	川崎市川崎区	41	0	5	https://cleaning-choices.com/areas/kawasaki-kawasaki/
+25	kobe-kita	神戸市北区	ward	兵庫県		神戸市北区	40	2	3	https://cleaning-choices.com/areas/kobe-kita/
+26	nagano-ken	長野県	pref	長野県			37	1	66	https://cleaning-choices.com/areas/nagano-ken/
+27	mie	三重県	pref	三重県			36	0	45	https://cleaning-choices.com/areas/mie/
+28	osaka-tennoji	大阪市天王寺区	ward	大阪府		大阪市天王寺区	36	0	3	https://cleaning-choices.com/areas/osaka-tennoji/
+29	yokohama-aoba	横浜市青葉区	ward	神奈川県	横浜市	横浜市青葉区	35	0	10	https://cleaning-choices.com/areas/yokohama-aoba/
+30	osaka-kita	大阪市北区	ward	大阪府		大阪市北区	33	0	7	https://cleaning-choices.com/areas/osaka-kita/

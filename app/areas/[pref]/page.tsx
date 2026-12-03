@@ -4,6 +4,7 @@ import * as fs from "fs";
 import * as path from "path";
 import providers from "../../data/providers.json";
 import AreaProvidersLead from "../../components/AreaProvidersLead";
+import AreaCoverageTable from "../../components/AreaCoverageTable";
 import OosoujiPriceAnswer, { AirconPriceAnswer } from "../../components/OosoujiPriceAnswer";
 import { PREF_PAGES } from "../../components/areaIndexData";
 import { withPageSocial } from "../../siteOpenGraph";
@@ -318,6 +319,7 @@ export default async function PrefPage({ params }: { params: Promise<{ pref: str
         </section>
       )}
       <AreaProvidersLead slug={pref} breadcrumbLd={false} />
+      <AreaCoverageTable slug={pref} />
       <section className="container mx-auto px-4 pb-14">
         <div className="alert alert-info">
           <p className="text-sm">

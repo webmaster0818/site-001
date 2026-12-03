@@ -1,6 +1,7 @@
 import { CAPTURE_DATE_JA } from "../../data/capture-date";
 import Link from "next/link";
 import AreaProvidersLead from "../../components/AreaProvidersLead";
+import AreaCoverageTable from "../../components/AreaCoverageTable";
 import KitaWardSwitcher from "../../components/KitaWardSwitcher";
 import {Sparkles, Award, Shield, Zap } from "lucide-react";
 import CompanyShot from "../../components/CompanyShot";
@@ -204,73 +205,11 @@ export default function OsakaKitaArea() {
  </div>
  </section>
 
- {/* 業者比較テーブル */}
- <section className="py-16 bg-base-200">
- <div className="container mx-auto px-4">
- <h2 className="text-3xl font-bold text-center mb-12">おすすめ業者比較</h2>
- <div className="overflow-x-auto">
- <table className="table table-zebra w-full max-w-6xl mx-auto bg-white">
- <thead>
- <tr>
- <th className="text-lg">業者名</th>
- <th className="text-lg">キッチン</th>
- <th className="text-lg">浴室</th>
- <th className="text-lg">トイレ</th>
- </tr>
- </thead>
- <tbody>
- {companies.map((company, index) =>{
- const Icon = companyIcons[index % companyIcons.length];
- const gradient = companyColors[index % companyColors.length];
- return (
- <tr key={company.name} className="hover">
- <td>
- <div className="flex items-center gap-3">
- <CompanyShot name={company.name} compact />
- <span className="font-bold text-lg">{company.name}</span>
- </div>
- </td>
- <td className="text-lg">{company.kitchen}</td>
- <td className="text-lg">{company.bathroom}</td>
- <td className="text-lg">{company.toilet}</td>
- </tr>
- );
- })}
- </tbody>
- </table>
- <p className="text-xs text-gray-500 mt-2 max-w-6xl mx-auto">画像は各社公式サイトのトップページを当サイトが撮影したものです（{CAPTURE_DATE_JA}時点）。料金は各社公式サイトの表記です。</p>
- </div>
- </div>
- </section>
 
- {/* 各業者詳細 */}
- <section className="py-16">
- <div className="container mx-auto px-4">
- <h2 className="text-3xl font-bold text-center mb-12">各業者の詳細</h2>
- <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-6xl mx-auto">
- {companies.map((company, index) =>{
- const Icon = companyIcons[index % companyIcons.length];
- const gradient = companyColors[index % companyColors.length];
- return (
- <div key={company.name} className="card bg-base-100 shadow-xl">
- <div className="card-body">
- <div className="flex items-center gap-3 mb-4">
- <CompanyShot name={company.name} />
- <h3 className="card-title text-2xl">{company.name}</h3>
- {company.name === "おそうじ革命" && <a href="/review/osoujikakumei/" className="link link-primary text-sm">おそうじ革命の口コミ・評判を公式情報で検証</a>}
- </div>
- <div className="space-y-2">
- <p><strong>キッチン:</strong>{company.kitchen}</p>
- <p><strong>浴室:</strong>{company.bathroom}</p>
- <p><strong>トイレ:</strong>{company.toilet}</p>
- </div>
- </div>
- </div>
- );
- })}
- </div>
- </div>
- </section>
+ <AreaCoverageTable slug="osaka-kita" />
+
+
+
 
  {/* エリア特有のポイント */}
  <section className="py-16 bg-base-100">
@@ -398,7 +337,7 @@ export default function OsakaKitaArea() {
  Q. 大阪市北区でハウスクリーニングの料金相場はいくらですか？
  </div>
  <div className="collapse-content">
- <p className="text-lg">エアコンクリーニングは8,000円〜15,000円、浴室クリーニングは12,000円〜20,000円、キッチンクリーニングは10,000円〜18,000円が相場です。北区は都心部のため、やや高めの料金設定の業者もありますが、業者が多く競争が激しいため、複数社比較で良い条件が見つかります。</p>
+ <p className="text-lg">上の表で大阪市北区への対応を確認できた社（「要問い合わせ」を除く19社）のうち、壁掛けエアコン（お掃除機能なし）1台の料金を税込の定額で公表している13社の公式料金は9,800円〜15,400円です（2026年12月3日確認・12月に加算がある社は加算後の料金）。浴室・キッチンを含む各社の公式料金と条件は、<a href="#coverage" className="underline text-primary">大阪市北区で依頼できる業者（各社公式で確認）</a>の表をご覧ください。</p>
  </div>
  </div>
 
@@ -503,35 +442,7 @@ export default function OsakaKitaArea() {
  </div>
  </section>
 
- {/* 料金相場 */}
- <section className="py-16 bg-base-200">
- <div className="container mx-auto px-4">
- <h2 className="text-3xl font-bold text-center mb-12">北区の料金相場</h2>
- <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
- <div className="card bg-base-100 shadow-lg">
- <div className="card-body text-center">
- <h3 className="text-xl font-bold mb-2">エアコン</h3>
- <p className="text-3xl font-bold text-primary">8,000円〜</p>
- <p className="text-sm text-gray-600">1台あたり</p>
- </div>
- </div>
- <div className="card bg-base-100 shadow-lg">
- <div className="card-body text-center">
- <h3 className="text-xl font-bold mb-2">浴室</h3>
- <p className="text-3xl font-bold text-primary">12,000円〜</p>
- <p className="text-sm text-gray-600">一式</p>
- </div>
- </div>
- <div className="card bg-base-100 shadow-lg">
- <div className="card-body text-center">
- <h3 className="text-xl font-bold mb-2">キッチン</h3>
- <p className="text-3xl font-bold text-primary">10,000円〜</p>
- <p className="text-sm text-gray-600">一式</p>
- </div>
- </div>
- </div>
- </div>
- </section>
+
 
  {/* 対応エリア */}
  <section className="py-16 bg-base-100">
