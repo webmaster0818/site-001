@@ -105,33 +105,33 @@ const BRAND_GUIDE: Record<
     faq: [
       {
         q: "おそうじ革命の料金はいくらですか？",
-        a: "公式の料金ページの全国一律価格（税込）は、エアコン（壁掛け・お掃除機能なし）9,980円、お掃除機能付き18,700円、キッチン・レンジフード・浴室が各17,930円、トイレ・洗面所が各8,250円です。",
+        a: "公式の料金ページの全国一律価格（税込）は、エアコン（壁掛け・お掃除機能なし）9,980円、お掃除機能付き18,700円、キッチン・レンジフード・浴室が各17,930円、トイレ・洗面所が各8,250円です。エアコンの2台目以降は1台につき最大2,000円引き（お掃除機能なし7,980円〜・お掃除機能付き16,700円〜）と公式のエアコンクリーニングのページに記載されています。",
         src: "https://www.osoujikakumei.jp/price/",
-        checked: "2026-11-24",
+        checked: "2026-12-04",
       },
       {
         q: "追加料金や駐車場代はかかりますか？",
         a: "公式のよくある質問に「当ホームページに記載の料金以外に、別途料金や追加料金がかかることはございません」「駐車料金はご請求しません」と記載されています。",
         src: "https://www.osoujikakumei.jp/support/faq/",
-        checked: "2026-11-24",
+        checked: "2026-12-04",
       },
       {
         q: "キャンセル料はかかりますか？",
         a: "公式のよくある質問には、作業日の2日前までのキャンセルは無料、前日は作業料金の50%、当日は100%と記載されています。",
         src: "https://www.osoujikakumei.jp/support/faq/",
-        checked: "2026-11-24",
+        checked: "2026-12-04",
       },
       {
         q: "土日祝は料金が変わりますか？",
         a: "公式のよくある質問に「年末年始を除き、土日祝日も営業しております。料金は変わりません」と記載されています。",
         src: "https://www.osoujikakumei.jp/support/faq/",
-        checked: "2026-11-04",
+        checked: "2026-12-04",
       },
       {
         q: "作業中の事故に備えた保険はありますか？",
         a: "公式のよくある質問に「損害賠償保険に加入しております」と記載されています。例外として、製造から10年以上のエアコン、7年以上の洗濯機は補償の対象外です。",
         src: "https://www.osoujikakumei.jp/support/faq/",
-        checked: "2026-11-04",
+        checked: "2026-12-04",
       },
       {
         q: "近くの店舗はどう探せばよいですか？",
@@ -143,7 +143,14 @@ const BRAND_GUIDE: Record<
         q: "おそうじ革命の予約・申し込みはどうすればよいですか？",
         a: "公式サイトの専用フォームか電話（0120-963-933）で申し込みます。公式「初めての方へ」の流れは、お問い合わせ→料金の案内（内容により無料の訪問見積り）→予約確定→作業当日の再確認→作業→仕上がりを確認して支払い、です。予約は依頼日から半年先までが目安で、対応する決済方法は店舗により異なります。",
         src: "https://www.osoujikakumei.jp/support/first-time",
-        checked: "2026-11-24",
+        checked: "2026-12-04",
+      },
+      // 2026-12-04: 「おそうじ革命 口コミ／評判」上位（asahieito・mynavi）は割引を具体的に書いているのに、このページには割引の答えが無かった
+      {
+        q: "おそうじ革命に割引・キャンペーンはありますか？",
+        a: "公式サイトには、エアコンの2台目以降は1台につき最大2,000円引き、キッチン・レンジフード・浴室などの対象の水回りメニューと同時に注文するとエアコンクリーニングが2,000円引き（受付2027年3月31日まで・作業は4月30日まで・公式サイトの対象見積りフォームからの注文のみ。電話・店舗への直接注文・定期清掃は対象外）、12歳以下の子と同居または妊娠中の方は注文総額から3%OFFの子育て支援割（予約時の申告が必要）が掲載されています。併用については、キャンペーンのページは「その他の割引との併用はできません」、子育て支援割のページは「他の割引とも併用が可能」と記載が異なるため、予約時にご確認ください。",
+        src: "https://www.osoujikakumei.jp/news/archives/201",
+        checked: "2026-12-04",
       },
       // 2026-11-14: 「おそうじ革命 口コミ／評判」の上位（みん評・比較サイト）は第三者の評価を出しているのに、このページには評判の答えが無かった。出典を開いて確認できた数値だけを書く
       {
@@ -377,6 +384,14 @@ export default async function BrandPage({ params }: { params: Promise<{ brand: s
               {prices.notes.map((n) => (
                 <li key={n}>・{n}</li>
               ))}
+              {/* 2026-12-04: 割引の要約（詳細と併用の注意は検証ページ・FAQ） */}
+              {brand === "osoujikakumei" && (
+                <li>
+                  ・割引: エアコン2台目以降は1台につき最大2,000円引き。水回りメニューと同時注文でエアコン2,000円引き（2027年3月31日受付分まで・公式の対象見積りフォーム限定）、子育て支援割3%OFFもあります（併用の可否は公式の記載が分かれるため予約時に確認。
+                  <a href="https://www.osoujikakumei.jp/news/archives/201" target="_blank" rel="noopener noreferrer" className="underline text-primary">公式</a>・2026-12-04確認）。
+                  <a href="/review/osoujikakumei/" className="underline text-primary">割引と条件の詳細</a>
+                </li>
+              )}
             </ul>
           </div>
           <nav id="pref-index" className="mt-6" aria-label="都道府県から探す">
@@ -448,14 +463,14 @@ export default async function BrandPage({ params }: { params: Promise<{ brand: s
             <ul className="text-sm text-ink-soft leading-relaxed mt-3 space-y-1">
               <li>・予約は依頼日から半年先までが目安。翌日の予約も空き状況しだい</li>
               <li>・作業日前日などの事前連絡は行っていない（公式FAQ）</li>
-              <li>・支払い：現金・銀行振込・クレジットカード・交通系/電子マネー・コード決済など。対応する決済方法は店舗により異なるため事前に確認が必要</li>
+              <li>・支払い：一般家庭は現金・クレジットカード・電子マネー・交通系IC・各種ポイント（PayPayなどのバーコード決済にも対応と記載）。対応する決済方法は店舗により異なるため事前に確認が必要</li>
               <li>・最低出張料金は7,700円（作業料金がこれを下回る場合は差額を請求）。夕方〜夜の作業は時間外料金がかかる場合あり</li>
             </ul>
             <p className="text-xs text-muted mt-3">
               出典：
               <a href="https://www.osoujikakumei.jp/support/first-time" className="underline" target="_blank" rel="noopener noreferrer">おそうじ革命「初めての方へ」</a>・
               <a href="https://www.osoujikakumei.jp/support/faq/" className="underline" target="_blank" rel="noopener noreferrer">よくある質問</a>・
-              <a href="https://www.osoujikakumei.jp/price/" className="underline" target="_blank" rel="noopener noreferrer">料金</a>（2026年11月24日確認）
+              <a href="https://www.osoujikakumei.jp/price/" className="underline" target="_blank" rel="noopener noreferrer">料金</a>（2026年12月4日確認）
             </p>
           </div>
         </section>
