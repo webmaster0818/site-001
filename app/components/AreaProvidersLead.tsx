@@ -311,7 +311,7 @@ export default function AreaProvidersLead({ slug, breadcrumbLd = true }: { slug:
                     <td>北区唐櫃六甲台</td>
                     <td>0120-79-4033（無料通話）</td>
                     <td>8:00〜17:00・不定休</td>
-                    <td>評価 4.5・15件</td>
+                    <td>公式評価 4.5（15件）</td>
                   </tr>
                 </tbody>
               </table>
