@@ -255,7 +255,6 @@ export default function TokyoArea() {
  <div className="prose max-w-4xl mx-auto">
  <h2 className="text-3xl font-bold mb-6">東京都でハウスクリーニングを依頼する際の基本情報</h2>
  <p className="text-lg mb-4">
- 東京都は日本最大の都市であり、ハウスクリーニング業者の数も全国で最も多いエリアです。
  大手チェーンから地域密着型の個人業者まで、選択肢が豊富です。
  </p>
  <p className="text-lg mb-4">

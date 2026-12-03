@@ -5,6 +5,8 @@ import { withPageSocial } from "../../siteOpenGraph";
 const g = getDiyGuide("aircon-smell");
 
 export const metadata = withPageSocial({
+  // 2026-12-03 回復プラン step1: 固有の内容が少ない頁は noindex,follow（頁は残す・sitemap から外す）。growth/cleaning-recovery-20261203/pages.tsv
+  robots: { index: false, follow: true },
   alternates: { canonical: "https://cleaning-choices.com/guide-detail/aircon-smell/" },
   title: g.title,
   description: g.description,

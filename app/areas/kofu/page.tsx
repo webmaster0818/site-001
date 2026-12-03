@@ -5,6 +5,8 @@ import {Sparkles, Award, Shield, Zap } from "lucide-react";
 import CompanyShot from "../../components/CompanyShot";
 
 export const metadata = {
+  // 2026-12-03 回復プラン step1: 固有の内容が少ない頁は noindex,follow（頁は残す・sitemap から外す）。growth/cleaning-recovery-20261203/pages.tsv
+  robots: { index: false, follow: true },
  title: "甲府市のハウスクリーニング業者おすすめ比較 | クリーンナビ",
  description: "甲府市のハウスクリーニング業者を比較しています。店舗情報・料金相場・業者選びのポイントを掲載しています。",
  openGraph: {

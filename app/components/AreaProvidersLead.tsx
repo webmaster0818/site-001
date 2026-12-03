@@ -264,21 +264,21 @@ export default function AreaProvidersLead({ slug, breadcrumbLd = true }: { slug:
                     <td>北区大曽根</td>
                     <td>0120-800-445</td>
                     <td>8:00〜19:00・不定休</td>
-                    <td>評価 4.77・32件</td>
+                    <td>公式評価 4.77（32件）</td>
                   </tr>
                   <tr>
                     <th><a href="/provider/honpo-19386/" className="underline text-primary">中味鋺店</a></th>
                     <td>北区中味鋺</td>
                     <td>0120-63-4028</td>
                     <td>9:00〜19:00・不定休</td>
-                    <td>評価 4.89・18件</td>
+                    <td>公式評価 4.89（18件）</td>
                   </tr>
                   <tr>
                     <th><a href="/provider/honpo-13808/" className="underline text-primary">黒川店</a></th>
                     <td>北区黒川本通</td>
                     <td>052-508-4732</td>
                     <td>9:00〜20:00・不定休</td>
-                    <td>1件（評価点の表示なし）</td>
+                    <td>公式のクチコミ 1件（評価点の表示なし）</td>
                   </tr>
                 </tbody>
               </table>

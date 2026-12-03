@@ -5,6 +5,8 @@ import {Sparkles, Award, Shield, Zap } from "lucide-react";
 import CompanyShot from "../../components/CompanyShot";
 
 export const metadata = {
+  // 2026-12-03 回復プラン step1: 固有の内容が少ない頁は noindex,follow（頁は残す・sitemap から外す）。growth/cleaning-recovery-20261203/pages.tsv
+  robots: { index: false, follow: true },
  title: "阿倍野区のハウスクリーニング業者おすすめ比較｜エアコン・浴室・キッチン | クリーンナビ",
  description: "阿倍野区のハウスクリーニング業者を比較しています。店舗情報・料金相場・業者選びのポイントを掲載しています。",
  openGraph: {
@@ -279,7 +281,6 @@ export default function OsakaAbenoArea() {
  <h3 className="text-2xl font-bold mb-4 mt-8">あべのハルカスなどの商業地が発展しており、都心部特有の汚れへの対策が重要です</h3>
  <p className="text-lg mb-4">
  阿倍野区は大阪市の南部に位置し、あべのハルカスなど商業地が発展するエリアです。
- あべのハルカスは日本一高いビルで、大阪の新しいランドマークとして知られています。
  天王寺に隣接し、大阪市の中心部として発展しており、人通り・車通りが多い環境です。
  都心部のため、排気ガスや都市汚れが窓ガラスやエアコンに付着しやすい環境です。
  特に幹線道路沿いでは、排気ガスや黄砂、PM2.5などの汚れが蓄積しやすくなります。

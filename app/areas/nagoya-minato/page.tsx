@@ -5,6 +5,8 @@ import {Sparkles, Award, Shield, Zap } from "lucide-react";
 import CompanyShot from "../../components/CompanyShot";
 
 export const metadata = {
+  // 2026-12-03 回復プラン step1: 固有の内容が少ない頁は noindex,follow（頁は残す・sitemap から外す）。growth/cleaning-recovery-20261203/pages.tsv
+  robots: { index: false, follow: true },
  title: "名古屋市港区のハウスクリーニング業者おすすめ比較｜エアコン・浴室・キッチン | クリーンナビ",
  description: "港区のハウスクリーニング業者を比較しています。店舗情報・料金相場・業者選びのポイントを掲載しています。",
  openGraph: {
@@ -279,7 +281,6 @@ export default function NagoyaMinatoArea() {
  <h3 className="text-2xl font-bold mb-4 mt-8">伊勢湾の臨海部では、塩害への対策が重要です</h3>
  <p className="text-lg mb-4">
  港区は名古屋市の南西部に位置し、名古屋港など伊勢湾臨海部の港湾地区です。
- 名古屋港は日本最大の貿易港で、多くの貨物船やコンテナが行き交います。
  伊勢湾に面しているため、海風が強く、塩分を含んだ空気が常に吹き付ける環境です。
  塩害により、窓ガラス、サッシ、外壁、エアコン室外機などに塩分が付着し、腐食や劣化が進みやすくなります。
  特に台風や強風時は、塩分濃度が高くなるため、台風後は速やかに清掃することが重要です。

@@ -35,6 +35,8 @@ export async function generateMetadata({
     alternates: {
       canonical: `https://cleaning-choices.com/company/${id}/`,
     },
+    // 2026-12-03 回復プラン step1: 固有の内容が少なく /brand/・/review/ と重なるため 6頁とも noindex,follow（頁は残す・sitemap から外す）
+    robots: { index: false, follow: true },
   });
 }
 

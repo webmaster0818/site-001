@@ -7,6 +7,8 @@ const TITLE = "呉市のハウスクリーニング業者おすすめ比較｜�
 const DESCRIPTION = "呉市のハウスクリーニング2店舗を比較。エアコンクリーニングの公式標準料金はおそうじ本舗 14,300円・ダスキン 15,400円・おそうじ革命 9,980円（税込・2026年12月1日確認）。浴室・キッチンの料金と公式の店舗一覧との照合も掲載。";
 
 export const metadata = withPageSocial({
+  // 2026-12-03 回復プラン step1: 固有の内容が少ない頁は noindex,follow（頁は残す・sitemap から外す）。growth/cleaning-recovery-20261203/pages.tsv
+  robots: { index: false, follow: true },
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: "https://cleaning-choices.com/areas/kure/" },

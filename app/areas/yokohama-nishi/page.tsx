@@ -5,6 +5,8 @@ import {Sparkles, Award, Shield, Zap } from "lucide-react";
 import CompanyShot from "../../components/CompanyShot";
 
 export const metadata = {
+  // 2026-12-03 回復プラン step1: 固有の内容が少ない頁は noindex,follow（頁は残す・sitemap から外す）。growth/cleaning-recovery-20261203/pages.tsv
+  robots: { index: false, follow: true },
  title: "横浜市西区のハウスクリーニング業者おすすめ比較 | クリーンナビ",
  description: "西区のハウスクリーニング業者を比較しています。店舗情報・料金相場・業者選びのポイントを掲載しています。",
  openGraph: {
@@ -297,7 +299,6 @@ export default function YokohamaNishiArea() {
  <h3 className="text-2xl font-bold mb-4 mt-8">横浜の中心地で、業者の選択肢が豊富です</h3>
  <p className="text-lg mb-4">
  西区は横浜市の中心部で、横浜駅やみなとみらいなど交通の便が良好です。
- 横浜駅は日本有数のターミナル駅で、多くの路線が乗り入れています。
  多くのハウスクリーニング業者が営業しており、大手チェーンから地域密着型まで選択肢が豊富です。
  即日対応が可能な業者もあり、複数社を比較して依頼先を選びやすい環境です。
  </p>
