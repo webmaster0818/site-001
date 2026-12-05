@@ -1,6 +1,7 @@
 import { CAPTURE_DATE_JA } from "../../data/capture-date";
 import Link from "next/link";
 import AreaProvidersLead from "../../components/AreaProvidersLead";
+import AreaCoverageTable from "../../components/AreaCoverageTable";
 import OosoujiPriceAnswer from "../../components/OosoujiPriceAnswer";
 import {Sparkles, Award, Shield, Zap } from "lucide-react";
 import CompanyShot from "../../components/CompanyShot";
@@ -218,94 +219,11 @@ export default function TokyoChiyodaArea() {
  </div>
  </section>
 
- {/* 業者比較テーブル */}
- <section className="py-16 bg-base-200">
- <div className="container mx-auto px-4">
- <h2 className="text-3xl font-bold text-center mb-12">おすすめ業者比較</h2>
- <div className="overflow-x-auto">
- <table className="table table-zebra w-full max-w-6xl mx-auto bg-white">
- <thead>
- <tr>
- <th className="text-lg">業者名</th>
- <th className="text-lg">キッチン</th>
- <th className="text-lg">浴室</th>
- <th className="text-lg">トイレ</th>
- </tr>
- </thead>
- <tbody>
- {companies.map((company, index) =>{
- const Icon = companyIcons[index % companyIcons.length];
- const gradient = companyColors[index % companyColors.length];
- return (
- <tr key={company.name} className="hover">
- <td>
- <div className="flex items-center gap-3">
- <CompanyShot name={company.name} compact />
- <span className="font-bold text-lg">{company.name}</span>
- </div>
- </td>
- <td className="text-lg">{company.kitchen}</td>
- <td className="text-lg">{company.bathroom}</td>
- <td className="text-lg">{company.toilet}</td>
- </tr>
- );
- })}
- </tbody>
- </table>
- <p className="text-xs text-gray-500 mt-2 max-w-6xl mx-auto">画像は各社公式サイトのトップページを当サイトが撮影したものです（{CAPTURE_DATE_JA}時点）。料金は各社公式サイトの表記です。</p>
- </div>
- </div>
- </section>
 
- {/* 各業者詳細 */}
- <section className="py-16">
- <div className="container mx-auto px-4">
- <h2 className="text-3xl font-bold text-center mb-12">各業者の詳細</h2>
- <div className="grid grid-cols-1 gap-8 max-w-6xl mx-auto">
- {companies.map((company, index) =>{
- const Icon = companyIcons[index % companyIcons.length];
- const gradient = companyColors[index % companyColors.length];
- return (
- <div key={company.name} className="card bg-base-100 shadow-xl">
- <div className="card-body">
- <div className="flex items-center gap-3 mb-4">
- <CompanyShot name={company.name} />
- <div>
- <h3 className="card-title text-2xl">{company.name}</h3>
- {company.name === "おそうじ革命" && <a href="/review/osoujikakumei/" className="link link-primary text-sm">おそうじ革命の口コミ・評判を公式情報で検証</a>}
- {company.website && (<a href={company.website} target="_blank"rel="noopener noreferrer"className="text-sm text-primary hover:underline">
- 公式サイト →
- </a>)}
- </div>
- </div>
- 
- <p className="text-base mb-4 text-gray-700">{company.description}</p>
- 
- <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
- <div>
- <h4 className="font-bold mb-2">料金目安</h4>
- <div className="space-y-1 text-sm">
- <p><span className="text-gray-600">キッチン:</span>{company.kitchen}</p>
- <p><span className="text-gray-600">浴室:</span>{company.bathroom}</p>
- <p><span className="text-gray-600">トイレ:</span>{company.toilet}</p>
- </div>
- </div>
- 
- <div>
- <h4 className="font-bold mb-2">営業情報</h4>
- <div className="space-y-1 text-sm">
- <p><span className="text-gray-600">営業時間:</span>{company.hours}</p>
- <p className="text-xs text-gray-600 mt-2">{company.services}</p>
- </div>
- </div>
- </div>
- </div>
- </div>
- );
- })}
- </div>
- </div>
- </section>
+ <AreaCoverageTable slug="tokyo-chiyoda" />
+
+
+
 
  {/* エリア特有のポイント */}
  <section className="py-16 bg-base-100">
@@ -532,35 +450,7 @@ export default function TokyoChiyodaArea() {
  </div>
  </section>
 
- {/* 料金相場 */}
- <section className="py-16 bg-base-200">
- <div className="container mx-auto px-4">
- <h2 className="text-3xl font-bold text-center mb-12">千代田区の料金相場</h2>
- <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
- <div className="card bg-base-100 shadow-lg">
- <div className="card-body text-center">
- <h3 className="text-xl font-bold mb-2">エアコン</h3>
- <p className="text-3xl font-bold text-primary">8,000円〜</p>
- <p className="text-sm text-gray-600">1台あたり</p>
- </div>
- </div>
- <div className="card bg-base-100 shadow-lg">
- <div className="card-body text-center">
- <h3 className="text-xl font-bold mb-2">浴室</h3>
- <p className="text-3xl font-bold text-primary">12,000円〜</p>
- <p className="text-sm text-gray-600">一式</p>
- </div>
- </div>
- <div className="card bg-base-100 shadow-lg">
- <div className="card-body text-center">
- <h3 className="text-xl font-bold mb-2">キッチン</h3>
- <p className="text-3xl font-bold text-primary">10,000円〜</p>
- <p className="text-sm text-gray-600">一式</p>
- </div>
- </div>
- </div>
- </div>
- </section>
+
 
  {/* 対応エリア */}
  <section className="py-16 bg-base-100">

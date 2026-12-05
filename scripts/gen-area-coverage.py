@@ -27,6 +27,8 @@ OUT = ROOT / "app" / "data" / "areaCoverage.json"
 
 BATCHES = {
     "2026-12-03": [l.split("\t")[1] for l in (SRC / "targets.tsv").read_text(encoding="utf-8").strip().split("\n")[1:]],
+    # 2026-12-05: 残りのエリア（targets2.tsv・列は slug label kind ...）
+    "2026-12-05": [l.split("\t")[0] for l in (SRC / "targets2.tsv").read_text(encoding="utf-8").strip().split("\n")[1:]],
 }
 
 EXCLUDE = {"housecleaning110"}
@@ -91,6 +93,9 @@ def main():
     cov = list(csv.DictReader(open(SRC / "coverage.tsv", encoding="utf-8"), delimiter="\t"))
     stores = {r["city"]: r for r in csv.DictReader(open(SRC / "store-summary.tsv", encoding="utf-8"), delimiter="\t")}
     targets = {l.split("\t")[1]: l.split("\t") for l in (SRC / "targets.tsv").read_text(encoding="utf-8").strip().split("\n")[1:]}
+    for l in (SRC / "targets2.tsv").read_text(encoding="utf-8").strip().split("\n")[1:]:
+        f = l.split("\t")
+        targets.setdefault(f[0], ["", f[0], f[1], f[2]])
     slugs = [s for b in BATCHES.values() for s in b]
 
     out = {}
@@ -156,7 +161,7 @@ def main():
         out[area] = {
             "label": targets[area][2] if area in targets else area,
             "kind": targets[area][3] if area in targets else "",
-            "checkedAt": "2026-12-03",
+            "checkedAt": min([x["checkedAt"] for x in rows] or ["2026-12-03"]),
             "rows": rows,
             "outOfArea": outside,
             "stores": {k: st[k] for k in st} if st else None,

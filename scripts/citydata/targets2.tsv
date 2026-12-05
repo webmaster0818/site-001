@@ -1,0 +1,187 @@
+slug	label	kind	pref	parent_city	match_terms	pre_drop	stores
+tottori	鳥取県	pref	鳥取県			32	10
+toyama-ken	富山県	pref	富山県			32	20
+yamaguchi	山口県	pref	山口県			32	30
+iwate	岩手県	pref	岩手県			31	36
+saga	佐賀県	pref	佐賀県			30	19
+sendai	仙台市	city	宮城県		仙台市	27	44
+himeji	姫路市	city	兵庫県		姫路市	24	18
+yamagata	山形県	pref	山形県			24	30
+fukui-ken	福井県	pref	福井県			23	21
+nara	奈良県	pref	奈良県			23	33
+tokyo-chiyoda	千代田区	ward	東京都		東京都千代田区	20	5
+tokyo-chuo	中央区	ward	東京都		東京都中央区	20	13
+shizuoka	静岡県	pref	静岡県			19	100
+wakayama-ken	和歌山県	pref	和歌山県			18	22
+yokohama-totsuka	横浜市戸塚区	ward	神奈川県	横浜市	横浜市戸塚区	17	7
+kawasaki-asao	川崎市麻生区	ward	神奈川県	川崎市	川崎市麻生区	15	8
+nagasaki	長崎県	pref	長崎県			15	22
+yokohama-kanagawa	横浜市神奈川区	ward	神奈川県	横浜市	横浜市神奈川区	15	2
+saitama-omiya	さいたま市大宮区	ward	埼玉県		さいたま市大宮区	14	6
+toyonaka	豊中市	city	大阪府		豊中市	14	13
+hiroshima-ken	広島県	pref	広島県			13	55
+osaka-suminoe	大阪市住之江区	ward	大阪府		大阪市住之江区	13	3
+fukuoka-hakata	福岡市博多区	ward	福岡県		福岡市博多区	12	12
+sendai-aoba	仙台市青葉区	ward	宮城県	仙台市	仙台市青葉区	12	14
+yokohama-tsuzuki	横浜市都筑区	ward	神奈川県	横浜市	横浜市都筑区	12	9
+tokyo-setagaya	世田谷区	ward	東京都		東京都世田谷区	11	40
+oita-ken	大分県	pref	大分県			10	22
+osaka-fukushima	大阪市福島区	ward	大阪府		大阪市福島区	8	5
+tokyo-edogawa	江戸川区	ward	東京都		東京都江戸川区	8	25
+tokyo-meguro	目黒区	ward	東京都		東京都目黒区	8	17
+yokohama-naka	横浜市中区	ward	神奈川県	横浜市	横浜市中区	8	6
+kawasaki-saiwai	川崎市幸区	ward	神奈川県	川崎市	川崎市幸区	7	8
+kumamoto-ken	熊本県	pref	熊本県			7	48
+okayama-ken	岡山県	pref	岡山県			7	40
+osaka-yodogawa	大阪市淀川区	ward	大阪府		大阪市淀川区	7	5
+shimane	島根県	pref	島根県			7	16
+osaka-chuo	大阪市中央区	ward	大阪府		大阪市中央区	6	4
+tokyo-suginami	杉並区	ward	東京都		東京都杉並区	6	22
+oita	大分市	city	大分県		大分市	5	11
+tokushima	徳島県	pref	徳島県			5	19
+tokyo-koto	江東区	ward	東京都		東京都江東区	5	21
+tokyo-sumida	墨田区	ward	東京都		東京都墨田区	5	11
+toyama	富山市	city	富山県		富山市	5	9
+chiba-wakaba	千葉市若葉区	ward	千葉県		千葉市若葉区	4	7
+osaka-asahi	大阪市旭区	ward	大阪府		大阪市旭区	4	4
+osaka-miyakojima	大阪市都島区	ward	大阪府		大阪市都島区	4	4
+saitama-iwatsuki	さいたま市岩槻区	ward	埼玉県		さいたま市岩槻区	4	5
+tokyo-shinjuku	新宿区	ward	東京都		東京都新宿区	4	18
+yamanashi	山梨県	pref	山梨県			4	20
+okayama-kita	岡山市北区	ward	岡山県	岡山市	岡山市北区	3	9
+osaka-sumiyoshi	大阪市住吉区	ward	大阪府		大阪市住吉区	3	5
+tokyo-minato	港区	ward	東京都		東京都港区	3	22
+yokohama-kohoku	横浜市港北区	ward	神奈川県	横浜市	横浜市港北区	3	10
+fukushima	福島県	pref	福島県			2	58
+gifu-ken	岐阜県	pref	岐阜県			2	46
+hiroshima	広島市	city	広島県		広島市	2	33
+hokkaido	北海道	pref	北海道			2	129
+kochi-ken	高知県	pref	高知県			2	15
+kyoto-minami	京都市南区	ward	京都府	京都市	京都市南区	2	4
+sapporo-shiroishi	札幌市白石区	ward	北海道	札幌市	札幌市白石区	2	8
+yokohama-konan	横浜市港南区	ward	神奈川県	横浜市	横浜市港南区	2	5
+aomori	青森県	pref	青森県			1	31
+ibaraki	茨城県	pref	茨城県			1	84
+ishikawa	石川県	pref	石川県			1	21
+kagoshima-ken	鹿児島県	pref	鹿児島県			1	45
+kyoto-kamigyo	京都市上京区	ward	京都府	京都市	京都市上京区	1	4
+miyazaki-ken	宮崎県	pref	宮崎県			1	31
+okinawa	沖縄県	pref	沖縄県			1	42
+sagamihara-chuo	相模原市中央区	ward	神奈川県		相模原市中央区	1	7
+tokyo-kita	北区	ward	東京都		東京都北区	1	14
+yokohama-asahi	横浜市旭区	ward	神奈川県	横浜市	横浜市旭区	1	4
+akita	秋田県	pref	秋田県			0	29
+amagasaki	尼崎市	city	兵庫県		尼崎市	0	16
+chiba-chuo	千葉市中央区	ward	千葉県		千葉市中央区	0	8
+chiba-inage	千葉市稲毛区	ward	千葉県		千葉市稲毛区	0	6
+chiba-midori	千葉市緑区	ward	千葉県		千葉市緑区	0	5
+ehime	愛媛県	pref	愛媛県			0	29
+fujisawa	藤沢市	city	神奈川県		藤沢市	0	14
+fukui	福井市	city	福井県		福井市	0	8
+fukuoka-chuo	福岡市中央区	ward	福岡県		福岡市中央区	0	9
+fukuoka-higashi	福岡市東区	ward	福岡県		福岡市東区	0	9
+fukuoka-minami	福岡市南区	ward	福岡県		福岡市南区	0	10
+fukuoka-nishi	福岡市西区	ward	福岡県		福岡市西区	0	7
+fukuoka-sawara	福岡市早良区	ward	福岡県		福岡市早良区	0	6
+funabashi	船橋市	city	千葉県		船橋市	0	21
+gifu	岐阜市	city	岐阜県		岐阜市	0	13
+hachioji	八王子市	city	東京都		八王子市	0	18
+higashiosaka	東大阪市	city	大阪府		東大阪市	0	12
+hirakata	枚方市	city	大阪府		枚方市	0	12
+hiroshima-asaminami	広島市安佐南区	ward	広島県	広島市	広島市安佐南区	0	6
+hiroshima-naka	広島市中区	ward	広島県	広島市	広島市中区	0	4
+hiroshima-nishi	広島市西区	ward	広島県	広島市	広島市西区	0	6
+ichihara	市原市	city	千葉県		市原市	0	9
+ichikawa	市川市	city	千葉県		市川市	0	17
+kagoshima	鹿児島市	city	鹿児島県		鹿児島市	0	22
+kanazawa	金沢市	city	石川県		金沢市	0	11
+kawagoe	川越市	city	埼玉県		川越市	0	12
+kawasaki-miyamae	川崎市宮前区	ward	神奈川県	川崎市	川崎市宮前区	0	5
+kawasaki-nakahara	川崎市中原区	ward	神奈川県	川崎市	川崎市中原区	0	6
+kawasaki-takatsu	川崎市高津区	ward	神奈川県	川崎市	川崎市高津区	0	4
+kawasaki-tama	川崎市多摩区	ward	神奈川県	川崎市	川崎市多摩区	0	4
+kitakyushu-kokurakita	北九州市小倉北区	ward	福岡県		北九州市小倉北区	0	5
+kitakyushu-kokuraminami	北九州市小倉南区	ward	福岡県		北九州市小倉南区	0	6
+kitakyushu-yahatanishi	北九州市八幡西区	ward	福岡県		北九州市八幡西区	0	7
+kobe-chuo	神戸市中央区	ward	兵庫県		神戸市中央区	0	6
+kobe-higashinada	神戸市東灘区	ward	兵庫県		神戸市東灘区	0	7
+kobe-nada	神戸市灘区	ward	兵庫県		神戸市灘区	0	4
+kobe-nishi	神戸市西区	ward	兵庫県		神戸市西区	0	6
+kobe-tarumi	神戸市垂水区	ward	兵庫県		神戸市垂水区	0	4
+kochi	高知市	city	高知県		高知市	0	13
+koshigaya	越谷市	city	埼玉県		越谷市	0	11
+kumamoto-chuo	熊本市中央区	ward	熊本県	熊本市	熊本市中央区	0	7
+kumamoto-higashi	熊本市東区	ward	熊本県	熊本市	熊本市東区	0	8
+kumamoto-kita	熊本市北区	ward	熊本県	熊本市	熊本市北区	0	4
+kumamoto	熊本市	city	熊本県		熊本市	0	24
+kyoto-city	京都市	city	京都府		京都市	0	46
+kyoto-fushimi	京都市伏見区	ward	京都府	京都市	京都市伏見区	0	9
+kyoto-nakagyo	京都市中京区	ward	京都府	京都市	京都市中京区	0	4
+kyoto-nishikyo	京都市西京区	ward	京都府	京都市	京都市西京区	0	6
+kyoto-sakyo	京都市左京区	ward	京都府	京都市	京都市左京区	0	5
+kyoto-yamashina	京都市山科区	ward	京都府	京都市	京都市山科区	0	6
+machida	町田市	city	東京都		町田市	0	15
+matsudo	松戸市	city	千葉県		松戸市	0	17
+matsuyama	松山市	city	愛媛県		松山市	0	14
+miyazaki	宮崎市	city	宮崎県		宮崎市	0	13
+nagano	長野市	city	長野県		長野市	0	16
+nagoya-chikusa	名古屋市千種区	ward	愛知県		名古屋市千種区	0	7
+nagoya-meito	名古屋市名東区	ward	愛知県		名古屋市名東区	0	6
+nagoya-midori	名古屋市緑区	ward	愛知県		名古屋市緑区	0	8
+nagoya-minami	名古屋市南区	ward	愛知県		名古屋市南区	0	5
+nagoya-moriyama	名古屋市守山区	ward	愛知県		名古屋市守山区	0	5
+nagoya-nakaku	名古屋市中区	ward	愛知県		名古屋市中区	0	5
+nagoya-nakamura	名古屋市中村区	ward	愛知県		名古屋市中村区	0	4
+nagoya-nishi	名古屋市西区	ward	愛知県		名古屋市西区	0	6
+nagoya-showa	名古屋市昭和区	ward	愛知県		名古屋市昭和区	0	4
+nagoya-tempaku	名古屋市天白区	ward	愛知県		名古屋市天白区	0	6
+naha	那覇市	city	沖縄県		那覇市	0	13
+niigata-akiha	新潟市秋葉区	ward	新潟県		新潟市秋葉区	0	4
+niigata-chuo	新潟市中央区	ward	新潟県		新潟市中央区	0	6
+niigata-higashi	新潟市東区	ward	新潟県		新潟市東区	0	4
+niigata-nishi	新潟市西区	ward	新潟県		新潟市西区	0	5
+nishinomiya	西宮市	city	兵庫県		西宮市	0	13
+okayama-naka	岡山市中区	ward	岡山県	岡山市	岡山市中区	0	5
+okayama	岡山市	city	岡山県		岡山市	0	18
+osaka-higashiyodogawa	大阪市東淀川区	ward	大阪府		大阪市東淀川区	0	6
+osaka-hirano	大阪市平野区	ward	大阪府		大阪市平野区	0	6
+osaka-joto	大阪市城東区	ward	大阪府		大阪市城東区	0	4
+osaka-nishi	大阪市西区	ward	大阪府		大阪市西区	0	5
+osaka-tsurumi	大阪市鶴見区	ward	大阪府		大阪市鶴見区	0	5
+sagamihara-midori	相模原市緑区	ward	神奈川県		相模原市緑区	0	4
+sagamihara-minami	相模原市南区	ward	神奈川県		相模原市南区	0	6
+saitama-chuo	さいたま市中央区	ward	埼玉県		さいたま市中央区	0	4
+saitama-kita	さいたま市北区	ward	埼玉県		さいたま市北区	0	7
+saitama-minami	さいたま市南区	ward	埼玉県		さいたま市南区	0	7
+saitama-sakura	さいたま市桜区	ward	埼玉県		さいたま市桜区	0	4
+sapporo-atsubetsu	札幌市厚別区	ward	北海道	札幌市	札幌市厚別区	0	4
+sapporo-chuo	札幌市中央区	ward	北海道	札幌市	札幌市中央区	0	7
+sapporo-higashi	札幌市東区	ward	北海道	札幌市	札幌市東区	0	7
+sapporo-kita	札幌市北区	ward	北海道	札幌市	札幌市北区	0	5
+sapporo-kiyota	札幌市清田区	ward	北海道	札幌市	札幌市清田区	0	4
+sapporo-toyohira	札幌市豊平区	ward	北海道	札幌市	札幌市豊平区	0	7
+sendai-izumi	仙台市泉区	ward	宮城県	仙台市	仙台市泉区	0	8
+sendai-miyagino	仙台市宮城野区	ward	宮城県	仙台市	仙台市宮城野区	0	6
+sendai-taihaku	仙台市太白区	ward	宮城県	仙台市	仙台市太白区	0	10
+sendai-wakabayashi	仙台市若林区	ward	宮城県	仙台市	仙台市若林区	0	6
+shizuoka-aoi	静岡市葵区	ward	静岡県		静岡市葵区	0	10
+shizuoka-shimizu	静岡市清水区	ward	静岡県		静岡市清水区	0	7
+shizuoka-suruga	静岡市駿河区	ward	静岡県		静岡市駿河区	0	7
+suita	吹田市	city	大阪府		吹田市	0	12
+takamatsu	高松市	city	香川県		高松市	0	16
+takatsuki	高槻市	city	大阪府		高槻市	0	8
+tokorozawa	所沢市	city	埼玉県		所沢市	0	10
+tokyo-adachi	足立区	ward	東京都		東京都足立区	0	25
+tokyo-arakawa	荒川区	ward	東京都		東京都荒川区	0	11
+tokyo-itabashi	板橋区	ward	東京都		東京都板橋区	0	21
+tokyo-katsushika	葛飾区	ward	東京都		東京都葛飾区	0	13
+tokyo-nerima	練馬区	ward	東京都		東京都練馬区	0	26
+tokyo-ota	大田区	ward	東京都		東京都大田区	0	30
+tokyo-shibuya	渋谷区	ward	東京都		東京都渋谷区	0	10
+tokyo-shinagawa	品川区	ward	東京都		東京都品川区	0	18
+tokyo-taito	台東区	ward	東京都		東京都台東区	0	8
+yokohama-isogo	横浜市磯子区	ward	神奈川県	横浜市	横浜市磯子区	0	4
+yokohama-kanazawa	横浜市金沢区	ward	神奈川県	横浜市	横浜市金沢区	0	5
+yokohama-sakae	横浜市栄区	ward	神奈川県	横浜市	横浜市栄区	0	5
+yokohama-tsurumi	横浜市鶴見区	ward	神奈川県	横浜市	横浜市鶴見区	0	14
+yokosuka	横須賀市	city	神奈川県		横須賀市	0	8

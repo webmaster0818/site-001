@@ -1,5 +1,6 @@
 import Link from "next/link";
 import AreaProvidersLead from "../../components/AreaProvidersLead";
+import AreaCoverageTable from "../../components/AreaCoverageTable";
 import OosoujiPriceAnswer from "../../components/OosoujiPriceAnswer";
 import SeasonalCleaningNote from "../../components/SeasonalCleaningNote";
 import { Sparkles, Award, Shield, Zap } from "lucide-react";
@@ -201,42 +202,9 @@ export default function TokyominatoArea() {
           </div>
         </div>
       </section>
-      <section className="py-16 bg-base-200">
-        <div className="container mx-auto px-4">
-          <h2 className="text-3xl font-bold text-center mb-12">おすすめ業者比較</h2>
-          <div className="overflow-x-auto">
-            <table className="table table-zebra w-full max-w-6xl mx-auto bg-white">
-              <thead>
-                <tr>
-                  <th>業者名</th>
-                  <th>キッチン</th>
-                  <th>浴室</th>
-                  <th>トイレ</th>
-                </tr>
-              </thead>
-              <tbody>
-                {companies.map((c, i) => {
-                  const Icon = companyIcons[i % companyIcons.length];
-                  const gradient = companyColors[i % companyColors.length];
-                  return (
-                    <tr key={i}>
-                      <td>
-                        <div className="flex items-center gap-3">
-                          <CompanyShot name={c.name} compact />
-                          <span className="font-bold text-lg">{c.name}</span>
-                        </div>
-                      </td>
-                      <td className="text-lg">{c.kitchen}</td>
-                      <td className="text-lg">{c.bathroom}</td>
-                      <td className="text-lg">{c.toilet}</td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </section>
+
+ <AreaCoverageTable slug="tokyo-minato" />
+
       <section className="py-16">
         <div className="container mx-auto px-4">
           <h2 className="text-2xl font-bold text-center mb-8">対応エリア</h2>
@@ -246,58 +214,9 @@ export default function TokyominatoArea() {
         </div>
       </section>
 
-      {/* 各業者詳細 */}
-      <section className="py-16 bg-base-200">
-        <div className="container mx-auto px-4">
-          <h2 className="text-3xl font-bold text-center mb-12">おすすめ業者詳細</h2>
-          <div className="space-y-8 max-w-4xl mx-auto">
-            {companies.map((company, index) => {
-              const Icon = companyIcons[index % companyIcons.length];
-              const gradient = companyColors[index % companyColors.length];
-              return (
-                <div key={index} className="card bg-base-100 shadow-xl hover:shadow-2xl transition-all">
-                  <div className="card-body">
-                    <div className="flex items-start gap-4">
-                      <CompanyShot name={company.name} />
-                      <div className="flex-1">
-                        <h3 className="card-title text-2xl">{company.name}</h3>
- {company.name === "おそうじ革命" && <a href="/review/osoujikakumei/" className="link link-primary text-sm">おそうじ革命の口コミ・評判を公式情報で検証</a>}
-                        
-                      </div>
-                    </div>
-                    <div className="divider"></div>
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                      <div>
-                        <h4 className="font-bold mb-2">料金</h4>
-                        <ul className="space-y-1">
-                          <li>• キッチン: {company.kitchen}</li>
-                          <li>• 浴室: {company.bathroom}</li>
-                          <li>• トイレ: {company.toilet}</li>
-                        </ul>
-                      </div>
-                      
-                    </div>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-      </section>
 
-      <section className="py-16 bg-base-200">
-        <div className="container mx-auto px-4">
-          <div className="prose max-w-4xl mx-auto">
-            <h2 className="text-2xl font-bold mb-4">料金相場</h2>
-            <ul className="space-y-2">
-              <li>• エアコンクリーニング：10,000円〜15,000円</li>
-              <li>• キッチンクリーニング：18,000円〜20,000円</li>
-              <li>• 浴室クリーニング：19,000円〜22,000円</li>
-              <li>• トイレクリーニング：9,000円〜10,000円</li>
-            </ul>
-          </div>
-        </div>
-      </section>
+
+
       <section className="py-16 bg-gradient-to-r from-primary to-secondary text-white text-center">
         <div className="container mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">港区のハウスクリーニング業者を探す</h2>
