@@ -1,0 +1,4447 @@
+{
+ "aircon_wall": {
+  "rows": [
+   {
+    "company": "おそうじLabo",
+    "href": "/review/osouji-labo/",
+    "price": "9,800円（税込）",
+    "unit": "ノーマルタイプエアコン1台（通常価格）",
+    "notes": "初回限定8,800円、2台目以降7,800円/台。「このページを見た方限定の価格」と表記。対応エリアは大阪府・兵庫県の一部のみ。初回限定は通常価格から1,000円引き",
+    "sources": [
+     "https://osojilabo.com/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 9800,
+    "market": false
+   },
+   {
+    "company": "おそうじ革命",
+    "href": "/review/osoujikakumei/",
+    "price": "9,980円（税込）",
+    "unit": "壁掛けタイプ（お掃除機能なし）1台",
+    "notes": "表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円",
+    "sources": [
+     "https://www.osoujikakumei.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 9980,
+    "market": false
+   },
+   {
+    "company": "ハートクリーニング",
+    "href": "/review/heart-cleaning/",
+    "price": "通常15,180円→感謝価格10,780円（税込）",
+    "unit": "壁掛けエアコン（フィルターお掃除機能なし）・1台",
+    "notes": "2台目以降9,680円。防臭防カビコーティング3,300円→0円（今だけキャンペーン）。元値はトップページ（https://heart-clean.jp/）の表記「15,180円 ➡ 10,780円/税込・感謝価格28%OFF」。感謝価格の終了日の記載なし",
+    "sources": [
+     "https://heart-clean.jp/parts/air-conditioning.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 10780,
+    "market": false
+   },
+   {
+    "company": "アールクリーニング",
+    "href": "/review/r-cleaning/",
+    "price": "9,800円（税込10,780円）",
+    "unit": "ノーマルエアコン1台目",
+    "notes": "特別価格（12月10日までの受付）。通常価格19,350円（税込）。2台目以降8,800円（税込9,680円）/台。対象エリア内は出張費無料（エリア外3,000円〜）",
+    "sources": [
+     "https://www.r-cleaning.com/air-conditioner/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 10780,
+    "market": false
+   },
+   {
+    "company": "ミニメイド・サービス",
+    "href": "/review/minimaid/",
+    "price": "12,100円（税込）",
+    "unit": "壁掛け式（通常タイプ）1台",
+    "notes": "公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載。2026/4/7掲載「【先着30名】早割エアコンキャンペーン」（ハウスクリーニングページに「開催中のキャンペーン」としてリンク・期間記載なし・画像表記）で11,000円（税込）",
+    "sources": [
+     "https://www.minimaid.co.jp/service/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 12100,
+    "market": false
+   },
+   {
+    "company": "あなたの町のハウスクリーニング屋さん",
+    "href": "/review/machino-housecleaning/",
+    "price": "12,100円(税込)〜",
+    "unit": "壁掛けエアコン1台目",
+    "notes": "期間限定価格（期限の記載なし。トップでは¥14,300〜(税込)と併記）。2台目11,000円(税込)〜。「〜」付きは見積りで確定と記載",
+    "sources": [
+     "https://machino-housecleaning.com/service/air-conditioner/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 12100,
+    "market": false
+   },
+   {
+    "company": "CaSy（カジー）",
+    "href": "/review/casy/",
+    "price": "13,200円(税込)",
+    "unit": "標準タイプ1台",
+    "notes": "ページ表記「通常料金」。2台目以降2,200円引き。一覧ページは「13,200円〜（税込）」。駐車場がない場合は別途駐車料金（東京23区内1,980円・その他990円（税込））。",
+    "sources": [
+     "https://casy.co.jp/service/housecleaning/air-conditioner"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 13200,
+    "market": false
+   },
+   {
+    "company": "東京ガス",
+    "href": null,
+    "price": "13,200円（税込）",
+    "unit": "壁掛けエアコン（お掃除機能なし）1台",
+    "notes": "2台目以降9,900円（税込）。メニュー料金とは別に駐車場代がかかる（公式料金一覧に記載）",
+    "sources": [
+     "https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 13200,
+    "market": false
+   },
+   {
+    "company": "お掃除専門店クリーンクルー",
+    "href": "/review/cleancrew/",
+    "price": "標準価格：13,200(税込)",
+    "unit": "家庭用壁掛タイプ・1台",
+    "notes": "2台目以降：9,900(税込)（料金一覧・キャンペーンページ。キャンペーン期間2026年12月1日～12月31日）。ただし個別ページ（/air_conditioner/home_wall）は「2台以上 10,500（税込￥11,550）」と表記が不一致。年式15年以上は別途1台4,400円",
+    "sources": [
+     "https://www.cleancrew.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 13200,
+    "market": false
+   },
+   {
+    "company": "ハウスクリーニングのオン",
+    "href": "/review/on/",
+    "price": "13,200円（税込）",
+    "unit": "家庭用壁掛けエアコン1台",
+    "notes": "料金一覧は税込・定額（出張費別途なし）。トップに年末・新生活応援等のキャンペーン告知あり（料金表は通常価格）",
+    "sources": [
+     "https://al-on.com/sv/price.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 13200,
+    "market": false
+   },
+   {
+    "company": "ベアーズ",
+    "href": "/review/bears/",
+    "price": "14,190円（税込）",
+    "unit": "家庭用壁掛けエアコン 通常タイプ1台",
+    "notes": "料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。キャンペーン価格の設定なし（campaignWorkingFee空）",
+    "sources": [
+     "https://www.happy-bears.com/houseclean/aircon/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 14190,
+    "market": false
+   },
+   {
+    "company": "おそうじ本舗",
+    "href": "/brand/osoujihonpo/",
+    "price": "14,300（税込）／台",
+    "unit": "壁掛けタイプ（お掃除機能なし）1台",
+    "notes": "2台以上同時注文で12,100（税込）／台（まとめ割・同一世帯・家庭用壁掛けのみ・他割引と併用不可）。完全分解洗浄オプション+8,800（税込）／台。サービス内容と価格は予告無く変更する場合あり（公式記載）",
+    "sources": [
+     "https://www.osoujihonpo.com/house-cleaning/aircon/wall/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 14300,
+    "market": false
+   },
+   {
+    "company": "カジタク",
+    "href": "/review/kajitaku/",
+    "price": "14,300円",
+    "unit": "壁掛けエアコン スタンダード（お掃除機能なし）1台",
+    "notes": "2台以上は11,550円/台。ライト10,780円（本体分解なし）・プレミアム25,300円もあり。「今だけ最大6,270円OFF」表示あるが表示価格は14,300円で割引後価格の明示なし。本体価格に税込/税抜の明記なし（同ページのオプション・セットは税込表記）",
+    "sources": [
+     "https://www.kajitaku.com/house-cleaning/airconditioner/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ダスキン サービスマスター",
+    "href": "/review/duskin/",
+    "price": "15,400円（税抜14,000円）",
+    "unit": "家庭用壁掛けタイプ（幅120cm未満）お掃除機能なし1台",
+    "notes": "2台セットで25,300円（税抜23,000円）、3台目から追加1台ごとに12,650円（税抜11,500円）。幅120cm以上お掃除機能なし1台18,700円（税抜17,000円）。本体両側にファンがあるタイプ等はお掃除機能付きの料金",
+    "sources": [
+     "https://www.duskin.jp/servicemaster/spot/sm000010/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ナックダスキン",
+    "href": "/review/nac-duskin/",
+    "price": "15,400円～（税込）",
+    "unit": "壁掛けタイプ（幅120cm未満）",
+    "notes": "＋抗菌コートは18,150円（税込）。室外機は別途見積り。土日祝は別途休日料金加算・駐車できない場合は駐車料金負担・料金は標準的な金額（機種・素材・要望で変動）",
+    "sources": [
+     "https://nac-duskin.com/duskin-acclean/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "フォーエル",
+    "href": "/review/four-l/",
+    "price": "1台目 11,000円（税込）",
+    "unit": "家庭用壁掛け（ノーマルタイプ・横幅1m迄・お掃除機能なし）",
+    "notes": "キャンペーン価格（期間記載なし）。通常料金12,000円（税込）。2台目以降9,000円（税込）／台。抗菌・防カビコート+2,000円。サイドファン付き+5,000円",
+    "sources": [
+     "https://www.4l-japan.com/ac.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "エアコンクリーニング清風",
+    "href": "/review/seifu/",
+    "price": "13,200円",
+    "unit": "家庭用壁掛け スタンダードタイプ1台",
+    "notes": "料金表見出しが「金額（税込）」。税込・定額。キャンペーンページに「現在、期間限定キャンペーンは実施しておりません」（2021年よりキャンペーン価格を通常価格化）",
+    "sources": [
+     "https://seifu-ac.jp/menu/pricelist.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ワンヒッター",
+    "href": "/review/onehitter/",
+    "price": "10,780円",
+    "unit": "エアコン お掃除機能なし1台",
+    "notes": "税込。5〜7月・12月は全メニュー1台・1箇所あたり3,300円加算（12/5時点で加算期間）",
+    "sources": [
+     "https://one-hitter.jp/menu/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "お掃除マスター",
+    "href": "/review/osoujimaster/",
+    "price": "9,000円~",
+    "unit": "エアコン（タイプ区分の記載なし）",
+    "notes": "業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）",
+    "sources": [
+     "https://osoji-master.info/service/index.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミガクる（MIGXL）",
+    "href": "/review/migxl/",
+    "price": "8,200円/1台",
+    "unit": "家庭用壁掛け（スタンダード）",
+    "notes": "空室清掃とセットのオプション価格（単独利用の料金記載なし）。防カビ抗菌コート壁掛け1,000円。空室（引越し前後）清掃専門。税込表記",
+    "sources": [
+     "https://migxl.com/menu/option.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミツモア",
+    "href": "/review/meetsmore/",
+    "price": "相場 7,500～9,000円",
+    "unit": "壁掛け（お掃除機能なし）全国",
+    "notes": "マッチング型。事業者ごとの見積もり。相場は「直近2年間の見積もり料金より算出（2026年11月29日更新）」。税込/税抜の表記なし",
+    "sources": [
+     "https://meetsmore.com/services/air-conditioner-cleaning"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   },
+   {
+    "company": "ユアマイスター",
+    "href": null,
+    "price": "相場 8,000〜12,000円(税込)",
+    "unit": "通常タイプ",
+    "notes": "出店者マーケットプレイス。価格は出店者ごと。ページ表示の「料金の相場」（算出方法・更新日の記載なし）。公式「おまかせマイスター」エコノミープランは通常タイプ11,800円(税込)・2台目8,800円",
+    "sources": [
+     "https://yourmystar.jp/c0_1/c1_2/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   }
+  ],
+  "companies": 20,
+  "checkedAt": "2026-12-05",
+  "stats": {
+   "n": 12,
+   "min": 9800,
+   "median": 12650,
+   "max": 14300
+  }
+ },
+ "aircon_auto": {
+  "rows": [
+   {
+    "company": "あなたの町のハウスクリーニング屋さん",
+    "href": "/review/machino-housecleaning/",
+    "price": "+6,600円(税込)〜",
+    "unit": "お掃除機能付きエアコン1台（壁掛け料金への加算）",
+    "notes": "壁掛け12,100円(税込)〜に加算",
+    "sources": [
+     "https://machino-housecleaning.com/service/air-conditioner/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 6600,
+    "market": false
+   },
+   {
+    "company": "フォーエル",
+    "href": "/review/four-l/",
+    "price": "1台目 16,000円（税込）",
+    "unit": "フィルターお掃除機能付きエアコン",
+    "notes": "キャンペーン価格（期間記載なし）。通常料金18,000円（税込）。2台目以降14,000円（税込）／台",
+    "sources": [
+     "https://www.4l-japan.com/ac.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 16000,
+    "market": false
+   },
+   {
+    "company": "ハートクリーニング",
+    "href": "/review/heart-cleaning/",
+    "price": "17,380円（税込）",
+    "unit": "お掃除機能付（一部機種除く）・1台",
+    "notes": "シャープ機能付・富士通ノクリアXシリーズ・三菱FZシリーズなどは21,780円（税込）。元値・2台目割引の記載なし。ページに「※全て税込みの金額表記となります」",
+    "sources": [
+     "https://heart-clean.jp/parts/air-conditioning.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 17380,
+    "market": false
+   },
+   {
+    "company": "おそうじLabo",
+    "href": "/review/osouji-labo/",
+    "price": "18,000円（税込）",
+    "unit": "お掃除機能付きエアコン1台（通常価格）",
+    "notes": "初回限定17,000円、2台目以降16,000円/台。対応エリアは大阪府・兵庫県の一部のみ。初回限定は通常価格から1,000円引き",
+    "sources": [
+     "https://osojilabo.com/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 18000,
+    "market": false
+   },
+   {
+    "company": "おそうじ革命",
+    "href": "/review/osoujikakumei/",
+    "price": "18,700円（税込）",
+    "unit": "壁掛けお掃除機能付きタイプ1台",
+    "notes": "表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円",
+    "sources": [
+     "https://www.osoujikakumei.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 18700,
+    "market": false
+   },
+   {
+    "company": "ハウスクリーニングのオン",
+    "href": "/review/on/",
+    "price": "18,700円（税込）",
+    "unit": "家庭用壁掛けエアコン（フィルターお掃除機能付き）1台",
+    "notes": "料金一覧は税込・定額（出張費別途なし）。トップに年末・新生活応援等のキャンペーン告知あり（料金表は通常価格）",
+    "sources": [
+     "https://al-on.com/sv/price.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 18700,
+    "market": false
+   },
+   {
+    "company": "アールクリーニング",
+    "href": "/review/r-cleaning/",
+    "price": "17,000円（税込18,700円）",
+    "unit": "お掃除機能付きエアコン1台",
+    "notes": "特別価格（12月10日までの受付）。通常価格24,750円（税込）",
+    "sources": [
+     "https://www.r-cleaning.com/air-conditioner/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 18700,
+    "market": false
+   },
+   {
+    "company": "ミニメイド・サービス",
+    "href": "/review/minimaid/",
+    "price": "20,900円（税込）",
+    "unit": "壁掛け式（自動お掃除機能付）1台",
+    "notes": "公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載。2026/4/7掲載「【先着30名】早割エアコンキャンペーン」（ハウスクリーニングページに「開催中のキャンペーン」としてリンク・期間記載なし・画像表記）で19,800円（税込）",
+    "sources": [
+     "https://www.minimaid.co.jp/service/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 20900,
+    "market": false
+   },
+   {
+    "company": "ベアーズ",
+    "href": "/review/bears/",
+    "price": "21,780円（税込）",
+    "unit": "家庭用壁掛けエアコン お掃除機能付き1台",
+    "notes": "料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。",
+    "sources": [
+     "https://www.happy-bears.com/houseclean/aircon/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 21780,
+    "market": false
+   },
+   {
+    "company": "CaSy（カジー）",
+    "href": "/review/casy/",
+    "price": "21,780円(税込)",
+    "unit": "お掃除ロボ付きタイプ1台",
+    "notes": "2台目以降2,200円引き。一覧ページは「21,780円〜（税込）」。駐車場がない場合は別途駐車料金（東京23区内1,980円・その他990円（税込））。",
+    "sources": [
+     "https://casy.co.jp/service/housecleaning/air-conditioner"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 21780,
+    "market": false
+   },
+   {
+    "company": "東京ガス",
+    "href": null,
+    "price": "22,000円（税込）",
+    "unit": "壁掛けエアコン（お掃除機能付き）1台",
+    "notes": "2台目以降16,500円（税込）。ノクリアXシリーズ（ゼネラル製）は差額8,800円（税込）のオプション追加が必要",
+    "sources": [
+     "https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 22000,
+    "market": false
+   },
+   {
+    "company": "お掃除専門店クリーンクルー",
+    "href": "/review/cleancrew/",
+    "price": "標準価格：22,000(税込)",
+    "unit": "家庭用壁掛タイプ【お掃除機能付き】・1台",
+    "notes": "2台目以降：18,700(税込)",
+    "sources": [
+     "https://www.cleancrew.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 22000,
+    "market": false
+   },
+   {
+    "company": "おそうじ本舗",
+    "href": "/brand/osoujihonpo/",
+    "price": "24,200（税込）／台",
+    "unit": "壁掛けタイプ（お掃除機能付き）1台",
+    "notes": "2台以上同時注文で22,000（税込）／台（まとめ割）。サービス内容と価格は予告無く変更する場合あり（公式記載）",
+    "sources": [
+     "https://www.osoujihonpo.com/house-cleaning/aircon/wall/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 24200,
+    "market": false
+   },
+   {
+    "company": "ナックダスキン",
+    "href": "/review/nac-duskin/",
+    "price": "26,400円（税込）",
+    "unit": "フィルター自動お掃除機能付き 壁掛けタイプ（幅120cm未満）",
+    "notes": "＋抗菌コートは29,150円（税込）。土日祝は別途休日料金加算・駐車できない場合は駐車料金負担・料金は標準的な金額（機種・素材・要望で変動）",
+    "sources": [
+     "https://nac-duskin.com/duskin-acclean/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 26400,
+    "market": false
+   },
+   {
+    "company": "カジタク",
+    "href": "/review/kajitaku/",
+    "price": "25,080円",
+    "unit": "壁掛けエアコン スタンダード（お掃除機能あり）1台",
+    "notes": "2台以上は18,900円/台。プレミアム（お掃除機能あり）36,080円。本体価格に税込/税抜の明記なし（同ページのオプション・セットは税込表記）",
+    "sources": [
+     "https://www.kajitaku.com/house-cleaning/airconditioner/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ダスキン サービスマスター",
+    "href": "/review/duskin/",
+    "price": "26,400円（税抜24,000円）",
+    "unit": "フィルター自動お掃除機能（サイドファン等の付加機能）付きエアコン1台",
+    "notes": "2台セットで47,300円（税抜43,000円）、3台目から追加1台ごとに23,650円（税抜21,500円）。お掃除機能なし1台＋付き1台で36,300円（税抜33,000円）",
+    "sources": [
+     "https://www.duskin.jp/servicemaster/spot/sm000010/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "エアコンクリーニング清風",
+    "href": "/review/seifu/",
+    "price": "18,700円",
+    "unit": "家庭用壁掛け フィルターお掃除機能付き1台",
+    "notes": "料金表見出しが「金額（税込）」。税込・定額。キャンペーンページに「現在、期間限定キャンペーンは実施しておりません」（2021年よりキャンペーン価格を通常価格化）",
+    "sources": [
+     "https://seifu-ac.jp/menu/pricelist.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ワンヒッター",
+    "href": "/review/onehitter/",
+    "price": "17,380円",
+    "unit": "エアコン お掃除機能付き1台",
+    "notes": "税込。5〜7月・12月は全メニュー1台・1箇所あたり3,300円加算（12/5時点で加算期間）",
+    "sources": [
+     "https://one-hitter.jp/menu/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミガクる（MIGXL）",
+    "href": "/review/migxl/",
+    "price": "15,300円/1台",
+    "unit": "家庭用壁掛け（お掃除機能付き）",
+    "notes": "空室清掃とセットのオプション価格。空室（引越し前後）清掃専門。税込表記",
+    "sources": [
+     "https://migxl.com/menu/option.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミツモア",
+    "href": "/review/meetsmore/",
+    "price": "相場 12,000～15,000円",
+    "unit": "壁掛け（お掃除機能付き）全国",
+    "notes": "マッチング型。事業者ごとの見積もり。相場は「直近2年間の見積もり料金より算出（2026年11月29日更新）」。税込/税抜の表記なし",
+    "sources": [
+     "https://meetsmore.com/services/air-conditioner-cleaning"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   },
+   {
+    "company": "ユアマイスター",
+    "href": null,
+    "price": "相場 13,000〜17,000円(税込)",
+    "unit": "お掃除機能付き",
+    "notes": "出店者マーケットプレイス。価格は出店者ごと。ページ表示の「料金の相場」（算出方法・更新日の記載なし）。おまかせマイスターは17,800円(税込)",
+    "sources": [
+     "https://yourmystar.jp/c0_1/c1_2/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   }
+  ],
+  "companies": 19,
+  "checkedAt": "2026-12-05",
+  "stats": {
+   "n": 14,
+   "min": 6600,
+   "median": 19800,
+   "max": 26400
+  }
+ },
+ "aircon_ceiling": {
+  "rows": [
+   {
+    "company": "おそうじLabo",
+    "href": "/review/osouji-labo/",
+    "price": "13,800円（税込）",
+    "unit": "家庭用天井埋め込み型エアコン1台（通常価格）",
+    "notes": "初回限定12,800円、2台目以降11,800円/台。業務用天井埋め込み・天井吊り下げ26,000円",
+    "sources": [
+     "https://osojilabo.com/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 13800,
+    "market": false
+   },
+   {
+    "company": "ハートクリーニング",
+    "href": "/review/heart-cleaning/",
+    "price": "16,280円（税込）",
+    "unit": "家庭用埋込式1方向",
+    "notes": "家庭用埋込式2方向21,780円（税込）・業務用埋込天吊1方向・2方向・4方向27,500円（税込）。2方向の価格は画像表記（オファー画像を目視で読取）",
+    "sources": [
+     "https://heart-clean.jp/parts/air-conditioning/in-air-conditioning.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 16280,
+    "market": false
+   },
+   {
+    "company": "おそうじ革命",
+    "href": "/review/osoujikakumei/",
+    "price": "20,900円（税込）",
+    "unit": "家庭用天井埋め込み型",
+    "notes": "業務用天井埋め込み型（天カセ）26,400円・業務用天井吊り下げ型26,400円。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円",
+    "sources": [
+     "https://www.osoujikakumei.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 20900,
+    "market": false
+   },
+   {
+    "company": "アールクリーニング",
+    "href": "/review/r-cleaning/",
+    "price": "19,800円（税込21,780円）",
+    "unit": "家庭用埋込式1・2方向1台",
+    "notes": "感謝価格（期限の記載なし）。通常価格29,980円（税込）。天井埋込・天吊4方向29,800円（税込32,780円）/台（通常39,800円）",
+    "sources": [
+     "https://www.r-cleaning.com/in-air-conditioner/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 21780,
+    "market": false
+   },
+   {
+    "company": "お掃除専門店クリーンクルー",
+    "href": "/review/cleancrew/",
+    "price": "標準価格：26,400(税込)",
+    "unit": "家庭用埋込タイプ",
+    "notes": "2台目以降23,100。家庭用埋込【お掃除機能付き】31,900、業務用埋込4方向/1方向/2方向 各38,500、業務用天井吊り下げ39,600、業務用壁掛33,000（いずれも標準価格・税込）",
+    "sources": [
+     "https://www.cleancrew.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 26400,
+    "market": false
+   },
+   {
+    "company": "ハウスクリーニングのオン",
+    "href": "/review/on/",
+    "price": "26,400円（税込）",
+    "unit": "家庭用天井埋込エアコン1台",
+    "notes": "料金一覧は税込・定額（出張費別途なし）。トップに年末・新生活応援等のキャンペーン告知あり（料金表は通常価格）。業務用天井埋込36,300円",
+    "sources": [
+     "https://al-on.com/sv/price.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 26400,
+    "market": false
+   },
+   {
+    "company": "カジタク",
+    "href": "/review/kajitaku/",
+    "price": "27,500円（税込）",
+    "unit": "天井埋め込み（1〜2方向）お掃除機能なし1台",
+    "notes": "1〜2方向お掃除機能付き36,300円（税込）／4方向お掃除機能なし33,000円（税込）／4方向お掃除機能付き44,000円（税込）。ページ見出しは27,500円〜44,000円（税込）。業務用は対象外（空室クリーニングページ記載）",
+    "sources": [
+     "https://www.kajitaku.com/house-cleaning/airconditioner-ceiling/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 27500,
+    "market": false
+   },
+   {
+    "company": "東京ガス",
+    "href": null,
+    "price": "27,500円（税込）",
+    "unit": "天井埋め込みエアコン（お掃除機能なし・1方向）",
+    "notes": "2方向30,800円/4方向38,500円、お掃除機能付き1方向36,300円/2方向39,600円/4方向47,300円（いずれも税込）",
+    "sources": [
+     "https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 27500,
+    "market": false
+   },
+   {
+    "company": "ミニメイド・サービス",
+    "href": "/review/minimaid/",
+    "price": "27,500円（税込）",
+    "unit": "天井埋め込み式（１～２方向）",
+    "notes": "公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載。ハウスクリーニングページでは「天井埋め込み式（通常タイプ）」と表記。2026/4/7掲載「【先着30名】早割エアコンキャンペーン」（ハウスクリーニングページに「開催中のキャンペーン」としてリンク・期間記載なし・画像表記）で26,400円（税込）",
+    "sources": [
+     "https://www.minimaid.co.jp/service/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 27500,
+    "market": false
+   },
+   {
+    "company": "おそうじ本舗",
+    "href": "/brand/osoujihonpo/",
+    "price": "27,500（税込）／台",
+    "unit": "天井埋め込みタイプエアコン",
+    "notes": "お掃除機能付きは+8,800（税込）／台のオプション。まとめ割対象外。サービス内容と価格は予告無く変更する場合あり（公式記載）",
+    "sources": [
+     "https://www.osoujihonpo.com/house-cleaning/aircon/ceil/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 27500,
+    "market": false
+   },
+   {
+    "company": "あなたの町のハウスクリーニング屋さん",
+    "href": "/review/machino-housecleaning/",
+    "price": "27,500円(税込)〜",
+    "unit": "天井埋込式 1・2方向タイプ1台",
+    "notes": "4方向タイプも27,500円(税込)〜。2台目以降26,400円(税込)〜",
+    "sources": [
+     "https://machino-housecleaning.com/service/air-conditioner/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 27500,
+    "market": false
+   },
+   {
+    "company": "CaSy（カジー）",
+    "href": "/review/casy/",
+    "price": "29,700円(税込)",
+    "unit": "天井埋め込みタイプ（方向別の区分なし）",
+    "notes": "2台目以降2,200円引き。店舗用・業務用は対象外",
+    "sources": [
+     "https://casy.co.jp/service/housecleaning/air-conditioner"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 29700,
+    "market": false
+   },
+   {
+    "company": "フォーエル",
+    "href": "/review/four-l/",
+    "price": "29,700円（税込）",
+    "unit": "業務用エアコン（天井埋め込み、天井吊り下げタイプ）",
+    "notes": "方向別の区分なし。抗菌防カビコート3,000円・室外機8,000円（オプション・地域により非対応あり）",
+    "sources": [
+     "https://www.4l-japan.com/gac.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 29700,
+    "market": false
+   },
+   {
+    "company": "ベアーズ",
+    "href": "/review/bears/",
+    "price": "31,240円（税込）",
+    "unit": "家庭用埋め込みエアコン 1・2方向（通常タイプ）",
+    "notes": "家庭用4方向（通常）35,090円／1・2方向（お掃除機能付き）46,640円／4方向（お掃除機能付き）50,490円。業務用埋め込み36,520〜59,290円。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。",
+    "sources": [
+     "https://www.happy-bears.com/houseclean/aircon_embedded"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 31240,
+    "market": false
+   },
+   {
+    "company": "ダスキン サービスマスター",
+    "href": "/review/duskin/",
+    "price": "34,100円（税抜31,000円）",
+    "unit": "天井埋込タイプ（吹出口1・2方向）お掃除機能なし1台",
+    "notes": "2台目30,800円（税抜28,000円）、3台目から27,500円（税抜25,000円）。フィルター自動お掃除機能付き1台39,600円（税抜36,000円）。ルームエアコンが対象。三菱電機・三菱重工製は別途費用。4方向の料金掲載なし",
+    "sources": [
+     "https://www.duskin.jp/servicemaster/spot/sm000020/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "エアコンクリーニング清風",
+    "href": "/review/seifu/",
+    "price": "26,400円",
+    "unit": "家庭用天井埋込 全てのタイプ一律1台",
+    "notes": "料金表見出しが「金額（税込）」。業務用天井埋め込み・天井吊り下げ36,300円（2〜3台は1台33,000円）",
+    "sources": [
+     "https://seifu-ac.jp/menu/pricelist.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミガクる（MIGXL）",
+    "href": "/review/migxl/",
+    "price": "26,400円/1台",
+    "unit": "家庭用天井埋め込みエアコン",
+    "notes": "空室清掃とセットのオプション価格。防カビ抗菌コート天井埋込3,100円。空室（引越し前後）清掃専門。税込表記",
+    "sources": [
+     "https://migxl.com/menu/option.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミツモア",
+    "href": "/review/meetsmore/",
+    "price": "相場 16,000～20,000円",
+    "unit": "天井埋込1・2方向 全国",
+    "notes": "天井埋込4方向は相場18,000～25,000円。マッチング型。事業者ごとの見積もり。相場は「直近2年間の見積もり料金より算出（2026年11月29日更新）」。税込/税抜の表記なし",
+    "sources": [
+     "https://meetsmore.com/services/air-conditioner-cleaning"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   },
+   {
+    "company": "ユアマイスター",
+    "href": null,
+    "price": "相場 23,000〜27,000円(税込)",
+    "unit": "天井埋め込み型1方向",
+    "notes": "2方向25,000〜29,000円／4方向24,000〜28,000円／天井吊り型23,000〜27,000円。出店者マーケットプレイス。価格は出店者ごと。ページ表示の「料金の相場」（算出方法・更新日の記載なし）。おまかせマイスターは埋め込み型22,300円・吊り型27,500円(税込)",
+    "sources": [
+     "https://yourmystar.jp/c0_1/c1_2/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   }
+  ],
+  "companies": 17,
+  "checkedAt": "2026-12-05",
+  "stats": null
+ },
+ "aircon_outdoor": {
+  "rows": [
+   {
+    "company": "おそうじ革命",
+    "href": "/review/osoujikakumei/",
+    "price": "3,300円（税込）",
+    "unit": "室外機（エアコンクリーニングのオプション）",
+    "notes": "大型室外機9,900円。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円",
+    "sources": [
+     "https://www.osoujikakumei.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 3300,
+    "market": false
+   },
+   {
+    "company": "おそうじLabo",
+    "href": "/review/osouji-labo/",
+    "price": "+3,300円（税込）",
+    "unit": "室外機洗浄（エアコンのオプション）1台",
+    "notes": "業務用大型室外機+8,800円",
+    "sources": [
+     "https://osojilabo.com/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 3300,
+    "market": false
+   },
+   {
+    "company": "フォーエル",
+    "href": "/review/four-l/",
+    "price": "簡易洗浄 4,000円（税込）／分解洗浄 7,000円（税込）",
+    "unit": "家庭用エアコンのオプション",
+    "notes": "オプション料金。吊り下げ型・高所は施工不可の場合あり。業務用エアコンのオプションは室外機8,000円（税込）",
+    "sources": [
+     "https://www.4l-japan.com/ac.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 4000,
+    "market": false
+   },
+   {
+    "company": "あなたの町のハウスクリーニング屋さん",
+    "href": "/review/machino-housecleaning/",
+    "price": "4,378円(税込)〜",
+    "unit": "室外機洗浄（エアコンのオプション）",
+    "notes": "エアコン洗浄料金表のオプション項目",
+    "sources": [
+     "https://machino-housecleaning.com/service/air-conditioner/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 4378,
+    "market": false
+   },
+   {
+    "company": "お掃除専門店クリーンクルー",
+    "href": "/review/cleancrew/",
+    "price": "SALE：4,400(税込)",
+    "unit": "エアコン★室外機（オプション）",
+    "notes": "SALE期間・元値の記載なし。防カビ・抗菌・室外機セット（家庭用のみ）SALE 6,600。天吊タイプの室外機は別途¥3,000(税込)",
+    "sources": [
+     "https://www.cleancrew.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 4400,
+    "market": false
+   },
+   {
+    "company": "アールクリーニング",
+    "href": "/review/r-cleaning/",
+    "price": "4,500円（税込）",
+    "unit": "エアコン室外機1台（エアコン清掃申込者の割引）",
+    "notes": "「12月限定 エアコン清掃申し込み者特典」。通常価格8,800円",
+    "sources": [
+     "https://www.r-cleaning.com/air-conditioner/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 4500,
+    "market": false
+   },
+   {
+    "company": "ベアーズ",
+    "href": "/review/bears/",
+    "price": "+5,500円（税込）",
+    "unit": "室外機（エアコンクリーニングのオプション）",
+    "notes": "壁掛け・埋め込みエアコンのオプション。単独メニューなし",
+    "sources": [
+     "https://www.happy-bears.com/houseclean/aircon/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 5500,
+    "market": false
+   },
+   {
+    "company": "おそうじ本舗",
+    "href": "/brand/osoujihonpo/",
+    "price": "5,500（税込）／台",
+    "unit": "室外機（壁掛けタイプのオプション）",
+    "notes": "天井埋め込みタイプのオプションでは8,800（税込）／台。大掃除キャンペーンに「エアコン＆室外機まるごとセット」あり。サービス内容と価格は予告無く変更する場合あり（公式記載）",
+    "sources": [
+     "https://www.osoujihonpo.com/house-cleaning/aircon/wall/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 5500,
+    "market": false
+   },
+   {
+    "company": "ハウスクリーニングのオン",
+    "href": "/review/on/",
+    "price": "5,500円（税込）",
+    "unit": "室外機（家庭用）1台",
+    "notes": "料金一覧は税込・定額（出張費別途なし）。トップに年末・新生活応援等のキャンペーン告知あり（料金表は通常価格）。業務用8,800円",
+    "sources": [
+     "https://al-on.com/sv/price.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 5500,
+    "market": false
+   },
+   {
+    "company": "カジタク",
+    "href": "/review/kajitaku/",
+    "price": "6,600円",
+    "unit": "室外機クリーニング1台（エアコンクリーニングのオプション）",
+    "notes": "単独注文不可（壁掛けエアコンのオプション）。オプション詳細欄では6,600円（税込）表記。天井埋め込み型は室外機分解清掃オプション不可",
+    "sources": [
+     "https://www.kajitaku.com/house-cleaning/airconditioner/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "CaSy（カジー）",
+    "href": "/review/casy/",
+    "price": "5,500円",
+    "unit": "室外機（エアコンクリーニングのオプション・税込表）",
+    "notes": "オプション料金（税込）表。オプションのみでは不可。ベランダ清掃のオプションとしても室外機5,500円",
+    "sources": [
+     "https://casy.co.jp/service/housecleaning/air-conditioner"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "東京ガス",
+    "href": null,
+    "price": "3,300円（税込）",
+    "unit": "室外機（エアコンのオプション）",
+    "notes": "本メニューとセットで注文できるオプション（単独注文不可）",
+    "sources": [
+     "https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ダスキン サービスマスター",
+    "href": "/review/duskin/",
+    "price": "6,600円（税抜6,000円）",
+    "unit": "室外機クリーニング（壁掛けエアコンクリーニングのオプション）",
+    "notes": "エアコンクリーニングのオプションとして承る。設置場所により見積りの上で可否・料金を提示",
+    "sources": [
+     "https://www.duskin.jp/servicemaster/spot/sm000010/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ナックダスキン",
+    "href": "/review/nac-duskin/",
+    "price": "別途お見積り",
+    "unit": "室外機",
+    "notes": "金額表記なし（「室外機の清掃は別途お見積りさせていただきます」）",
+    "sources": [
+     "https://nac-duskin.com/duskin-acclean/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ハートクリーニング",
+    "href": "/review/heart-cleaning/",
+    "price": "6,280円＞5,280円",
+    "unit": "室外機清掃（エアコンクリーニングのオプション）",
+    "notes": "ページに「※全て税込みの金額表記となります」。値下げ表記の期間記載なし。ベランダ・玄関・オールクリーニングのページでは「室外機洗浄 6,380円/1台」と別価格表記",
+    "sources": [
+     "https://heart-clean.jp/parts/air-conditioning.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "エアコンクリーニング清風",
+    "href": "/review/seifu/",
+    "price": "5,500円",
+    "unit": "オプション：室外機（家庭用）",
+    "notes": "料金表見出しが「金額（税込）」。業務用8,800円。エアコンクリーニングのオプション",
+    "sources": [
+     "https://seifu-ac.jp/menu/pricelist.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミツモア",
+    "href": "/review/meetsmore/",
+    "price": "相場 2,000～3,000円",
+    "unit": "室外機の洗浄（エアコンクリーニングのオプション）",
+    "notes": "マッチング型。事業者ごとの見積もり。相場は「直近2年間の見積もり料金より算出（2026年11月29日更新）」。税込/税抜の表記なし",
+    "sources": [
+     "https://meetsmore.com/services/air-conditioner-cleaning"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   }
+  ],
+  "companies": 16,
+  "checkedAt": "2026-12-05",
+  "stats": null
+ },
+ "bath": {
+  "rows": [
+   {
+    "company": "あなたの町のハウスクリーニング屋さん",
+    "href": "/review/machino-housecleaning/",
+    "price": "14,300円(税込)〜",
+    "unit": "浴室 一台",
+    "notes": "「〜」付きは見積りで確定と記載",
+    "sources": [
+     "https://machino-housecleaning.com/service/bathroom/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 14300,
+    "market": false
+   },
+   {
+    "company": "おそうじLabo",
+    "href": "/review/osouji-labo/",
+    "price": "15,000円（税込）",
+    "unit": "お風呂",
+    "notes": "対応エリアは大阪府・兵庫県の一部のみ。初回限定は通常価格から1,000円引き",
+    "sources": [
+     "https://osojilabo.com/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 15000,
+    "market": false
+   },
+   {
+    "company": "ミニメイド・サービス",
+    "href": "/review/minimaid/",
+    "price": "16,500円（税込）",
+    "unit": "浴室",
+    "notes": "公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載",
+    "sources": [
+     "https://www.minimaid.co.jp/service/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 16500,
+    "market": false
+   },
+   {
+    "company": "風呂釜洗浄キレイユ",
+    "href": "/review/kireiyu/",
+    "price": "17,600円（税込）",
+    "unit": "バスルームクリーニング（一式）",
+    "notes": "2帖以上は1帖あたり3,100円加算。エプロン内部高圧洗浄（本体セット）4,400円。本部・加盟店で対応し店舗により料金が異なる場合あり",
+    "sources": [
+     "https://kireiyu.com/menu/bathcleaning.php"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 17600,
+    "market": false
+   },
+   {
+    "company": "おそうじ革命",
+    "href": "/review/osoujikakumei/",
+    "price": "17,930円（税込）",
+    "unit": "浴室",
+    "notes": "シャワー室11,000円・浴室（便器付きor洗面ボウル）21,230円・浴室3点ユニット25,630円。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円",
+    "sources": [
+     "https://www.osoujikakumei.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 17930,
+    "market": false
+   },
+   {
+    "company": "CaSy（カジー）",
+    "href": "/review/casy/",
+    "price": "19,250円(税込)",
+    "unit": "浴室クリーニング（壁・天井・床・浴槽・換気扇フィルター/表面）",
+    "notes": "一覧ページは「19,250円〜（税込）」。駐車場がない場合は別途駐車料金（東京23区内1,980円・その他990円（税込））。",
+    "sources": [
+     "https://casy.co.jp/service/housecleaning/bathroom"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 19250,
+    "market": false
+   },
+   {
+    "company": "ハートクリーニング",
+    "href": "/review/heart-cleaning/",
+    "price": "通常24,200円→感謝価格19,800円（税込）",
+    "unit": "バスルーム・浴室1か所",
+    "notes": "エプロンカバー内部清掃or鱗取りのオプション（4,400円相当）どちらか無料サービス（画像表記）。元値はトップページ（https://heart-clean.jp/）の表記「24,200円 ➡ 19,800円/税込・感謝価格19%OFF」。感謝価格の終了日の記載なし",
+    "sources": [
+     "https://heart-clean.jp/parts/bathroom.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 19800,
+    "market": false
+   },
+   {
+    "company": "お掃除専門店クリーンクルー",
+    "href": "/review/cleancrew/",
+    "price": "標準価格：19,800(税込)",
+    "unit": "浴室のおそうじ",
+    "notes": "オプション：浴槽内部洗浄SALE 3,300・浴槽内部高圧洗浄（防カビ仕上）SALE 8,800・鏡のウロコ取りSALE 5,500。※汚れや広さ、タイプなどによって料金が変わる場合あり（公式注記）",
+    "sources": [
+     "https://www.cleancrew.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 19800,
+    "market": false
+   },
+   {
+    "company": "アールクリーニング",
+    "href": "/review/r-cleaning/",
+    "price": "18,000円（税込19,800円）",
+    "unit": "浴室（3点ユニットバス同一価格）",
+    "notes": "感謝価格（期限の記載なし）。通常価格31,630円（税込）。作業約3時間",
+    "sources": [
+     "https://www.r-cleaning.com/bathroom/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 19800,
+    "market": false
+   },
+   {
+    "company": "ナックダスキン",
+    "href": "/review/nac-duskin/",
+    "price": "22,000円（税込）～",
+    "unit": "浴室クリーニング 標準料金",
+    "notes": "料金は画像表記（公式画像を目視で読取。altは無関係な文言）。カビ防止コート+5,060円（税込）・浴槽エプロン内部+5,060円（税込）。土日祝は別途休日料金加算・駐車できない場合は駐車料金負担・料金は標準的な金額（機種・素材・要望で変動）",
+    "sources": [
+     "https://nac-duskin.com/duskin-bathcleaning/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 22000,
+    "market": false
+   },
+   {
+    "company": "カジタク",
+    "href": "/review/kajitaku/",
+    "price": "19,580円",
+    "unit": "浴室クリーニング（エプロン内部・換気扇等は対象外）",
+    "notes": "浴室プレミアム38,280円。「今だけ10%OFF」「9月24日まで1,958円OFF」の表示が残るが期限経過・表示価格は19,580円。本体価格に税込/税抜の明記なし（同ページのオプション・セットは税込表記）",
+    "sources": [
+     "https://www.kajitaku.com/house-cleaning/bathroom/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ベアーズ",
+    "href": "/review/bears/",
+    "price": "19,910円（税込）",
+    "unit": "バスルーム（2帖以下）通常タイプ",
+    "notes": "2帖以上は1帖追加毎に3,300円加算。2点ユニットバス27,280円・3点ユニットバス34,650円。7,700円未満（税込）のみの依頼は別途5,500円（税込）。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。",
+    "sources": [
+     "https://www.happy-bears.com/houseclean/bath/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "東京ガス",
+    "href": null,
+    "price": "17,600円（税込）",
+    "unit": "浴室（鏡のウロコ取りなし）2畳（3.24平米）まで",
+    "notes": "鏡のウロコ取りあり22,000円（税込）。2畳超は1畳（1.62平米）追加ごと5,500円（税込）",
+    "sources": [
+     "https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ダスキン サービスマスター",
+    "href": "/review/duskin/",
+    "price": "22,000円（税抜20,000円）",
+    "unit": "浴室1室（床面積3m²、高さ2.4m未満）",
+    "notes": "床面積1m²追加ごとに5,060円（税抜4,600円）",
+    "sources": [
+     "https://www.duskin.jp/servicemaster/water/sm000090/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "おそうじ本舗",
+    "href": "/brand/osoujihonpo/",
+    "price": "19,800（税込）／式",
+    "unit": "風呂・浴室クリーニング",
+    "notes": "洗面台クリーニングとのセット18,700（税込）／セット（浴室が単品より1,100円お得）。特殊汚れ/強い汚れ/追加範囲0.5㎡ごとに3,300（税込）。大掃除キャンペーンのセットあり（浴室・洗面台攻略セット35,750円等）。サービス内容と価格は予告無く変更する場合あり（公式記載）",
+    "sources": [
+     "https://www.osoujihonpo.com/house-cleaning/water/bathroom/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "フォーエル",
+    "href": "/review/four-l/",
+    "price": "16,500円（税込）",
+    "unit": "浴室（4㎡まで）",
+    "notes": "トイレ付ユニットバス22,000円（税込）。4㎡超は+3,000円/1㎡。エプロン内部洗浄込み。オプション：うろこ落とし5,500円・浴室乾燥機7,000円",
+    "sources": [
+     "https://www.4l-japan.com/b.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ハウスクリーニングのオン",
+    "href": "/review/on/",
+    "price": "17,600円（税込）",
+    "unit": "バスルーム2帖まで",
+    "notes": "以降1帖毎3,100円。エプロン内部高圧洗浄（本体とセット）4,400円。料金一覧は税込・定額（出張費別途なし）。トップに年末・新生活応援等のキャンペーン告知あり（料金表は通常価格）",
+    "sources": [
+     "https://al-on.com/sv/price.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ワンヒッター",
+    "href": "/review/onehitter/",
+    "price": "18,480円",
+    "unit": "浴室",
+    "notes": "税込。5〜7月・12月は全メニュー1台・1箇所あたり3,300円加算（12/5時点で加算期間）",
+    "sources": [
+     "https://one-hitter.jp/menu/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "お掃除マスター",
+    "href": "/review/osoujimaster/",
+    "price": "12,600円~",
+    "unit": "バスルーム",
+    "notes": "業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）",
+    "sources": [
+     "https://osoji-master.info/service/index.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミガクる（MIGXL）",
+    "href": "/review/migxl/",
+    "price": "16,500円",
+    "unit": "空室水回り1点（バスルーム2帖まで）",
+    "notes": "2点31,900円／3点40,700円／4点48,400円／5点55,000円。2帖以上は1帖毎4,000円。空室（引越し前後）清掃専門。税込表記",
+    "sources": [
+     "https://migxl.com/menu/plumbing.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミツモア",
+    "href": "/review/meetsmore/",
+    "price": "相場 12,500～15,000円",
+    "unit": "お風呂・浴室クリーニング",
+    "notes": "マッチング型。事業者ごとの見積もり。相場は「直近2年間の見積もり料金より算出（2026年12月4日更新）」。税込/税抜の表記なし",
+    "sources": [
+     "https://meetsmore.com/services/bathroom-cleaning"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   },
+   {
+    "company": "ユアマイスター",
+    "href": null,
+    "price": "相場 13,000～17,000円(税込)",
+    "unit": "浴室・浴槽",
+    "notes": "出店者マーケットプレイス。価格は出店者ごと。ページ表示の「料金の相場」（算出方法・更新日の記載なし）",
+    "sources": [
+     "https://yourmystar.jp/c0_1/c1_5/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   }
+  ],
+  "companies": 20,
+  "checkedAt": "2026-12-05",
+  "stats": {
+   "n": 10,
+   "min": 14300,
+   "median": 18590,
+   "max": 22000
+  }
+ },
+ "bath_kama": {
+  "rows": [
+   {
+    "company": "アールクリーニング",
+    "href": "/review/r-cleaning/",
+    "price": "13,000円（税込14,300円）",
+    "unit": "追い焚き配管1台",
+    "notes": "感謝価格（期限の記載なし）。通常価格29,980円（税込）",
+    "sources": [
+     "https://www.r-cleaning.com/reheating_piping/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 14300,
+    "market": false
+   },
+   {
+    "company": "おそうじ革命",
+    "href": "/review/osoujikakumei/",
+    "price": "18,700円（税込）",
+    "unit": "浴室追い焚き配管除菌洗浄",
+    "notes": "浴室＋追い焚き配管34,980円。水回りセットで浴室選択時のオプション注文は2,200円引き。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円",
+    "sources": [
+     "https://www.osoujikakumei.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 18700,
+    "market": false
+   },
+   {
+    "company": "お掃除専門店クリーンクルー",
+    "href": "/review/cleancrew/",
+    "price": "標準価格：19,800(税込)",
+    "unit": "風呂釜洗浄",
+    "notes": "※汚れや広さ、タイプなどによって料金が変わる場合あり（公式注記）",
+    "sources": [
+     "https://www.cleancrew.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 19800,
+    "market": false
+   },
+   {
+    "company": "おそうじ本舗",
+    "href": "/brand/osoujihonpo/",
+    "price": "25,300（税込）／式",
+    "unit": "浴室（風呂釜）の追い焚き配管除菌クリーニング（単品）",
+    "notes": "浴室クリーニングのオプションとして注文する場合は22,000（税込）／式。サービス内容と価格は予告無く変更する場合あり（公式記載）",
+    "sources": [
+     "https://www.osoujihonpo.com/house-cleaning/water/pipe/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 25300,
+    "market": false
+   },
+   {
+    "company": "ベアーズ",
+    "href": "/review/bears/",
+    "price": "29,700円（税込）",
+    "unit": "追い焚き配管洗浄 通常タイプ",
+    "notes": "ジェットバスタイプ73,700円。浴室クリーニングのオプションとしても+29,700円（税込）。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。",
+    "sources": [
+     "https://www.happy-bears.com/houseclean/furogama"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 29700,
+    "market": false
+   },
+   {
+    "company": "カジタク",
+    "href": "/review/kajitaku/",
+    "price": "26,400円",
+    "unit": "浴槽追いだき配管クリーニング（ウルトラファインバブル洗浄）",
+    "notes": "追い炊き循環口1口タイプが対象。浴室プレミアム（38,280円）にも追い炊き配管内部を含む。本体価格に税込/税抜の明記なし（同ページのオプション・セットは税込表記）",
+    "sources": [
+     "https://www.kajitaku.com/house-cleaning/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "CaSy（カジー）",
+    "href": "/review/casy/",
+    "price": "16,500円",
+    "unit": "追い焚き配管洗浄（浴室クリーニングのオプション・税込表）",
+    "notes": "オプションのみでは不可（浴室クリーニングと同時のみ）",
+    "sources": [
+     "https://casy.co.jp/service/housecleaning/bathroom"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "東京ガス",
+    "href": null,
+    "price": "4,400円（税込）",
+    "unit": "追いだき配管内除菌洗浄（浴室のオプション）",
+    "notes": "本メニューとセットで注文できるオプション。自動お湯張り・追いだき機能付き給湯器の1つ穴タイプに限り、2つ穴タイプは対応不可",
+    "sources": [
+     "https://kaji.tokyo-gas.co.jp/housecleaning/menu/bathroom/detail_23"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ダスキン サービスマスター",
+    "href": "/review/duskin/",
+    "price": "6,600円（税抜6,000円）",
+    "unit": "浴槽追いだき配管内除菌クリーニング（浴室クリーニングのオプション）",
+    "notes": "クリーニング料金にプラスするオプション。ジェットバス配管内除菌クリーニングは12,100円（税抜11,000円）",
+    "sources": [
+     "https://www.duskin.jp/servicemaster/water/sm000090/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ハートクリーニング",
+    "href": "/review/heart-cleaning/",
+    "price": "19,800円",
+    "unit": "追い焚き配管クリーニング・単品",
+    "notes": "浴室と同時申込は14,800円。一部地域は除く。このページに税込/税抜の明記なし",
+    "sources": [
+     "https://heart-clean.jp/parts/bathroom.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ハウスクリーニングのオン",
+    "href": "/review/on/",
+    "price": "22,000円（税込）",
+    "unit": "風呂釜洗浄のみの場合",
+    "notes": "他の箇所とセット利用19,800円。料金一覧は税込・定額（出張費別途なし）。トップに年末・新生活応援等のキャンペーン告知あり（料金表は通常価格）",
+    "sources": [
+     "https://al-on.com/sv/price.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ワンヒッター",
+    "href": "/review/onehitter/",
+    "price": "19,910円",
+    "unit": "追い焚き配管",
+    "notes": "税込。5〜7月・12月は全メニュー1台・1箇所あたり3,300円加算（12/5時点で加算期間）",
+    "sources": [
+     "https://one-hitter.jp/menu/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "風呂釜洗浄キレイユ",
+    "href": "/review/kireiyu/",
+    "price": "22,000円（税込）",
+    "unit": "風呂釜洗浄（追い焚き配管）単品",
+    "notes": "他メニューとのセット利用19,800円。本部・加盟店で対応し店舗により料金が異なる場合あり",
+    "sources": [
+     "https://kireiyu.com/menu/kireiyu.php"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミガクる（MIGXL）",
+    "href": "/review/migxl/",
+    "price": "22,000円",
+    "unit": "風呂釜洗浄（追い焚き配管）単品",
+    "notes": "空室清掃と同日利用のセット価格19,800円。空室（引越し前後）清掃専門。税込表記",
+    "sources": [
+     "https://migxl.com/menu/option.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミツモア",
+    "href": "/review/meetsmore/",
+    "price": "相場 11,000〜14,300円",
+    "unit": "風呂釜（追い炊き配管）クリーニング",
+    "notes": "浴槽洗浄・配管内部洗浄・金具の分解清掃を含む。浴室クリーニングのオプションとしては7,000～9,500円。マッチング型。事業者ごとの見積もり。相場は「直近2年間の見積もり料金より算出（2026年12月3日更新）」。税込/税抜の表記なし",
+    "sources": [
+     "https://meetsmore.com/services/bath-heater-cleaning"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   },
+   {
+    "company": "ユアマイスター",
+    "href": null,
+    "price": "相場 15,000～20,000円(税込)",
+    "unit": "風呂釜洗浄",
+    "notes": "出店者マーケットプレイス。価格は出店者ごと。ページ表示の「料金の相場」（算出方法・更新日の記載なし）",
+    "sources": [
+     "https://yourmystar.jp/c0_1/c1_5/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   }
+  ],
+  "companies": 14,
+  "checkedAt": "2026-12-05",
+  "stats": null
+ },
+ "kitchen": {
+  "rows": [
+   {
+    "company": "おそうじLabo",
+    "href": "/review/osouji-labo/",
+    "price": "15,000円（税込）",
+    "unit": "キッチン",
+    "notes": "対応エリアは大阪府・兵庫県の一部のみ。初回限定は通常価格から1,000円引き",
+    "sources": [
+     "https://osojilabo.com/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 15000,
+    "market": false
+   },
+   {
+    "company": "ハートクリーニング",
+    "href": "/review/heart-cleaning/",
+    "price": "通常19,500円→感謝価格15,180円（税込）",
+    "unit": "キッチン・台所1か所",
+    "notes": "I型/L型の区分なし。元値はトップページ（https://heart-clean.jp/）の表記「19,500円 ➡ 15,180円/税込・感謝価格22%OFF」。感謝価格の終了日の記載なし",
+    "sources": [
+     "https://heart-clean.jp/parts/kitchen.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 15180,
+    "market": false
+   },
+   {
+    "company": "フォーエル",
+    "href": "/review/four-l/",
+    "price": "16,500円（税込）",
+    "unit": "I型キッチン",
+    "notes": "L型キッチン19,500円（税込）・U型キッチン22,500円（税込）・ミニキッチン11,000円（税込）",
+    "sources": [
+     "https://www.4l-japan.com/kt.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 16500,
+    "market": false
+   },
+   {
+    "company": "ハウスクリーニングのオン",
+    "href": "/review/on/",
+    "price": "16,500円（税込）",
+    "unit": "I字型キッチン",
+    "notes": "ミニキッチン10,500円／L字型19,800円／アイランド（Ⅱ）型22,000円／U字型25,300円。料金一覧は税込・定額（出張費別途なし）。トップに年末・新生活応援等のキャンペーン告知あり（料金表は通常価格）",
+    "sources": [
+     "https://al-on.com/sv/price.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 16500,
+    "market": false
+   },
+   {
+    "company": "おそうじ革命",
+    "href": "/review/osoujikakumei/",
+    "price": "17,930円（税込）",
+    "unit": "キッチン",
+    "notes": "表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円",
+    "sources": [
+     "https://www.osoujikakumei.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 17930,
+    "market": false
+   },
+   {
+    "company": "ミニメイド・サービス",
+    "href": "/review/minimaid/",
+    "price": "18,500円（税込）",
+    "unit": "キッチン",
+    "notes": "公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載。キッチンの料金はサービス一覧・料金ページのみに記載（ハウスクリーニングページの表には無し）",
+    "sources": [
+     "https://www.minimaid.co.jp/service/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 18500,
+    "market": false
+   },
+   {
+    "company": "アールクリーニング",
+    "href": "/review/r-cleaning/",
+    "price": "17,000円（税込18,700円）",
+    "unit": "キッチン",
+    "notes": "感謝価格（期限の記載なし）。通常価格29,800円（税込）",
+    "sources": [
+     "https://www.r-cleaning.com/kittin/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 18700,
+    "market": false
+   },
+   {
+    "company": "ベアーズ",
+    "href": "/review/bears/",
+    "price": "18,920円（税込）",
+    "unit": "I型キッチン",
+    "notes": "L型24,200円／U型29,370円。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。",
+    "sources": [
+     "https://www.happy-bears.com/houseclean/kitchen/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 18920,
+    "market": false
+   },
+   {
+    "company": "CaSy（カジー）",
+    "href": "/review/casy/",
+    "price": "19,800円(税込)",
+    "unit": "キッチンクリーニング（ガスレンジ・キッチン台・シンク・壁・上下棚扉表面）",
+    "notes": "魚焼きグリルはオプション3,850円。駐車場がない場合は別途駐車料金（東京23区内1,980円・その他990円（税込））。",
+    "sources": [
+     "https://casy.co.jp/service/housecleaning/kitchen"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 19800,
+    "market": false
+   },
+   {
+    "company": "東京ガス",
+    "href": null,
+    "price": "19,800円（税込）",
+    "unit": "キッチン（I型・L型・U型）間口4mまで",
+    "notes": "Ⅱ型・アイランド型・ペニンシュラ型は差額3,300円（税込）、間口1m追加3,300円（税込）",
+    "sources": [
+     "https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 19800,
+    "market": false
+   },
+   {
+    "company": "おそうじ本舗",
+    "href": "/brand/osoujihonpo/",
+    "price": "19,800（税込）／式",
+    "unit": "キッチンクリーニング",
+    "notes": "長さ3.5ｍ以上またはL型は追加5,500（税込）。換気扇とのセットで換気扇16,500（税込）。サービス内容と価格は予告無く変更する場合あり（公式記載）",
+    "sources": [
+     "https://www.osoujihonpo.com/house-cleaning/kitchen/kitchen/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 19800,
+    "market": false
+   },
+   {
+    "company": "お掃除専門店クリーンクルー",
+    "href": "/review/cleancrew/",
+    "price": "標準価格：19,800(税込)",
+    "unit": "キッチンのおそうじ",
+    "notes": "I型/L型の区分記載なし。※汚れや広さ、タイプなどによって料金が変わる場合あり（公式注記）",
+    "sources": [
+     "https://www.cleancrew.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 19800,
+    "market": false
+   },
+   {
+    "company": "ナックダスキン",
+    "href": "/review/nac-duskin/",
+    "price": "20,680円（税込）",
+    "unit": "キッチンクリーニング",
+    "notes": "料金は画像表記（公式画像を目視で読取。altは無関係な文言）。土日祝は別途休日料金加算・駐車できない場合は駐車料金負担・料金は標準的な金額（機種・素材・要望で変動）",
+    "sources": [
+     "https://nac-duskin.com/duskin-kitchencleaning/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 20680,
+    "market": false
+   },
+   {
+    "company": "カジタク",
+    "href": "/review/kajitaku/",
+    "price": "19,580円",
+    "unit": "キッチン（台所）クリーニング",
+    "notes": "魚焼きグリルは対象外（オプション3,300円（税込））。本体価格に税込/税抜の明記なし（同ページのオプション・セットは税込表記）",
+    "sources": [
+     "https://www.kajitaku.com/house-cleaning/kitchen/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ダスキン サービスマスター",
+    "href": "/review/duskin/",
+    "price": "20,680円（税抜18,800円）",
+    "unit": "キッチン1ヵ所（間口3m未満）",
+    "notes": "間口1m追加ごとに2,530円（税抜2,300円）",
+    "sources": [
+     "https://www.duskin.jp/servicemaster/water/sm000080/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ワンヒッター",
+    "href": "/review/onehitter/",
+    "price": "18,480円",
+    "unit": "キッチン",
+    "notes": "コンロはキッチンとセットで5,500円（単独10,780円）。税込。5〜7月・12月は全メニュー1台・1箇所あたり3,300円加算（12/5時点で加算期間）",
+    "sources": [
+     "https://one-hitter.jp/menu/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "お掃除マスター",
+    "href": "/review/osoujimaster/",
+    "price": "8,000円~",
+    "unit": "キッチン",
+    "notes": "業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）",
+    "sources": [
+     "https://osoji-master.info/service/index.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "あなたの町のハウスクリーニング屋さん",
+    "href": "/review/machino-housecleaning/",
+    "price": "16,500円(税込)〜",
+    "unit": "キッチンセットプラン 一式",
+    "notes": "「〜」付きは見積りで確定と記載",
+    "sources": [
+     "https://machino-housecleaning.com/service/kitchen/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミガクる（MIGXL）",
+    "href": "/review/migxl/",
+    "price": "16,500円",
+    "unit": "空室水回り1点（I字形キッチン）",
+    "notes": "L型+4,400円／アイランド型+7,700円／U型+11,000円。空室（引越し前後）清掃専門。税込表記",
+    "sources": [
+     "https://migxl.com/menu/plumbing.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミツモア",
+    "href": "/review/meetsmore/",
+    "price": "相場 10,000〜13,000円",
+    "unit": "標準サイズのキッチン",
+    "notes": "単身用8,000〜10,000円／大サイズ（対面・L型など）12,000〜15,000円。換気扇は含まない。マッチング型。事業者ごとの見積もり。相場は「直近2年間の見積もり料金より算出（2026年12月4日更新）」。税込/税抜の表記なし",
+    "sources": [
+     "https://meetsmore.com/services/kitchen-cleaning"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   },
+   {
+    "company": "ユアマイスター",
+    "href": null,
+    "price": "相場 13,000〜17,000円(税込)",
+    "unit": "キッチンクリーニング",
+    "notes": "出店者マーケットプレイス。価格は出店者ごと。ページ表示の「料金の相場」（算出方法・更新日の記載なし）",
+    "sources": [
+     "https://yourmystar.jp/c0_1/c1_3/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   }
+  ],
+  "companies": 19,
+  "checkedAt": "2026-12-05",
+  "stats": {
+   "n": 13,
+   "min": 15000,
+   "median": 18700,
+   "max": 20680
+  }
+ },
+ "rangehood": {
+  "rows": [
+   {
+    "company": "あなたの町のハウスクリーニング屋さん",
+    "href": "/review/machino-housecleaning/",
+    "price": "14,300円(税込)〜",
+    "unit": "レンジフード 一台",
+    "notes": "「〜」付きは見積りで確定と記載",
+    "sources": [
+     "https://machino-housecleaning.com/service/range-food/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 14300,
+    "market": false
+   },
+   {
+    "company": "おそうじLabo",
+    "href": "/review/osouji-labo/",
+    "price": "15,000円（税込）",
+    "unit": "換気扇 レンジフードタイプ",
+    "notes": "プロペラタイプ9,800円",
+    "sources": [
+     "https://osojilabo.com/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 15000,
+    "market": false
+   },
+   {
+    "company": "ハートクリーニング",
+    "href": "/review/heart-cleaning/",
+    "price": "通常19,580円→感謝価格15,180円（税込）",
+    "unit": "換気扇・レンジフード1か所",
+    "notes": "プロペラレンジ11,000円（オプション）。元値はトップページ（https://heart-clean.jp/）の表記「19,580円 ➡ 15,180円/税込・感謝価格22%OFF」。感謝価格の終了日の記載なし",
+    "sources": [
+     "https://heart-clean.jp/parts/rangehood.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 15180,
+    "market": false
+   },
+   {
+    "company": "CaSy（カジー）",
+    "href": "/review/casy/",
+    "price": "16,500円(税込)",
+    "unit": "レンジフード分解洗浄",
+    "notes": "店舗用・業務用は対象外。駐車場がない場合は別途駐車料金（東京23区内1,980円・その他990円（税込））。",
+    "sources": [
+     "https://casy.co.jp/service/housecleaning/range-hood"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 16500,
+    "market": false
+   },
+   {
+    "company": "ミニメイド・サービス",
+    "href": "/review/minimaid/",
+    "price": "16,500円（税込）",
+    "unit": "換気扇レンジフード",
+    "notes": "公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載",
+    "sources": [
+     "https://www.minimaid.co.jp/service/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 16500,
+    "market": false
+   },
+   {
+    "company": "フォーエル",
+    "href": "/review/four-l/",
+    "price": "16,500円（税込）",
+    "unit": "レンジフード",
+    "notes": "プロペラタイプ9,800円（税込）。オプション：フッソコーティング5,000円",
+    "sources": [
+     "https://www.4l-japan.com/rf.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 16500,
+    "market": false
+   },
+   {
+    "company": "ハウスクリーニングのオン",
+    "href": "/review/on/",
+    "price": "16,500円（税込）",
+    "unit": "レンジフード（シロッコファン）",
+    "notes": "換気扇（プロペラ）13,800円。料金一覧は税込・定額（出張費別途なし）。トップに年末・新生活応援等のキャンペーン告知あり（料金表は通常価格）",
+    "sources": [
+     "https://al-on.com/sv/price.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 16500,
+    "market": false
+   },
+   {
+    "company": "ベアーズ",
+    "href": "/review/bears/",
+    "price": "17,600円（税込）",
+    "unit": "換気扇（シロッコファン／プロペラ）のクリーニング",
+    "notes": "シロッコ・プロペラとも同額。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。",
+    "sources": [
+     "https://www.happy-bears.com/houseclean/fan/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 17600,
+    "market": false
+   },
+   {
+    "company": "東京ガス",
+    "href": null,
+    "price": "17,600円（税込）",
+    "unit": "レンジフード（お掃除機能なし）",
+    "notes": "お掃除機能付きは差額4,400円（税込）のオプション。換気ダクト9,900円（税込）はオプション",
+    "sources": [
+     "https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 17600,
+    "market": false
+   },
+   {
+    "company": "アールクリーニング",
+    "href": "/review/r-cleaning/",
+    "price": "16,000円（税込17,600円）",
+    "unit": "レンジフード1台",
+    "notes": "感謝価格（期限の記載なし）。通常価格29,800円（税込）",
+    "sources": [
+     "https://www.r-cleaning.com/rangefood/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 17600,
+    "market": false
+   },
+   {
+    "company": "おそうじ革命",
+    "href": "/review/osoujikakumei/",
+    "price": "17,930円（税込）",
+    "unit": "レンジフード",
+    "notes": "フード無しプロペラ・天埋換気扇タイプ9,900円。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円",
+    "sources": [
+     "https://www.osoujikakumei.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 17930,
+    "market": false
+   },
+   {
+    "company": "おそうじ本舗",
+    "href": "/brand/osoujihonpo/",
+    "price": "19,800（税込）／式",
+    "unit": "レンジフード・換気扇クリーニング",
+    "notes": "お掃除機能付き+6,600（税込）・アイランド型+2,200（税込）。キッチンとのセットでキッチン16,500（税込）。大掃除キャンペーン：エアコン＆換気扇がんこ汚れ一掃セット29,700（税込）（期間限定4,400円OFF）等。サービス内容と価格は予告無く変更する場合あり（公式記載）",
+    "sources": [
+     "https://www.osoujihonpo.com/house-cleaning/kitchen/fan/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 19800,
+    "market": false
+   },
+   {
+    "company": "ナックダスキン",
+    "href": "/review/nac-duskin/",
+    "price": "22,000円（税込）～",
+    "unit": "レンジフードクリーニング",
+    "notes": "料金は画像表記（公式画像を目視で読取。altは無関係な文言）。土日祝は別途休日料金加算・駐車できない場合は駐車料金負担・料金は標準的な金額（機種・素材・要望で変動）",
+    "sources": [
+     "https://nac-duskin.com/duskin-kitchencleaning/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 22000,
+    "market": false
+   },
+   {
+    "company": "カジタク",
+    "href": "/review/kajitaku/",
+    "price": "19,580円",
+    "unit": "レンジフード（換気扇）クリーニング",
+    "notes": "本体価格に税込/税抜の明記なし（同ページのオプション・セットは税込表記）",
+    "sources": [
+     "https://www.kajitaku.com/house-cleaning/rangehood/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ダスキン サービスマスター",
+    "href": "/review/duskin/",
+    "price": "22,000円（税抜20,000円）",
+    "unit": "レンジフードまたはフード付き換気扇1台（幅95cm未満）",
+    "notes": "幅15cm追加ごとに2,530円（税抜2,300円）",
+    "sources": [
+     "https://www.duskin.jp/servicemaster/water/sm000070/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "お掃除専門店クリーンクルー",
+    "href": "/review/cleancrew/",
+    "price": "標準価格：19,800(税込)",
+    "unit": "レンジフードのおそうじ",
+    "notes": "レンジフード+交換フィルターセット（販売）SALE 30,250",
+    "sources": [
+     "https://www.cleancrew.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ワンヒッター",
+    "href": "/review/onehitter/",
+    "price": "18,480円",
+    "unit": "レンジフード",
+    "notes": "プロペラ式は10,780円。税込。5〜7月・12月は全メニュー1台・1箇所あたり3,300円加算（12/5時点で加算期間）",
+    "sources": [
+     "https://one-hitter.jp/menu/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "お掃除マスター",
+    "href": "/review/osoujimaster/",
+    "price": "8,000円~",
+    "unit": "換気扇・レンジフード",
+    "notes": "業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）",
+    "sources": [
+     "https://osoji-master.info/service/index.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミガクる（MIGXL）",
+    "href": "/review/migxl/",
+    "price": "16,500円",
+    "unit": "空室水回り1点（レンジフード・シロッコファン/プロペラ）",
+    "notes": "ファン分解含む。空室（引越し前後）清掃専門。税込表記",
+    "sources": [
+     "https://migxl.com/menu/plumbing.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミツモア",
+    "href": "/review/meetsmore/",
+    "price": "相場 11,000～13,800円",
+    "unit": "レンジフードタイプ",
+    "notes": "プロペラタイプ9,900～12,000円。マッチング型。事業者ごとの見積もり。相場は「直近2年間の見積もり料金より算出（2026年12月4日更新）」。税込/税抜の表記なし",
+    "sources": [
+     "https://meetsmore.com/services/fan-cleaning"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   },
+   {
+    "company": "ユアマイスター",
+    "href": null,
+    "price": "相場 11,000～15,000円(税込)",
+    "unit": "換気扇 レンジフードタイプ",
+    "notes": "プロペラタイプ8,000～10,000円(税込)。出店者マーケットプレイス。価格は出店者ごと。ページ表示の「料金の相場」（算出方法・更新日の記載なし）",
+    "sources": [
+     "https://yourmystar.jp/c0_1/c1_4/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   }
+  ],
+  "companies": 19,
+  "checkedAt": "2026-12-05",
+  "stats": {
+   "n": 13,
+   "min": 14300,
+   "median": 16500,
+   "max": 22000
+  }
+ },
+ "toilet": {
+  "rows": [
+   {
+    "company": "おそうじLabo",
+    "href": "/review/osouji-labo/",
+    "price": "8,000円（税込）",
+    "unit": "トイレ",
+    "notes": "対応エリアは大阪府・兵庫県の一部のみ。初回限定は通常価格から1,000円引き",
+    "sources": [
+     "https://osojilabo.com/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 8000,
+    "market": false
+   },
+   {
+    "company": "おそうじ革命",
+    "href": "/review/osoujikakumei/",
+    "price": "8,250円（税込）",
+    "unit": "トイレ",
+    "notes": "表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円",
+    "sources": [
+     "https://www.osoujikakumei.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 8250,
+    "market": false
+   },
+   {
+    "company": "あなたの町のハウスクリーニング屋さん",
+    "href": "/review/machino-housecleaning/",
+    "price": "9,350円(税込)〜",
+    "unit": "トイレ 一台",
+    "notes": "「〜」付きは見積りで確定と記載",
+    "sources": [
+     "https://machino-housecleaning.com/service/toilet/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 9350,
+    "market": false
+   },
+   {
+    "company": "おそうじ本舗",
+    "href": "/brand/osoujihonpo/",
+    "price": "9,900（税込）／式",
+    "unit": "トイレクリーニング",
+    "notes": "便器追加5,500（税込）／基。サービス内容と価格は予告無く変更する場合あり（公式記載）",
+    "sources": [
+     "https://www.osoujihonpo.com/house-cleaning/water/toilet/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 9900,
+    "market": false
+   },
+   {
+    "company": "ハウスクリーニングのオン",
+    "href": "/review/on/",
+    "price": "10,200円（税込）",
+    "unit": "トイレ",
+    "notes": "以降1帖毎2,200円。料金一覧は税込・定額（出張費別途なし）。トップに年末・新生活応援等のキャンペーン告知あり（料金表は通常価格）",
+    "sources": [
+     "https://al-on.com/sv/price.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 10200,
+    "market": false
+   },
+   {
+    "company": "ベアーズ",
+    "href": "/review/bears/",
+    "price": "10,340円（税込）",
+    "unit": "トイレ 通常タイプ",
+    "notes": "基本作業にトイレ換気扇カバーを含む。3点ユニットバス34,650円。7,700円未満（税込）のみの依頼は別途5,500円（税込）。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。",
+    "sources": [
+     "https://www.happy-bears.com/houseclean/toilet"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 10340,
+    "market": false
+   },
+   {
+    "company": "ナックダスキン",
+    "href": "/review/nac-duskin/",
+    "price": "10,340円(税込)～",
+    "unit": "トイレ1室（床面積2m2未満）",
+    "notes": "汚れ防止コート（便器内部1台）3,850円(税込)。サービス実施最低料金11,000円(税込)。土日祝は別途休日料金加算・駐車できない場合は駐車料金負担・料金は標準的な金額（機種・素材・要望で変動）",
+    "sources": [
+     "https://nac-duskin.com/duskin-toiletcleaning/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 10340,
+    "market": false
+   },
+   {
+    "company": "フォーエル",
+    "href": "/review/four-l/",
+    "price": "11,000円（税込）",
+    "unit": "トイレ1か所",
+    "notes": "オプション：タンク内洗浄5,000円・ウォシュレット分解洗浄5,000円・尿石除去5,000円~（税込）",
+    "sources": [
+     "https://www.4l-japan.com/wc.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 11000,
+    "market": false
+   },
+   {
+    "company": "アールクリーニング",
+    "href": "/review/r-cleaning/",
+    "price": "11,000円（税込12,100円）",
+    "unit": "トイレ1室",
+    "notes": "今だけ感謝価格（期限の記載なし）。通常価格27,500円（税込）。作業範囲に換気扇を含む",
+    "sources": [
+     "https://www.r-cleaning.com/toilet/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 12100,
+    "market": false
+   },
+   {
+    "company": "ハートクリーニング",
+    "href": "/review/heart-cleaning/",
+    "price": "13,200円（税込）",
+    "unit": "トイレ1か所",
+    "notes": "値引き表記なし（トップページ「13,200円/税込」）。価格はオファー画像表記を目視で読取",
+    "sources": [
+     "https://heart-clean.jp/parts/toilet.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 13200,
+    "market": false
+   },
+   {
+    "company": "お掃除専門店クリーンクルー",
+    "href": "/review/cleancrew/",
+    "price": "標準価格：13,200(税込)",
+    "unit": "トイレのおそうじ",
+    "notes": "オプション：ウォシュレット分解SALE 5,500",
+    "sources": [
+     "https://www.cleancrew.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 13200,
+    "market": false
+   },
+   {
+    "company": "カジタク",
+    "href": "/review/kajitaku/",
+    "price": "19,580円",
+    "unit": "トイレ＆洗面所クリーニング（2か所セット）",
+    "notes": "トイレ単独メニューなし。他サービスへの追加オプションとしてトイレ9,900円（税込）あり。本体価格に税込/税抜の明記なし（同ページのオプション・セットは税込表記）",
+    "sources": [
+     "https://www.kajitaku.com/house-cleaning/toilet-washroom/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "CaSy（カジー）",
+    "href": "/review/casy/",
+    "price": "19,800円(税込)",
+    "unit": "トイレ・洗面台パック（2か所セット）",
+    "notes": "トイレ単独のピンポイントメニューなし（パックのみ）。水回りパックA（浴室・洗面台・トイレ）28,600円",
+    "sources": [
+     "https://casy.co.jp/service/housecleaning/packaged"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "東京ガス",
+    "href": null,
+    "price": "13,200円（税込）",
+    "unit": "トイレ 1.5畳（2.43平米）まで",
+    "notes": "2箇所目以降13,200円（税込）、1畳追加3,300円（税込）",
+    "sources": [
+     "https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ダスキン サービスマスター",
+    "href": "/review/duskin/",
+    "price": "10,340円（税抜9,400円）",
+    "unit": "トイレ1室（床面積2m²未満）",
+    "notes": "便器1台追加ごとに5,060円（税抜4,600円）、床面積1m²追加ごとに2,530円（税抜2,300円）。サービスは1回あたり11,000円（税込）以上で承る（加盟店により異なる場合あり）。土日祝・夜間は追加費用の場合あり",
+    "sources": [
+     "https://www.duskin.jp/servicemaster/water/sm000100/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ワンヒッター",
+    "href": "/review/onehitter/",
+    "price": "10,780円",
+    "unit": "トイレ",
+    "notes": "税込。5〜7月・12月は全メニュー1台・1箇所あたり3,300円加算（12/5時点で加算期間）",
+    "sources": [
+     "https://one-hitter.jp/menu/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "お掃除マスター",
+    "href": "/review/osoujimaster/",
+    "price": "8,000円~",
+    "unit": "トイレ",
+    "notes": "業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）",
+    "sources": [
+     "https://osoji-master.info/service/index.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミガクる（MIGXL）",
+    "href": "/review/migxl/",
+    "price": "16,500円",
+    "unit": "空室水回り1点（トイレ1帖・便器1つ）",
+    "notes": "2帖以上1帖毎3,300円。空室（引越し前後）清掃専門。税込表記",
+    "sources": [
+     "https://migxl.com/menu/plumbing.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミツモア",
+    "href": "/review/meetsmore/",
+    "price": "相場 7,000〜9,800円",
+    "unit": "トイレクリーニング",
+    "notes": "マッチング型。事業者ごとの見積もり。相場は「直近2年間の見積もり料金より算出（2026年12月4日更新）」。税込/税抜の表記なし",
+    "sources": [
+     "https://meetsmore.com/services/toilet-cleaning"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   },
+   {
+    "company": "ユアマイスター",
+    "href": null,
+    "price": "相場 7,000～9,000円(税込)",
+    "unit": "トイレクリーニング",
+    "notes": "出店者マーケットプレイス。価格は出店者ごと。ページ表示の「料金の相場」（算出方法・更新日の記載なし）",
+    "sources": [
+     "https://yourmystar.jp/c0_1/c1_7/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   }
+  ],
+  "companies": 18,
+  "checkedAt": "2026-12-05",
+  "stats": {
+   "n": 11,
+   "min": 8000,
+   "median": 10340,
+   "max": 13200
+  }
+ },
+ "washroom": {
+  "rows": [
+   {
+    "company": "おそうじLabo",
+    "href": "/review/osouji-labo/",
+    "price": "8,000円（税込）",
+    "unit": "洗面所",
+    "notes": "対応エリアは大阪府・兵庫県の一部のみ。初回限定は通常価格から1,000円引き",
+    "sources": [
+     "https://osojilabo.com/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 8000,
+    "market": false
+   },
+   {
+    "company": "おそうじ革命",
+    "href": "/review/osoujikakumei/",
+    "price": "8,250円（税込）",
+    "unit": "洗面所",
+    "notes": "表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円",
+    "sources": [
+     "https://www.osoujikakumei.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 8250,
+    "market": false
+   },
+   {
+    "company": "あなたの町のハウスクリーニング屋さん",
+    "href": "/review/machino-housecleaning/",
+    "price": "8,250円(税込)〜",
+    "unit": "洗面台 一台",
+    "notes": "「〜」付きは見積りで確定と記載",
+    "sources": [
+     "https://machino-housecleaning.com/service/washstand/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 8250,
+    "market": false
+   },
+   {
+    "company": "おそうじ本舗",
+    "href": "/brand/osoujihonpo/",
+    "price": "9,350（税込）／式",
+    "unit": "洗面台クリーニング",
+    "notes": "横幅1.2m以上は追加2,200（税込）。サービス内容と価格は予告無く変更する場合あり（公式記載）",
+    "sources": [
+     "https://www.osoujihonpo.com/house-cleaning/water/lavatory/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 9350,
+    "market": false
+   },
+   {
+    "company": "ハウスクリーニングのオン",
+    "href": "/review/on/",
+    "price": "10,200円（税込）",
+    "unit": "洗面所",
+    "notes": "以降1帖毎2,200円。料金一覧は税込・定額（出張費別途なし）。トップに年末・新生活応援等のキャンペーン告知あり（料金表は通常価格）",
+    "sources": [
+     "https://al-on.com/sv/price.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 10200,
+    "market": false
+   },
+   {
+    "company": "ベアーズ",
+    "href": "/review/bears/",
+    "price": "10,340円（税込）",
+    "unit": "洗面所 通常タイプ",
+    "notes": "2点ユニットバス27,280円・3点ユニットバス34,650円。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。",
+    "sources": [
+     "https://www.happy-bears.com/houseclean/lavatory"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 10340,
+    "market": false
+   },
+   {
+    "company": "ナックダスキン",
+    "href": "/review/nac-duskin/",
+    "price": "10,340円（税込）",
+    "unit": "洗面所クリーニング 標準料金",
+    "notes": "料金は画像表記（公式画像を目視で読取。altは無関係な文言）。汚れ防止コート2,530円（税込）。土日祝は別途休日料金加算・駐車できない場合は駐車料金負担・料金は標準的な金額（機種・素材・要望で変動）",
+    "sources": [
+     "https://nac-duskin.com/duskin-bathcleaning/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 10340,
+    "market": false
+   },
+   {
+    "company": "お掃除専門店クリーンクルー",
+    "href": "/review/cleancrew/",
+    "price": "標準価格：12,100(税込)",
+    "unit": "洗面所のおそうじ",
+    "notes": "※汚れや広さ、タイプなどによって料金が変わる場合あり（公式注記）",
+    "sources": [
+     "https://www.cleancrew.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 12100,
+    "market": false
+   },
+   {
+    "company": "アールクリーニング",
+    "href": "/review/r-cleaning/",
+    "price": "11,000円（税込12,100円）",
+    "unit": "洗面台",
+    "notes": "今だけ感謝価格（期限の記載なし）。通常価格27,500円（税込）",
+    "sources": [
+     "https://www.r-cleaning.com/wash_basin/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 12100,
+    "market": false
+   },
+   {
+    "company": "ハートクリーニング",
+    "href": "/review/heart-cleaning/",
+    "price": "13,200円（税込）",
+    "unit": "洗面所1か所",
+    "notes": "値引き表記なし（トップページ「13,200円/税込」）。価格はオファー画像表記を目視で読取",
+    "sources": [
+     "https://heart-clean.jp/parts/washroom.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 13200,
+    "market": false
+   },
+   {
+    "company": "カジタク",
+    "href": "/review/kajitaku/",
+    "price": "19,580円",
+    "unit": "トイレ＆洗面所クリーニング（2か所セット）",
+    "notes": "洗面所単独メニューなし。他サービスへの追加オプションとして洗面所9,900円（税込）あり。本体価格に税込/税抜の明記なし（同ページのオプション・セットは税込表記）",
+    "sources": [
+     "https://www.kajitaku.com/house-cleaning/toilet-washroom/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "CaSy（カジー）",
+    "href": "/review/casy/",
+    "price": "19,800円(税込)",
+    "unit": "トイレ・洗面台パック（2か所セット）",
+    "notes": "洗面所単独のピンポイントメニューなし（パックのみ）",
+    "sources": [
+     "https://casy.co.jp/service/housecleaning/packaged"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "東京ガス",
+    "href": null,
+    "price": "13,200円（税込）",
+    "unit": "洗面所 2畳（3.24平米）まで",
+    "notes": "1畳追加3,300円（税込）、洗面ボウル2個目3,300円（税込）",
+    "sources": [
+     "https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ダスキン サービスマスター",
+    "href": "/review/duskin/",
+    "price": "10,340円（税抜9,400円）",
+    "unit": "洗面所1ヵ所（床面積3.5m²未満）",
+    "notes": "床面積1m²追加ごとに2,530円（税抜2,300円）。サービスは1回あたり11,000円（税込）以上で承る（加盟店により異なる場合あり）。土日祝・夜間は追加費用の場合あり",
+    "sources": [
+     "https://www.duskin.jp/servicemaster/water/sm000110/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "フォーエル",
+    "href": "/review/four-l/",
+    "price": "11,000円（税込）",
+    "unit": "洗面所（4㎡まで）",
+    "notes": "4㎡超は+1,500円/1㎡。オプション：洗濯機置きパン3,500円・鏡のうろこおとし5,500円",
+    "sources": [
+     "https://www.4l-japan.com/s.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ワンヒッター",
+    "href": "/review/onehitter/",
+    "price": "10,780円",
+    "unit": "洗面台",
+    "notes": "税込。5〜7月・12月は全メニュー1台・1箇所あたり3,300円加算（12/5時点で加算期間）",
+    "sources": [
+     "https://one-hitter.jp/menu/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "お掃除マスター",
+    "href": "/review/osoujimaster/",
+    "price": "8,000円~",
+    "unit": "洗面台",
+    "notes": "業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）",
+    "sources": [
+     "https://osoji-master.info/service/index.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミガクる（MIGXL）",
+    "href": "/review/migxl/",
+    "price": "16,500円",
+    "unit": "空室水回り1点（洗面所2帖まで）",
+    "notes": "2帖以上1帖毎3,300円。空室（引越し前後）清掃専門。税込表記",
+    "sources": [
+     "https://migxl.com/menu/plumbing.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミツモア",
+    "href": "/review/meetsmore/",
+    "price": "相場 7,000〜8,800円",
+    "unit": "洗面所クリーニング",
+    "notes": "マッチング型。事業者ごとの見積もり。相場は「直近2年間の見積もり料金より算出（2026年12月4日更新）」。税込/税抜の表記なし",
+    "sources": [
+     "https://meetsmore.com/services/washroom-cleaning"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   },
+   {
+    "company": "ユアマイスター",
+    "href": null,
+    "price": "相場 7,000～9,000円(税込)",
+    "unit": "洗面所クリーニング",
+    "notes": "出店者マーケットプレイス。価格は出店者ごと。ページ表示の「料金の相場」（算出方法・更新日の記載なし）",
+    "sources": [
+     "https://yourmystar.jp/c0_1/c1_6/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   }
+  ],
+  "companies": 18,
+  "checkedAt": "2026-12-05",
+  "stats": {
+   "n": 10,
+   "min": 8000,
+   "median": 10270,
+   "max": 13200
+  }
+ },
+ "washing_machine": {
+  "rows": [
+   {
+    "company": "おそうじ本舗",
+    "href": "/brand/osoujihonpo/",
+    "price": "12,100（税込）／台",
+    "unit": "縦型洗濯機",
+    "notes": "完全分解洗浄オプション+11,000（税込）／台・日立製+5,500（税込）／台。サービス内容と価格は予告無く変更する場合あり（公式記載）",
+    "sources": [
+     "https://www.osoujihonpo.com/house-cleaning/washer/top/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 12100,
+    "market": false
+   },
+   {
+    "company": "東京ガス",
+    "href": null,
+    "price": "13,200円（税込）",
+    "unit": "洗濯機（ドラム式全般／縦型（乾燥機能なし））",
+    "notes": "簡易乾燥機能は除く",
+    "sources": [
+     "https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 13200,
+    "market": false
+   },
+   {
+    "company": "アールクリーニング",
+    "href": "/review/r-cleaning/",
+    "price": "13,000円（税込14,300円）",
+    "unit": "洗濯機（縦型・分解を伴わない洗浄）",
+    "notes": "感謝価格。通常価格24,750円（税込）。ドラム型17,000円（税込18,700円・通常29,700円）。分解洗浄オプション 縦型+11,000円・ドラム型+19,800円（税込）/台",
+    "sources": [
+     "https://www.r-cleaning.com/washing_machine/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 14300,
+    "market": false
+   },
+   {
+    "company": "東京ガス",
+    "href": null,
+    "price": "17,600円（税込）",
+    "unit": "洗濯機（縦型（乾燥機能付き））",
+    "notes": "",
+    "sources": [
+     "https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 17600,
+    "market": false
+   },
+   {
+    "company": "おそうじ革命",
+    "href": "/review/osoujikakumei/",
+    "price": "17,600円（税込）",
+    "unit": "縦型8kg未満",
+    "notes": "8kg以上（縦型）20,900円・8kg未満（縦型）乾燥機能付23,100円・8kg以上（縦型）乾燥機能付26,400円。二槽式・海外製斜めドラムは対象外。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円",
+    "sources": [
+     "https://www.osoujikakumei.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 17600,
+    "market": false
+   },
+   {
+    "company": "おそうじ本舗",
+    "href": "/brand/osoujihonpo/",
+    "price": "18,700（税込）／台",
+    "unit": "ドラム式洗濯機",
+    "notes": "完全分解洗浄オプション+19,800（税込）／台（機種により不可）。サービス内容と価格は予告無く変更する場合あり（公式記載）",
+    "sources": [
+     "https://www.osoujihonpo.com/house-cleaning/washer/front/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 18700,
+    "market": false
+   },
+   {
+    "company": "ベアーズ",
+    "href": "/review/bears/",
+    "price": "23,540円（税込）",
+    "unit": "洗濯機・洗濯槽 タテ型",
+    "notes": "暮らしサポートサービス枠のメニュー（ハウスクリーニング一覧に掲載）。ページ内比較表にも「縦型：23,540円」。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。",
+    "sources": [
+     "https://www.happy-bears.com/kurashi/cleaning/washing-machine"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 23540,
+    "market": false
+   },
+   {
+    "company": "CaSy（カジー）",
+    "href": "/review/casy/",
+    "price": "24,200円(税込)",
+    "unit": "縦型（乾燥機能なし）分解洗浄",
+    "notes": "一覧ページは「24,200円〜（税込）」。2層式・外国製は対象外",
+    "sources": [
+     "https://casy.co.jp/service/housecleaning/washing-machine"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 24200,
+    "market": false
+   },
+   {
+    "company": "お掃除専門店クリーンクルー",
+    "href": "/review/cleancrew/",
+    "price": "SALE：24,200(税込)",
+    "unit": "洗濯機分解クリーニング（オプション）",
+    "notes": "縦型/ドラムの区分記載なし。オプション欄に掲載。SALE期間・元値の記載なし",
+    "sources": [
+     "https://www.cleancrew.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 24200,
+    "market": false
+   },
+   {
+    "company": "CaSy（カジー）",
+    "href": "/review/casy/",
+    "price": "30,800円(税込)",
+    "unit": "縦型（乾燥機能あり）分解洗浄",
+    "notes": "",
+    "sources": [
+     "https://casy.co.jp/service/housecleaning/washing-machine"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 30800,
+    "market": false
+   },
+   {
+    "company": "ベアーズ",
+    "href": "/review/bears/",
+    "price": "35,170円（税込）",
+    "unit": "洗濯機・洗濯槽 ドラム式",
+    "notes": "ページ内比較表にも「ドラム型：35,170円」。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。",
+    "sources": [
+     "https://www.happy-bears.com/kurashi/cleaning/washing-machine"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 35170,
+    "market": false
+   },
+   {
+    "company": "CaSy（カジー）",
+    "href": "/review/casy/",
+    "price": "36,300円(税込)",
+    "unit": "ドラム型 分解洗浄",
+    "notes": "一覧ページは「36,300円〜（税込）」",
+    "sources": [
+     "https://casy.co.jp/service/housecleaning/washing-machine"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 36300,
+    "market": false
+   },
+   {
+    "company": "カジタク",
+    "href": "/review/kajitaku/",
+    "price": "14,300円",
+    "unit": "縦型洗濯機",
+    "notes": "ページ上「通常価格:14,300円」。「9月30日まで1,430〜1,870円OFF」表示が残るが期限経過。本体価格に税込/税抜の明記なし（同ページのオプション・セットは税込表記）",
+    "sources": [
+     "https://www.kajitaku.com/house-cleaning/washer/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "カジタク",
+    "href": "/review/kajitaku/",
+    "price": "18,700円",
+    "unit": "縦型洗濯機（乾燥機能付き）",
+    "notes": "ページ上「通常価格:18,700円」。本体価格に税込/税抜の明記なし（同ページのオプション・セットは税込表記）",
+    "sources": [
+     "https://www.kajitaku.com/house-cleaning/washer/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "カジタク",
+    "href": "/review/kajitaku/",
+    "price": "19,800円",
+    "unit": "ドラム式洗濯機",
+    "notes": "「9月30日まで1,980円OFF」表示が残るが期限経過・表示価格は19,800円。本体価格に税込/税抜の明記なし（同ページのオプション・セットは税込表記）",
+    "sources": [
+     "https://www.kajitaku.com/house-cleaning/washer/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ダスキン サービスマスター",
+    "href": "/review/duskin/",
+    "price": "15,400円（税抜14,000円）",
+    "unit": "縦型全自動洗濯機除菌クリーニング（送風乾燥含む）",
+    "notes": "2槽式は対象外。乾燥機の取り外しが必要な場合は別途3,630円（税抜3,300円）",
+    "sources": [
+     "https://www.duskin.jp/servicemaster/water/sm000170/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ダスキン サービスマスター",
+    "href": "/review/duskin/",
+    "price": "18,700円（税抜17,000円）",
+    "unit": "縦型全自動洗濯乾燥機除菌クリーニング（ヒーター自然排気・ヒーター除湿タイプ）",
+    "notes": "",
+    "sources": [
+     "https://www.duskin.jp/servicemaster/water/sm000170/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ダスキン サービスマスター",
+    "href": "/review/duskin/",
+    "price": "22,000円（税抜20,000円）",
+    "unit": "ドラム式洗濯乾燥機除菌クリーニング",
+    "notes": "",
+    "sources": [
+     "https://www.duskin.jp/servicemaster/water/sm000170/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "おそうじ革命",
+    "href": "/review/osoujikakumei/",
+    "price": "30,800円～（要見積り）（税込）",
+    "unit": "ドラム式洗濯機",
+    "notes": "メーカー・容量・ヒートポンプ有無で対応可否・料金が異なる。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円",
+    "sources": [
+     "https://www.osoujikakumei.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ワンヒッター",
+    "href": "/review/onehitter/",
+    "price": "17,380円",
+    "unit": "洗濯機（縦型/ドラムの区分記載なし）",
+    "notes": "税込。5〜7月・12月は全メニュー1台・1箇所あたり3,300円加算（12/5時点で加算期間）",
+    "sources": [
+     "https://one-hitter.jp/menu/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "お掃除マスター",
+    "href": "/review/osoujimaster/",
+    "price": "12,600円~",
+    "unit": "洗濯機（縦型/ドラムの区分記載なし）",
+    "notes": "業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）",
+    "sources": [
+     "https://osoji-master.info/service/index.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミツモア",
+    "href": "/review/meetsmore/",
+    "price": "相場 11,550～17,640円",
+    "unit": "縦型洗濯機",
+    "notes": "縦型（乾燥機能付き）14,300～20,640円。マッチング型。事業者ごとの見積もり。相場は「直近2年間の見積もり料金より算出（2026年12月4日更新）」。税込/税抜の表記なし",
+    "sources": [
+     "https://meetsmore.com/services/washer-cleaning"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   },
+   {
+    "company": "ミツモア",
+    "href": "/review/meetsmore/",
+    "price": "相場 24,000～30,640円",
+    "unit": "ドラム式洗濯機",
+    "notes": "ドラム式専用カテゴリ（front-loader-washer-cleaning）には相場表記なし。マッチング型。事業者ごとの見積もり。相場は「直近2年間の見積もり料金より算出（2026年12月4日更新）」。税込/税抜の表記なし",
+    "sources": [
+     "https://meetsmore.com/services/washer-cleaning"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   },
+   {
+    "company": "ユアマイスター",
+    "href": null,
+    "price": "相場 13,000～17,000円(税込)",
+    "unit": "縦型",
+    "notes": "出店者マーケットプレイス。価格は出店者ごと。ページ表示の「料金の相場」（算出方法・更新日の記載なし）",
+    "sources": [
+     "https://yourmystar.jp/c0_1/c1_8/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   },
+   {
+    "company": "ユアマイスター",
+    "href": null,
+    "price": "相場 45,000～49,000円(税込)",
+    "unit": "ドラム式",
+    "notes": "出店者マーケットプレイス。価格は出店者ごと。ページ表示の「料金の相場」（算出方法・更新日の記載なし）",
+    "sources": [
+     "https://yourmystar.jp/c0_1/c1_8/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   }
+  ],
+  "companies": 11,
+  "checkedAt": "2026-12-05",
+  "stats": null
+ },
+ "balcony": {
+  "rows": [
+   {
+    "company": "おそうじLabo",
+    "href": "/review/osouji-labo/",
+    "price": "7,000円（税込）",
+    "unit": "ベランダ・バルコニー 10平米あたり",
+    "notes": "対応エリアは大阪府・兵庫県の一部のみ。初回限定は通常価格から1,000円引き",
+    "sources": [
+     "https://osojilabo.com/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 7000,
+    "market": false
+   },
+   {
+    "company": "CaSy（カジー）",
+    "href": "/review/casy/",
+    "price": "11,000円〜(税込)",
+    "unit": "ベランダ清掃（高圧洗浄）",
+    "notes": "面積別の内訳は記載なし（「〜」表記）。駐車場がない場合は別途駐車料金（東京23区内1,980円・その他990円（税込））。",
+    "sources": [
+     "https://casy.co.jp/service/housecleaning/garden"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 11000,
+    "market": false
+   },
+   {
+    "company": "ハートクリーニング",
+    "href": "/review/heart-cleaning/",
+    "price": "13,200円（税込）",
+    "unit": "ベランダ1か所（床・壁面・手すり・排水溝）",
+    "notes": "値引き表記なし。価格はオファー画像表記を目視で読取",
+    "sources": [
+     "https://heart-clean.jp/parts/veranda.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 13200,
+    "market": false
+   },
+   {
+    "company": "お掃除専門店クリーンクルー",
+    "href": "/review/cleancrew/",
+    "price": "標準価格：16,500(税込)",
+    "unit": "ベランダのおそうじ",
+    "notes": "※汚れや広さ、タイプなどによって料金が変わる場合あり（公式注記）",
+    "sources": [
+     "https://www.cleancrew.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 16500,
+    "market": false
+   },
+   {
+    "company": "あなたの町のハウスクリーニング屋さん",
+    "href": "/review/machino-housecleaning/",
+    "price": "17,600円(税込)〜",
+    "unit": "バルコニー高圧洗浄 15平米以下",
+    "notes": "15平米以上は要見積もり",
+    "sources": [
+     "https://machino-housecleaning.com/service/balcony/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 17600,
+    "market": false
+   },
+   {
+    "company": "アールクリーニング",
+    "href": "/review/r-cleaning/",
+    "price": "17,000円（税込18,700円）",
+    "unit": "ベランダ",
+    "notes": "今だけ感謝価格（期限の記載なし）。通常価格29,700円（税込）。トップページの価格表示",
+    "sources": [
+     "https://www.r-cleaning.com/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 18700,
+    "market": false
+   },
+   {
+    "company": "カジタク",
+    "href": "/review/kajitaku/",
+    "price": "3,960円",
+    "unit": "バルコニー・ベランダの高圧洗浄 1か所（5平米まで）",
+    "notes": "空室クリーニング（引越し前後お掃除）のオプションのみ。ハウスクリーニング一覧には単独メニューなし。窓セットではベランダは対象外",
+    "sources": [
+     "https://www.kajitaku.com/kuushitsu/index.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ベアーズ",
+    "href": "/review/bears/",
+    "price": "13,200円（税込）",
+    "unit": "ベランダのクリーニング（2帖まで）",
+    "notes": "2帖以上は1帖追加ごとに1,100円（税込）、10帖以上は10帖ごとに11,000円（税込）。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。",
+    "sources": [
+     "https://www.happy-bears.com/houseclean/veranda"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "東京ガス",
+    "href": null,
+    "price": "13,200円（税込）",
+    "unit": "ベランダ 1箇所・8畳（12.96平米）まで",
+    "notes": "1畳（1.62平米）追加1,100円（税込）",
+    "sources": [
+     "https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "おそうじ本舗",
+    "href": "/brand/osoujihonpo/",
+    "price": "11,000（税込）／式",
+    "unit": "ベランダ・外回り高圧洗浄（ベランダ／カーポート／外壁／玄関ポーチ等 10㎡まで）",
+    "notes": "1㎡追加ごとに1,100（税込）。ベランダ専用メニューではなく外回り高圧洗浄として掲載。サービス内容と価格は予告無く変更する場合あり（公式記載）",
+    "sources": [
+     "https://www.osoujihonpo.com/house-cleaning/others/exterior/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "おそうじ革命",
+    "href": "/review/osoujikakumei/",
+    "price": "7,700円（税込）",
+    "unit": "10㎡未満",
+    "notes": "10㎡以上20㎡未満15,400円・20㎡以上30㎡未満23,100円。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円",
+    "sources": [
+     "https://www.osoujikakumei.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "フォーエル",
+    "href": "/review/four-l/",
+    "price": "11,000円（税込）",
+    "unit": "4帖迄",
+    "notes": "窓ガラス網戸サッシのオプションとして掲載（単品メニューではない）",
+    "sources": [
+     "https://www.4l-japan.com/w.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ハウスクリーニングのオン",
+    "href": "/review/on/",
+    "price": "12,700円（税込）",
+    "unit": "ベランダ通常清掃（6帖まで）",
+    "notes": "以降1帖毎1,700円。鳩糞清掃（6帖まで）24,100円。料金一覧は税込・定額（出張費別途なし）。トップに年末・新生活応援等のキャンペーン告知あり（料金表は通常価格）",
+    "sources": [
+     "https://al-on.com/sv/price.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミツモア",
+    "href": "/review/meetsmore/",
+    "price": "相場 7,000〜9,900円",
+    "unit": "10㎡以下",
+    "notes": "11～15㎡ 8,500〜11,000円／16㎡以上10,000〜15,000円。マッチング型。事業者ごとの見積もり。相場は「直近2年間の見積もり料金より算出（2026年12月4日更新）」。税込/税抜の表記なし",
+    "sources": [
+     "https://meetsmore.com/services/balcony-cleaning"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   },
+   {
+    "company": "ユアマイスター",
+    "href": null,
+    "price": "相場 9,000〜13,000円(税込)",
+    "unit": "ベランダ・バルコニー 10㎡以上",
+    "notes": "20㎡以上15,000～24,000円／30㎡以上15,000～17,000円（公式表記のまま）。出店者マーケットプレイス。価格は出店者ごと。ページ表示の「料金の相場」（算出方法・更新日の記載なし）",
+    "sources": [
+     "https://yourmystar.jp/c0_1/c1_37/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   }
+  ],
+  "companies": 13,
+  "checkedAt": "2026-12-05",
+  "stats": null
+ },
+ "window": {
+  "rows": [
+   {
+    "company": "おそうじ革命",
+    "href": "/review/osoujikakumei/",
+    "price": "3,850円（税込）",
+    "unit": "窓ガラス・サッシ（単位の明記なし）",
+    "notes": "二重窓1か所につき1,650円（二重窓は内枠・外枠で2枠計算）。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円",
+    "sources": [
+     "https://www.osoujikakumei.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 3850,
+    "market": false
+   },
+   {
+    "company": "ミニメイド・サービス",
+    "href": "/review/minimaid/",
+    "price": "6,600円（税込）",
+    "unit": "窓・サッシ1組（大）",
+    "notes": "公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載",
+    "sources": [
+     "https://www.minimaid.co.jp/service/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 6600,
+    "market": false
+   },
+   {
+    "company": "ベアーズ",
+    "href": "/review/bears/",
+    "price": "7,370円（税込）",
+    "unit": "窓・サッシのクリーニング（基本料金。窓の単位は明記なし）",
+    "notes": "オプション：腰高窓一式（窓2枚・網戸1枚・サッシ）+5,280円／小窓一式+2,640円／出窓一式+7,370円（いずれも税込）。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。",
+    "sources": [
+     "https://www.happy-bears.com/houseclean/window"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 7370,
+    "market": false
+   },
+   {
+    "company": "カジタク",
+    "href": "/review/kajitaku/",
+    "price": "19,580円",
+    "unit": "窓・サッシ・網戸セット 2ヶ所（窓ガラス計4㎡まで）",
+    "notes": "二重窓は2ヶ所分。他サービスへの追加オプション「窓クリーニング（サッシと網戸含む）」9,900円（税込）あり。本体価格に税込/税抜の明記なし（同ページのオプション・セットは税込表記）",
+    "sources": [
+     "https://www.kajitaku.com/house-cleaning/window-set/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "CaSy（カジー）",
+    "href": "/review/casy/",
+    "price": "9,900円(税込)",
+    "unit": "大窓 一枠（窓2枚・網戸1枚）",
+    "notes": "大窓 窓1枚5,500円／腰高窓一枠6,600円／腰高窓 窓1枚3,300円／出窓一式9,900円（税込）",
+    "sources": [
+     "https://casy.co.jp/service/housecleaning/window"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "東京ガス",
+    "href": null,
+    "price": "13,200円（税込）",
+    "unit": "窓・網戸・サッシ（2セット）",
+    "notes": "2セットでの注文メニュー（掃出し窓・腰高窓・小窓の組み合わせ自由）。他メニューのオプションとしては1セット 掃出し窓6,600円/腰高窓4,950円/小窓3,300円（税込）",
+    "sources": [
+     "https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ダスキン サービスマスター",
+    "href": "/review/duskin/",
+    "price": "1,496円〜（税抜1,360円〜）",
+    "unit": "ガラス・サッシクリーニング 小窓0.5m²未満 1枚あたり（S・Aエリア）",
+    "notes": "地域区分 Sエリア=東京・神奈川／Aエリア=茨城・栃木・群馬・埼玉・千葉・岐阜・静岡・愛知・三重・滋賀・奈良・京都・大阪・兵庫・和歌山／Bエリア=その他道県。S・Aエリア：腰高窓0.5〜1m²未満2,244円〜、掃き出し窓1〜2m²未満2,992円〜、2〜3m²未満3,740円〜（税込）。Bエリア小窓1,320円〜・腰高窓1,980円〜（税込）。高所ガラス（地上2m以上）は見積り",
+    "sources": [
+     "https://www.duskin.jp/servicemaster/window/sm000130/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "おそうじ本舗",
+    "href": "/brand/osoujihonpo/",
+    "price": "11,000（税込）／式",
+    "unit": "ガラス・サッシクリーニング（ガラス面／サッシ枠の内側・外側 10㎡以下一律）",
+    "notes": "雨戸1枚1,100（税込）。サービス内容と価格は予告無く変更する場合あり（公式記載）",
+    "sources": [
+     "https://www.osoujihonpo.com/house-cleaning/room/glass/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "フォーエル",
+    "href": "/review/four-l/",
+    "price": "4,500円（税込）",
+    "unit": "1枠（窓ガラス2枚・網戸・サッシで1枠）",
+    "notes": "窓のみのご依頼は最低4枠からの料金。オプション：うろこ落とし5,500円",
+    "sources": [
+     "https://www.4l-japan.com/w.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ハートクリーニング",
+    "href": "/review/heart-cleaning/",
+    "price": "13,200円（税込）",
+    "unit": "窓ガラス・サッシ2組（1組で2枚）",
+    "notes": "単品の場合は2組（4枚）から注文可。作業範囲に網戸を含む。価格はオファー画像表記を目視で読取",
+    "sources": [
+     "https://heart-clean.jp/parts/window.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "お掃除専門店クリーンクルー",
+    "href": "/review/cleancrew/",
+    "price": "標準価格：11,000(税込)",
+    "unit": "1枠2枚（180×180）＋サッシ",
+    "notes": "個別ページに「上記価格は1枠2枚（180×180）＋サッシを含みます」",
+    "sources": [
+     "https://www.cleancrew.jp/housecleaning/product/window"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ハウスクリーニングのオン",
+    "href": "/review/on/",
+    "price": "5,900円（税込）",
+    "unit": "大・掃出し窓 一枠セット（h180×w180cm／窓2枚・網戸1枚）",
+    "notes": "中・腰高窓一枠4,400円／小窓一枠3,300円。FIXまたは1枚単位 大2,200円・中1,800円・小1,200円。料金一覧は税込・定額（出張費別途なし）。トップに年末・新生活応援等のキャンペーン告知あり（料金表は通常価格）",
+    "sources": [
+     "https://al-on.com/sv/price.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "アールクリーニング",
+    "href": "/review/r-cleaning/",
+    "price": "12,000円（税込13,200円）",
+    "unit": "2枚で1組 計4枚（窓・サッシ・網戸）",
+    "notes": "今だけ感謝価格（期限の記載なし）。通常価格29,800円（税込）。窓上部から高さ3m以下まで",
+    "sources": [
+     "https://www.r-cleaning.com/window/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "おそうじLabo",
+    "href": "/review/osouji-labo/",
+    "price": "要お見積もり",
+    "unit": "窓・サッシ",
+    "notes": "金額の記載なし",
+    "sources": [
+     "https://osojilabo.com/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "お掃除マスター",
+    "href": "/review/osoujimaster/",
+    "price": "1,000円~/1枚",
+    "unit": "ガラス・サッシ 1枚",
+    "notes": "業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）",
+    "sources": [
+     "https://osoji-master.info/service/index.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "あなたの町のハウスクリーニング屋さん",
+    "href": "/review/machino-housecleaning/",
+    "price": "3,300円(税込)〜",
+    "unit": "掃き出し窓 1枚",
+    "notes": "天窓5,500円〜／腰高窓2,200円〜／小窓1,650円〜（各1枚）",
+    "sources": [
+     "https://machino-housecleaning.com/service/window/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミツモア",
+    "href": "/review/meetsmore/",
+    "price": "相場 2,300〜2,760円",
+    "unit": "掃き出し窓1枚（手が届く位置）",
+    "notes": "腰高窓1,500〜2,000円／小窓1,000〜1,200円。高所の掃き出し窓5,800〜6,960円。料金にガラス両面・サッシ・網戸の清掃を含む。マッチング型。事業者ごとの見積もり。相場は「直近2年間の見積もり料金より算出（2026年12月1日更新）」。税込/税抜の表記なし",
+    "sources": [
+     "https://meetsmore.com/services/window-cleaning"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   },
+   {
+    "company": "ユアマイスター",
+    "href": null,
+    "price": "相場 1,000〜3,000円(税込)",
+    "unit": "窓・サッシ 掃き出し窓（1〜2㎡）",
+    "notes": "小窓・腰高窓も1,000〜3,000円、天窓3,000～5,000円。出店者マーケットプレイス。価格は出店者ごと。ページ表示の「料金の相場」（算出方法・更新日の記載なし）",
+    "sources": [
+     "https://yourmystar.jp/c0_1/c1_41/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   }
+  ],
+  "companies": 16,
+  "checkedAt": "2026-12-05",
+  "stats": null
+ },
+ "screen": {
+  "rows": [
+   {
+    "company": "おそうじ革命",
+    "href": "/review/osoujikakumei/",
+    "price": "1,100円（税込）",
+    "unit": "網戸洗浄（窓ガラス・サッシクリーニングのオプション）",
+    "notes": "単位の明記なし。網戸張替1枚3,850円。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円",
+    "sources": [
+     "https://www.osoujikakumei.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 1100,
+    "market": false
+   },
+   {
+    "company": "フォーエル",
+    "href": "/review/four-l/",
+    "price": "4,500円（税込）",
+    "unit": "窓ガラス網戸サッシ1枠に含む",
+    "notes": "網戸単体の料金設定はなく、窓ガラス2枚・網戸・サッシで1枠のセット料金",
+    "sources": [
+     "https://www.4l-japan.com/w.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 4500,
+    "market": false
+   },
+   {
+    "company": "ベアーズ",
+    "href": "/review/bears/",
+    "price": "7,370円（税込）",
+    "unit": "窓・網戸・サッシクリーニングに含む",
+    "notes": "網戸単独メニューなし。窓一式（窓2枚・網戸1枚・サッシ）単位のオプション加算",
+    "sources": [
+     "https://www.happy-bears.com/houseclean/window"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 7370,
+    "market": false
+   },
+   {
+    "company": "ハートクリーニング",
+    "href": "/review/heart-cleaning/",
+    "price": "13,200円（税込）",
+    "unit": "窓ガラス・サッシ2組に含む",
+    "notes": "網戸単体の料金設定なし（窓・サッシの作業範囲に網戸を含む）",
+    "sources": [
+     "https://heart-clean.jp/parts/window.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 13200,
+    "market": false
+   },
+   {
+    "company": "カジタク",
+    "href": "/review/kajitaku/",
+    "price": "19,580円",
+    "unit": "窓・サッシ・網戸セット 2ヶ所に含む",
+    "notes": "網戸単独メニューなし（窓・サッシ・網戸セットとして提供）",
+    "sources": [
+     "https://www.kajitaku.com/house-cleaning/window-set/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "CaSy（カジー）",
+    "href": "/review/casy/",
+    "price": "3,300円(税込)",
+    "unit": "大窓 網戸（1枚）",
+    "notes": "腰高窓 網戸2,200円(税込)",
+    "sources": [
+     "https://casy.co.jp/service/housecleaning/window"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "東京ガス",
+    "href": null,
+    "price": "13,200円（税込）",
+    "unit": "窓・網戸・サッシ（2セット）に含む",
+    "notes": "網戸単独の清掃メニューは無く、窓・サッシとのセット料金。網戸の張替え（1枚）13,200円（税込）は別メニュー",
+    "sources": [
+     "https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ダスキン サービスマスター",
+    "href": "/review/duskin/",
+    "price": "748円〜（税抜680円〜）",
+    "unit": "網戸クリーニング 小窓0.5m²未満 1枚あたり（S・Aエリア）",
+    "notes": "地域区分 Sエリア=東京・神奈川／Aエリア=茨城・栃木・群馬・埼玉・千葉・岐阜・静岡・愛知・三重・滋賀・奈良・京都・大阪・兵庫・和歌山／Bエリア=その他道県。S・Aエリア：腰高窓1,122円〜、掃き出し窓1〜2m²未満1,496円〜、2〜3m²未満1,870円〜（税込）。Bエリア小窓660円〜・腰高窓990円〜（税込）",
+    "sources": [
+     "https://www.duskin.jp/servicemaster/window/sm000130/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "おそうじ本舗",
+    "href": "/brand/osoujihonpo/",
+    "price": "550（税込）／枚",
+    "unit": "網戸1枚（ガラス・サッシクリーニングのオプション）",
+    "notes": "サービス内容と価格は予告無く変更する場合あり（公式記載）",
+    "sources": [
+     "https://www.osoujihonpo.com/house-cleaning/room/glass/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "お掃除専門店クリーンクルー",
+    "href": "/review/cleancrew/",
+    "price": "SALE：1,650(税込)",
+    "unit": "窓★網戸(1枚)（オプション）",
+    "notes": "SALE期間・元値の記載なし",
+    "sources": [
+     "https://www.cleancrew.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミツモア",
+    "href": "/review/meetsmore/",
+    "price": "窓1枚の相場に含む（網戸単独の相場表記なし）",
+    "unit": "窓・網戸・サッシ 1枚",
+    "notes": "掃き出し窓1枚の相場2,300〜2,760円に網戸の清掃を含む。マッチング型。事業者ごとの見積もり。相場は「直近2年間の見積もり料金より算出（2026年12月1日更新）」。税込/税抜の表記なし",
+    "sources": [
+     "https://meetsmore.com/services/window-cleaning"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   },
+   {
+    "company": "ユアマイスター",
+    "href": null,
+    "price": "単独の相場表記なし",
+    "unit": "網戸",
+    "notes": "窓・サッシクリーニングカテゴリの説明に網戸を含む。相場表は窓・サッシのみ",
+    "sources": [
+     "https://yourmystar.jp/c0_1/c1_41/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   }
+  ],
+  "companies": 10,
+  "checkedAt": "2026-12-05",
+  "stats": null
+ },
+ "whole_house": {
+  "rows": [
+   {
+    "company": "おそうじLabo",
+    "href": "/review/osouji-labo/",
+    "price": "14,000円（税込）",
+    "unit": "空室クリーニング 1R・1K",
+    "notes": "1DK 21,000円／1LDK 25,000円／2LDK 35,000円／3LDK 50,000円／4LDK 70,000円。在室クリーニングは1R・1K 18,000円〜4LDK 75,000円",
+    "sources": [
+     "https://osojilabo.com/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 14000,
+    "market": false
+   },
+   {
+    "company": "あなたの町のハウスクリーニング屋さん",
+    "href": "/review/machino-housecleaning/",
+    "price": "33,000円(税込)～",
+    "unit": "まるごとクリーニング マンション・アパート在宅 1R/1K（〜4LDK 106,700円）",
+    "notes": "空室の場合1R/1K 22,000円～4LDK 92,400円。一戸建て在宅2LDK 73,700円～4LDK 148,500円・空室66,000円～115,500円。トップの一覧は「24,200円(税込)〜/1R」と表示（料金表と不一致）",
+    "sources": [
+     "https://machino-housecleaning.com/service/all/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 33000,
+    "market": false
+   },
+   {
+    "company": "ベアーズ",
+    "href": "/review/bears/",
+    "price": "46,200円（税込）",
+    "unit": "居住中の全体清掃（最小区分・約300分）",
+    "notes": "30㎡以下1LDK 54,450円／50㎡以下 84,150円／75㎡以下 113,850円／90㎡以下 146,850円／戸建 170,775円〜／91㎡以上は要見積（税込）。最小区分の面積表記は取得テキストで確認できず",
+    "sources": [
+     "https://www.happy-bears.com/houseclean/allclean/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 46200,
+    "market": false
+   },
+   {
+    "company": "カジタク",
+    "href": "/review/kajitaku/",
+    "price": "31,680円",
+    "unit": "空室クリーニング 1R・1K 25㎡以下（税込価格表）",
+    "notes": "お部屋に荷物が無い場合のサービス。間取り・延床面積別：1LDK 39,600円〜、2DK・2LDK 63,360円〜、3DK・3LDK 95,040円〜、4DK・4LDK 158,400円〜、5LDK戸建最大190,080円（いずれも税込価格欄）",
+    "sources": [
+     "https://www.kajitaku.com/kuushitsu/index.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ベアーズ",
+    "href": "/review/bears/",
+    "price": "30,800円（税込）",
+    "unit": "引っ越し前後・空室 マンション・アパート20㎡以下 1R／1K",
+    "notes": "「Aエリア」料金表。1DK 36,300円／1LDK・2DK 56,100円／2LDK・3DK 75,900円／3LDK・4DK 97,900円／戸建2LDK・3DK 113,850円／91㎡以上は要見積（税込）。プランAPI上は「要見積」表示もあり",
+    "sources": [
+     "https://www.happy-bears.com/houseclean/all/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "CaSy（カジー）",
+    "href": "/review/casy/",
+    "price": "24,750円(税込)",
+    "unit": "空室清掃 集合住宅 1R/1K（〜20㎡）",
+    "notes": "1DK 34,650円／1LDK・2K・2DK 44,550円／2LDK・3K・3DK 64,350円／3LDK・4K・4DK 79,200円。戸建て1LDK〜 68,063円／2LDK〜 86,625円／3LDK〜 99,000円（税込）",
+    "sources": [
+     "https://casy.co.jp/service/housecleaning/room"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ダスキン サービスマスター",
+    "href": "/review/duskin/",
+    "price": "52,800円（税抜48,000円）",
+    "unit": "ハウスワイドサービス マンション1R／1K（30m²）Aセット（S・Aエリア）",
+    "notes": "Aセット=水まわり5点＋窓ガラス・サッシ・網戸のモデルプラン（引越し・新築・大掃除向け）。地域区分 Sエリア=東京・神奈川／Aエリア=茨城・栃木・群馬・埼玉・千葉・岐阜・静岡・愛知・三重・滋賀・奈良・京都・大阪・兵庫・和歌山／Bエリア=その他道県。S・Aエリア マンションBセット1R/1K 59,400円、2LDK/3DK Aセット103,400円、戸建て2LDK/3DK Aセット114,400円（税込）。Bエリア マンション1R/1K Aセット50,600円（税込）",
+    "sources": [
+     "https://www.duskin.jp/servicemaster/house/sm000180/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ナックダスキン",
+    "href": "/review/nac-duskin/",
+    "price": "75,900円～",
+    "unit": "マンション1LDK（水回り＜浴室、キッチン、トイレ、洗面所、レンジフード＞＋ガラス、サッシ、網戸）",
+    "notes": "税込/税抜の表記なし。マンション2LDK 100,100円～・3LDK 106,700円～。お部屋のバキューム・ダスティングは別料金・戸建ては別料金。広さ・掃除箇所・地域で異なる。土日祝は別途休日料金加算・駐車できない場合は駐車料金負担・料金は標準的な金額（機種・素材・要望で変動）",
+    "sources": [
+     "https://nac-duskin.com/duskin-homecleaning/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "おそうじ本舗",
+    "href": "/brand/osoujihonpo/",
+    "price": "26,400〜（税込）／式",
+    "unit": "お引越し前・後まるごとクリーニング マンション・アパート1K/1DK（30㎡以下）",
+    "notes": "価格範囲¥26,400～¥52,800（税込）。1LDK/2DK（40㎡以下）35,200〜・2LDK/3DK（60㎡以下）48,400〜・3LDK/4DK（75㎡以下）61,600〜・4LDK/5DK（85㎡以下）74,800〜／一戸建て2LDK/3DK 60,500〜・3LDK/4DK 73,700〜・4LDK/5DK 86,900〜（税込）。表示価格は間取りに対する最低価格。5DK以上は別途見積り。サービス内容と価格は予告無く変更する場合あり（公式記載）",
+    "sources": [
+     "https://www.osoujihonpo.com/house-cleaning/pack/move/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "おそうじ本舗",
+    "href": "/brand/osoujihonpo/",
+    "price": "39,600〜（税込）／式",
+    "unit": "在宅まるごとクリーニング マンション・アパート1K/1DK（30㎡以下）",
+    "notes": "価格範囲¥39,600～¥74,800（税込）。1LDK/2DK 48,400〜・2LDK/3DK 63,800〜・3LDK/4DK 79,200〜・4LDK/5DK 94,600〜／一戸建て2LDK/3DK 77,000〜・3LDK/4DK 92,400〜・4LDK/5DK 107,800〜（税込）。範囲=キッチン／換気扇／浴室／洗面台／トイレ／ガラス・サッシ。サービス内容と価格は予告無く変更する場合あり（公式記載）",
+    "sources": [
+     "https://www.osoujihonpo.com/house-cleaning/pack/entirety/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "おそうじ革命",
+    "href": "/review/osoujikakumei/",
+    "price": "90,750円（税込）",
+    "unit": "在宅丸ごとお掃除パック 25㎡未満一律",
+    "notes": "25㎡以上は㎡単価3,630円。2階建て追加5,500円等。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円",
+    "sources": [
+     "https://www.osoujikakumei.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "おそうじ革命",
+    "href": "/review/osoujikakumei/",
+    "price": "24,750円（税込）",
+    "unit": "空室 徹底清掃パック 25㎡未満一律",
+    "notes": "25㎡以上は㎡単価1,045円。間取り別参考：25㎡（ワンルーム～1K）26,125円・45㎡（1LDK～2DK）47,025円・65㎡（2LDK～3DK）67,925円・80㎡（3LDK～4DK）83,600円。簡易清掃パック25㎡未満13,750円。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円",
+    "sources": [
+     "https://www.osoujikakumei.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "フォーエル",
+    "href": "/review/four-l/",
+    "price": "ワックス無 28,000円（税込）／ワックス有 30,000円（税込）",
+    "unit": "空室まるごとパック・東京・神奈川エリア・1R（20㎡迄）マンション",
+    "notes": "空室限定。東京・神奈川：1LDK迄38,000/43,000円、2LDK52,000/59,000円（戸建85,000/95,000円）～5LDK～はマンション92,000円～/115,000円～・戸建138,000円～/154,000円～（いずれも税込・ワックス無/有）",
+    "sources": [
+     "https://www.4l-japan.com/marugoto.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "フォーエル",
+    "href": "/review/four-l/",
+    "price": "ワックス無 25,000円（税込）／ワックス有 27,000円（税込）",
+    "unit": "空室まるごとパック・東京・神奈川を除くエリア・1R（20㎡迄）マンション",
+    "notes": "空室限定。1LDK迄30,000/35,000円、2LDK45,000/52,000円（戸建65,000/75,000円）～5LDK～はマンション80,000円～/93,000円～・戸建118,000円～/134,000円～（いずれも税込・ワックス無/有）",
+    "sources": [
+     "https://www.4l-japan.com/marugoto.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ハートクリーニング",
+    "href": "/review/heart-cleaning/",
+    "price": "38,500円",
+    "unit": "オールクリーニング・マンション・アパート ワンルーム20m²以内",
+    "notes": "1DK・1K 30m²以内44,000円（戸建60,500円）、1LDK・2DK 45m²以内71,500円、2LDK・3DK 65m²以内82,500円（戸建88,000円）、3LDK・4DK 80m²以内93,500円（戸建115,500円）、4LDK・5DK 100m²以内137,500円、5LDK・6DK 130m²以上別途見積。料金表に税表記なし（オファー画像は「38,500円税込～」）。在宅でも可",
+    "sources": [
+     "https://heart-clean.jp/parts/allclean.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "お掃除専門店クリーンクルー",
+    "href": "/review/cleancrew/",
+    "price": "33,000円～ 現地見積必要",
+    "unit": "引越しまるごとお掃除・20㎡～（目安価格）",
+    "notes": "30㎡～55,000円～、50㎡～77,000円～、60㎡以上は現地見積（いずれも目安・税表記なし）。キッチン＋換気扇＋浴室＋トイレ＋床＋窓・ベランダの6点。料金一覧では「定価：111,100／SALE：24,200」と表示され個別ページと不一致",
+    "sources": [
+     "https://www.cleancrew.jp/housecleaning/set/moving"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ハウスクリーニングのオン",
+    "href": "/review/on/",
+    "price": "29,700円（税込）",
+    "unit": "空室全体清掃 マンション1R・1K（〜25㎡）関東",
+    "notes": "関東以外27,500円。関東：1DK 36,300円／1LDK(2DK) 56,100円／2LDK(3DK) 69,300円／3LDK(4DK) 81,400円／4LDK(5DK) 94,600円／91㎡〜は㎡×1,100円。一戸建て（空室・関東）1LDK 74,800円〜。在宅のまるごとメニューは無く水まわり5点パック60,500円",
+    "sources": [
+     "https://al-on.com/sv/price.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "アールクリーニング",
+    "href": "/review/r-cleaning/",
+    "price": "38,500円（税込）",
+    "unit": "空室クリーニング マンション・アパート20㎡以内",
+    "notes": "40㎡以内60,500円／60㎡以内77,000円／80㎡以内99,000円／100㎡未満132,000円。戸建60㎡以内99,000円〜。間取りでなく面積区分",
+    "sources": [
+     "https://www.r-cleaning.com/allclean/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミガクる（MIGXL）",
+    "href": "/review/migxl/",
+    "price": "29,700円",
+    "unit": "空室全体クリーニング マンション1R/1K（25㎡未満）関東",
+    "notes": "関西・東海27,500円。関東：1DK 36,300円／1LDK・2DK 56,100円／2LDK・3DK 69,300円／3LDK・4DK 81,400円／4LDK・5DK 94,600円／91㎡以上㎡×1,100円。一戸建て（関東）1LDK 74,800円〜",
+    "sources": [
+     "https://migxl.com/menu/all.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミツモア",
+    "href": "/review/meetsmore/",
+    "price": "相場 18,000～25,000円",
+    "unit": "空室クリーニング ワンルーム～1K",
+    "notes": "1LDK 24,000～33,000円／2LDK 33,600～44,000円／3LDK 42,000～55,000円／4LDK 50,400～67,800円。マッチング型。事業者ごとの見積もり。相場は「直近2年間の見積もり料金より算出（2026年12月2日更新）」。税込/税抜の表記なし",
+    "sources": [
+     "https://meetsmore.com/services/empty-room-cleaning"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   },
+   {
+    "company": "ユアマイスター",
+    "href": null,
+    "price": "相場の表記なし",
+    "unit": "引っ越し前後のおうちクリーニング",
+    "notes": "カテゴリはあるが料金の相場表示なし（出店者ごとの価格）",
+    "sources": [
+     "https://yourmystar.jp/c0_1/c1_11/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   }
+  ],
+  "companies": 15,
+  "checkedAt": "2026-12-05",
+  "stats": null
+ },
+ "ventilation_fan": {
+  "rows": [
+   {
+    "company": "おそうじ本舗",
+    "href": "/brand/osoujihonpo/",
+    "price": "3,300（税込）／式",
+    "unit": "トイレ換気扇クリーニング（トイレクリーニングのオプション）",
+    "notes": "浴室換気扇の単独メニューは無し。浴室乾燥機クリーニング11,000（税込）／台（単品・/house-cleaning/water/drier/）・浴室クリーニングのオプションでは7,700（税込）。換気ダクト系は換気扇・換気扇ダクトセット36,300（税込）（/house-cleaning/room/duct/）。サービス内容と価格は予告無く変更する場合あり（公式記載）",
+    "sources": [
+     "https://www.osoujihonpo.com/house-cleaning/water/toilet/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 3300,
+    "market": false
+   },
+   {
+    "company": "おそうじ革命",
+    "href": "/review/osoujikakumei/",
+    "price": "3,850円（税込）",
+    "unit": "通常換気扇クリーニング（浴室・洗面所・トイレのオプション）",
+    "notes": "浴室乾燥機クリーニング11,000円。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円",
+    "sources": [
+     "https://www.osoujikakumei.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 3850,
+    "market": false
+   },
+   {
+    "company": "お掃除専門店クリーンクルー",
+    "href": "/review/cleancrew/",
+    "price": "SALE：4,400(税込)",
+    "unit": "浴室★換気扇（オプション）",
+    "notes": "浴室★多機能換気扇SALE 6,600（ファン分解の場合+5,500円）。トイレ換気扇の記載なし。SALE期間・元値の記載なし",
+    "sources": [
+     "https://www.cleancrew.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 4400,
+    "market": false
+   },
+   {
+    "company": "東京ガス",
+    "href": null,
+    "price": "5,500円（税込）",
+    "unit": "浴室換気扇（乾燥機能なし）（浴室のオプション）",
+    "notes": "乾燥機能付き8,800円（税込）。トイレ・洗面所等の換気扇（一辺30cm以上）は5,500円（税込）のオプション。いずれも本メニューとセットで注文",
+    "sources": [
+     "https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 5500,
+    "market": false
+   },
+   {
+    "company": "フォーエル",
+    "href": "/review/four-l/",
+    "price": "7,000円（税込）",
+    "unit": "浴室乾燥機（浴室クリーニングのオプション）",
+    "notes": "換気扇単体のメニューはなし（浴室・トイレ・洗面所の作業範囲に換気扇カバー洗浄を含む）。浴室乾燥機を換気扇相当として計上。オプションは地域により非対応あり",
+    "sources": [
+     "https://www.4l-japan.com/b.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 7000,
+    "market": false
+   },
+   {
+    "company": "カジタク",
+    "href": "/review/kajitaku/",
+    "price": "3,300円",
+    "unit": "浴室換気扇（浴室クリーニングのオプション）",
+    "notes": "トイレ換気扇もトイレ・洗面所クリーニングのオプション3,300円。単独注文不可",
+    "sources": [
+     "https://www.kajitaku.com/house-cleaning/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "CaSy（カジー）",
+    "href": "/review/casy/",
+    "price": "5,500円",
+    "unit": "浴室換気扇（内部）（浴室クリーニングのオプション・税込表）",
+    "notes": "乾燥機能付き浴室換気扇（内部）は9,900円（パックページでは9,625円と表記が異なる）。トイレ換気扇のメニューは見当たらず。オプションのみでは不可",
+    "sources": [
+     "https://casy.co.jp/service/housecleaning/bathroom"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ダスキン サービスマスター",
+    "href": "/review/duskin/",
+    "price": "5,830円（税抜5,300円）",
+    "unit": "浴室暖房乾燥機（換気扇）内部クリーニング（ファン取外し不可）浴室クリーニングのオプション",
+    "notes": "ファン取外し可能10,120円（税抜9,200円）。浴室換気扇内部クリーニングのみの場合11,000円（税抜10,000円）。トイレ換気扇単体メニューの記載なし",
+    "sources": [
+     "https://www.duskin.jp/servicemaster/water/sm000090/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ハートクリーニング",
+    "href": "/review/heart-cleaning/",
+    "price": "12,650円",
+    "unit": "浴室乾燥機（浴室のオプション・1か所～・分解洗浄）",
+    "notes": "換気扇単体のメニューはなし（浴室・トイレの作業範囲に換気扇を含む）。浴室乾燥機を換気扇相当として計上。税表記なし",
+    "sources": [
+     "https://heart-clean.jp/parts/bathroom.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミツモア",
+    "href": "/review/meetsmore/",
+    "price": "相場 4,000〜4,800円",
+    "unit": "トイレの換気扇内部洗浄（トイレクリーニングのオプション）",
+    "notes": "浴室換気扇単独の相場表記なし。マッチング型。事業者ごとの見積もり。相場は「直近2年間の見積もり料金より算出（2026年12月4日更新）」。税込/税抜の表記なし",
+    "sources": [
+     "https://meetsmore.com/services/toilet-cleaning"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   }
+  ],
+  "companies": 9,
+  "checkedAt": "2026-12-05",
+  "stats": null
+ },
+ "floor_wax": {
+  "rows": [
+   {
+    "company": "ベアーズ",
+    "href": "/review/bears/",
+    "price": "16,500円（税込）",
+    "unit": "床・フローリング洗浄+ワックス（20㎡まで）",
+    "notes": "20㎡以上は1㎡追加ごと990円（税込）。剥離洗浄+ワックスは29,700円（20㎡超は1㎡ごと1,980円）。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。",
+    "sources": [
+     "https://www.happy-bears.com/houseclean/floor/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "CaSy（カジー）",
+    "href": "/review/casy/",
+    "price": "22,000円(税込)",
+    "unit": "フローリングクリーニング（〜20㎡）",
+    "notes": "＋1㎡追加につき1,100円(税込)。駐車場がない場合は別途駐車料金（東京23区内1,980円・その他990円（税込））。",
+    "sources": [
+     "https://casy.co.jp/service/housecleaning/floor"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミニメイド・サービス",
+    "href": "/review/minimaid/",
+    "price": "16,500円～（税込）",
+    "unit": "フローリングワックス（面積単位の記載なし）",
+    "notes": "公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載。サービス一覧・料金ページの表には無く、ハウスクリーニングページのみに記載",
+    "sources": [
+     "https://www.minimaid.co.jp/service/housecleaning/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ダスキン サービスマスター",
+    "href": "/review/duskin/",
+    "price": "11,425円〜（税抜10,387円〜）",
+    "unit": "フロアクリーニング（フローリング・クッションフロア）10m²（S・Aエリア）",
+    "notes": "汚れ除去＋ワックス仕上げ。地域区分 Sエリア=東京・神奈川／Aエリア=茨城・栃木・群馬・埼玉・千葉・岐阜・静岡・愛知・三重・滋賀・奈良・京都・大阪・兵庫・和歌山／Bエリア=その他道県。S・Aエリア17m² 18,929円〜・25m² 26,413円〜（税込）。Bエリア10m² 10,081円〜（税込）",
+    "sources": [
+     "https://www.duskin.jp/servicemaster/spot/sm000030/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "おそうじ本舗",
+    "href": "/brand/osoujihonpo/",
+    "price": "13,200（税込）／式",
+    "unit": "フローリング洗浄ワックス（10帖以下一律料金）",
+    "notes": "10帖超は1,320円（税込）／帖。フローリングハクリ＆ワックス10帖以下46,200（税込）・追加1帖4,620（税込）。サービス内容と価格は予告無く変更する場合あり（公式記載）",
+    "sources": [
+     "https://www.osoujihonpo.com/house-cleaning/room/flooring/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "おそうじ革命",
+    "href": "/review/osoujikakumei/",
+    "price": "605円（税込）",
+    "unit": "清掃＋スタンダードワックス(1回塗り) 1㎡あたり",
+    "notes": "拭き清掃＋掃除機がけ330円/㎡・清掃＋ハイグレードワックス(2回塗り)1,100円/㎡・剥離洗浄1,100円/㎡。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円",
+    "sources": [
+     "https://www.osoujikakumei.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "フォーエル",
+    "href": "/review/four-l/",
+    "price": "1,650円（税込）",
+    "unit": "フロアワックス1帖",
+    "notes": "10帖未満の場合16,500円。剥離洗浄ワックス1帖2,750円（税込）・10帖未満の場合27,500円",
+    "sources": [
+     "https://www.4l-japan.com/wax.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ハートクリーニング",
+    "href": "/review/heart-cleaning/",
+    "price": "ワックス掛け 1㎡￥660～",
+    "unit": "オールクリーニングへの追加料金",
+    "notes": "単独メニューとしての掲載なし（オールクリーニングページの追加料金として記載）。税表記なし",
+    "sources": [
+     "https://heart-clean.jp/parts/allclean.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "お掃除専門店クリーンクルー",
+    "href": "/review/cleancrew/",
+    "price": "標準価格：17,600(税込)",
+    "unit": "床(フローリング)のワックス・10帖まで",
+    "notes": "10帖以上は1帖毎にワックスプラス¥1,650。ワックス作業は床洗浄（16,500・10帖まで、以降1帖+¥1,430）または剥離（27,500・10帖まで、以降1帖+¥2,640）が必要",
+    "sources": [
+     "https://www.cleancrew.jp/housecleaning/product/flooring"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ハウスクリーニングのオン",
+    "href": "/review/on/",
+    "price": "26,400円（税込）",
+    "unit": "フローリングワックス（6帖まで）",
+    "notes": "以降1帖毎1,700円。剥離ワックス41,800円（以降1帖毎2,100円）。料金一覧は税込・定額（出張費別途なし）。トップに年末・新生活応援等のキャンペーン告知あり（料金表は通常価格）",
+    "sources": [
+     "https://al-on.com/sv/price.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "アールクリーニング",
+    "href": "/review/r-cleaning/",
+    "price": "24,640円（税込）",
+    "unit": "ワックス 20㎡以内",
+    "notes": "40㎡以内42,350円／60㎡以内61,930円／80㎡以内81,400円／100㎡未満101,200円。剥離は20㎡以内37,730円〜。感謝価格（通常39,600円）",
+    "sources": [
+     "https://www.r-cleaning.com/floor/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "お掃除マスター",
+    "href": "/review/osoujimaster/",
+    "price": "1,000円~/1帖",
+    "unit": "カーペット・フローリング 1帖",
+    "notes": "カーペットと共通の料金表記。業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）",
+    "sources": [
+     "https://osoji-master.info/service/index.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "あなたの町のハウスクリーニング屋さん",
+    "href": "/review/machino-housecleaning/",
+    "price": "16,500円(税込)/20㎡以下",
+    "unit": "WAX 20㎡以下",
+    "notes": "1㎡毎+715円。剥離作業22,000円/20㎡以下（1㎡毎+1,210円）",
+    "sources": [
+     "https://machino-housecleaning.com/service/floor/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミガクる（MIGXL）",
+    "href": "/review/migxl/",
+    "price": "3,100円",
+    "unit": "床ワックス 30㎡未満（空室全体クリーニングのオプション）",
+    "notes": "80㎡未満8,200円／80㎡以上15,300円。【キャンペーン中】無料（期限の記載なし）",
+    "sources": [
+     "https://migxl.com/menu/all.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミツモア",
+    "href": "/review/meetsmore/",
+    "price": "相場 7,000〜9,000円",
+    "unit": "ワックスがけ 10〜19㎡",
+    "notes": "20〜28㎡ 9,000〜12,000円／29〜36㎡ 12,000〜14,400円／37〜55㎡ 16,000〜19,200円（フローリング清掃は別相場）。マッチング型。事業者ごとの見積もり。相場は「直近2年間の見積もり料金より算出（2026年12月4日更新）」。税込/税抜の表記なし",
+    "sources": [
+     "https://meetsmore.com/services/floor-cleaning"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   }
+  ],
+  "companies": 14,
+  "checkedAt": "2026-12-05",
+  "stats": null
+ },
+ "carpet": {
+  "rows": [
+   {
+    "company": "ベアーズ",
+    "href": "/review/bears/",
+    "price": "25,300円（税込）",
+    "unit": "敷き詰めタイプ20㎡まで／ラグタイプ10㎡まで",
+    "notes": "暮らしサポートサービス枠。シミ抜き+6,875円等のオプションあり。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。",
+    "sources": [
+     "https://www.happy-bears.com/kurashi/cleaning/carpet"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ダスキン サービスマスター",
+    "href": "/review/duskin/",
+    "price": "11,920円〜（税抜10,837円〜）",
+    "unit": "カーペット ウール・化繊 10m²（S・Aエリア）",
+    "notes": "地域区分 Sエリア=東京・神奈川／Aエリア=茨城・栃木・群馬・埼玉・千葉・岐阜・静岡・愛知・三重・滋賀・奈良・京都・大阪・兵庫・和歌山／Bエリア=その他道県。S・Aエリア25m² 28,025円〜、だんつう1m²あたり2,244円〜（税込）。Bエリア10m² 10,518円〜（税込）",
+    "sources": [
+     "https://www.duskin.jp/servicemaster/spot/sm000040/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "おそうじ本舗",
+    "href": "/brand/osoujihonpo/",
+    "price": "16,500（税込）／式",
+    "unit": "カーペットクリーニング（10帖以下一律料金・天然素材は含まず）",
+    "notes": "10帖を超える場合は別途見積り。サービス内容と価格は予告無く変更する場合あり（公式記載）",
+    "sources": [
+     "https://www.osoujihonpo.com/house-cleaning/room/carpet/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "おそうじ革命",
+    "href": "/review/osoujikakumei/",
+    "price": "1,100円（税込）",
+    "unit": "カーペット 1㎡あたり（フローリング/カーペットクリーニングのオプション）",
+    "notes": "化学繊維以外のカーペットは洗浄不可。防汚コーティング1,100円/㎡。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円",
+    "sources": [
+     "https://www.osoujikakumei.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "お掃除マスター",
+    "href": "/review/osoujimaster/",
+    "price": "1,000円~/1帖",
+    "unit": "カーペット・フローリング 1帖",
+    "notes": "フローリングと共通の料金表記。業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）",
+    "sources": [
+     "https://osoji-master.info/service/index.html"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミツモア",
+    "href": "/review/meetsmore/",
+    "price": "相場 9,600〜17,600円",
+    "unit": "ウール・ナイロン等 〜10㎡",
+    "notes": "シルク・だんつう〜10㎡は13,000〜25,000円。マッチング型。事業者ごとの見積もり。相場は「直近2年間の見積もり料金より算出（2026年12月4日更新）」。税込/税抜の表記なし",
+    "sources": [
+     "https://meetsmore.com/services/carpet-cleaning"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   }
+  ],
+  "companies": 5,
+  "checkedAt": "2026-12-05",
+  "stats": null
+ },
+ "sofa": {
+  "rows": [
+   {
+    "company": "おそうじ本舗",
+    "href": "/brand/osoujihonpo/",
+    "price": "5,500（税込）／式",
+    "unit": "ソファ・椅子クリーニング（通常2人掛け）",
+    "notes": "サービス範囲：座面／背もたれ部／肘掛部。サービス内容と価格は予告無く変更する場合あり（公式記載）",
+    "sources": [
+     "https://www.osoujihonpo.com/house-cleaning/room/sofa/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 5500,
+    "market": false
+   },
+   {
+    "company": "CaSy（カジー）",
+    "href": "/review/casy/",
+    "price": "8,250円(税込)",
+    "unit": "1人掛け（〜幅100cm）",
+    "notes": "2人掛け16,500円／2.5人掛け20,625円／3人掛け24,750円／4人掛け33,000円／オットマン6,875円（税込）。天然皮革・シルク等は対象外",
+    "sources": [
+     "https://casy.co.jp/service/housecleaning/sofa"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 8250,
+    "market": false
+   },
+   {
+    "company": "東京ガス",
+    "href": null,
+    "price": "13,200円（税込）",
+    "unit": "ソファー（本体・布地）3人掛けまで",
+    "notes": "1人掛け（人分）・オットマン追加3,300円（税込）",
+    "sources": [
+     "https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 13200,
+    "market": false
+   },
+   {
+    "company": "ベアーズ",
+    "href": "/review/bears/",
+    "price": "要見積",
+    "unit": "ソファークリーニング",
+    "notes": "料金欄は「要見積」（暮らしサポートサービス枠）",
+    "sources": [
+     "https://www.happy-bears.com/kurashi/cleaning/sofa"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ダスキン サービスマスター",
+    "href": "/review/duskin/",
+    "price": "11,874円〜（税抜10,795円〜）",
+    "unit": "ファニチャークリーニング 布 3人掛け（S・Aエリア）",
+    "notes": "地域区分 Sエリア=東京・神奈川／Aエリア=茨城・栃木・群馬・埼玉・千葉・岐阜・静岡・愛知・三重・滋賀・奈良・京都・大阪・兵庫・和歌山／Bエリア=その他道県。S・Aエリア布1人掛け5,142円〜、ビニールレザー1人掛け3,740円〜・3人掛け7,480円〜（税込）。Bエリア布3人掛け10,477円〜（税込）",
+    "sources": [
+     "https://www.duskin.jp/servicemaster/spot/sm000050/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "おそうじ革命",
+    "href": "/review/osoujikakumei/",
+    "price": "訪問見積り",
+    "unit": "ソファクリーニング",
+    "notes": "料金は訪問見積り（金額表記なし）。布地以外のソファは不可",
+    "sources": [
+     "https://www.osoujikakumei.jp/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミツモア",
+    "href": "/review/meetsmore/",
+    "price": "相場 6,600〜10,000円",
+    "unit": "1人掛け",
+    "notes": "2人掛け9,900〜14,000円／3人掛け13,200〜18,000円。マッチング型。事業者ごとの見積もり。相場は「直近2年間の見積もり料金より算出（2026年12月4日更新）」。税込/税抜の表記なし",
+    "sources": [
+     "https://meetsmore.com/services/sofa-cleaning"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   },
+   {
+    "company": "ユアマイスター",
+    "href": null,
+    "price": "相場 8,000〜11,000円(税込)",
+    "unit": "ソファークリーニング（サイズ区分なし）",
+    "notes": "「家具・インテリアの修理・お手入れ」カテゴリ。椅子クリーニングは15,000〜20,000円(税込)。出店者マーケットプレイス。価格は出店者ごと。ページ表示の「料金の相場」（算出方法・更新日の記載なし）",
+    "sources": [
+     "https://yourmystar.jp/c0_132/c1_35/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": true
+   }
+  ],
+  "companies": 6,
+  "checkedAt": "2026-12-05",
+  "stats": null
+ }
+}

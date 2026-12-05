@@ -4585,7 +4585,9 @@
   ],
   "invoice_number": "T4180001160284",
   "source_url": "https://www.osoujikakumei.jp/nagoya_nakagawakusennonji/",
-  "verified_at": "2026-08-15"
+  "verified_at": "2026-08-15",
+  "holiday": "火曜・祝日",
+  "holiday_source_note": "公式店舗ページの店舗紹介文「定休日：火曜、祝日」（2026-12-05 確認）"
  },
  {
   "slug": "kakumei-oita_usa",
@@ -47212,10 +47214,10 @@
   "address": "神奈川県逗子市小坪",
   "hours": "9:00～19:00",
   "holiday": "不定休",
-  "review_count_official": 11,
+  "review_count_official": 10,
   "source_url": "https://www.osoujihonpo.com/shop/detail/17590/",
   "verified_at": "2026-08-15",
-  "rating_checked_at": "2026-11-01"
+  "rating_checked_at": "2026-12-05"
  },
  {
   "slug": "honpo-17602",
@@ -53909,10 +53911,10 @@
   "address": "兵庫県神戸市中央区中山手通",
   "hours": "9:00～18:00",
   "holiday": "不定休",
-  "review_count_official": 10,
+  "review_count_official": 7,
   "source_url": "https://www.osoujihonpo.com/shop/detail/19522/",
   "verified_at": "2026-08-15",
-  "rating_checked_at": "2026-11-01"
+  "rating_checked_at": "2026-12-05"
  },
  {
   "slug": "honpo-19526",
@@ -56547,10 +56549,10 @@
   "address": "東京都練馬区大泉町",
   "hours": "7:30～21:00",
   "holiday": "不定休",
-  "review_count_official": 11,
+  "review_count_official": 10,
   "source_url": "https://www.osoujihonpo.com/shop/detail/20022/",
   "verified_at": "2026-08-15",
-  "rating_checked_at": "2026-11-01"
+  "rating_checked_at": "2026-12-05"
  },
  {
   "slug": "honpo-20028",
@@ -56578,11 +56580,11 @@
   "address": "長崎県長崎市戸町",
   "hours": "9：00～18：00",
   "holiday": "不定休",
-  "rating_official": 4.83,
-  "review_count_official": 29,
+  "rating_official": 4.88,
+  "review_count_official": 24,
   "source_url": "https://www.osoujihonpo.com/shop/detail/20034/",
   "verified_at": "2026-08-15",
-  "rating_checked_at": "2026-11-01"
+  "rating_checked_at": "2026-12-05"
  },
  {
   "slug": "honpo-20037",
@@ -60359,9 +60361,9 @@
   "holiday": "不定休",
   "source_url": "https://www.osoujihonpo.com/shop/detail/20791/",
   "verified_at": "2026-08-15",
-  "rating_checked_at": "2026-11-01",
+  "rating_checked_at": "2026-12-05",
   "rating_official": 5.0,
-  "review_count_official": 24
+  "review_count_official": 25
  },
  {
   "slug": "honpo-20794",
@@ -61036,10 +61038,10 @@
   "address": "群馬県高崎市赤坂町",
   "hours": "9:00〜20:00",
   "holiday": "年中無休",
-  "review_count_official": 6,
+  "review_count_official": 7,
   "source_url": "https://www.osoujihonpo.com/shop/detail/20888/",
   "verified_at": "2026-08-15",
-  "rating_checked_at": "2026-11-01"
+  "rating_checked_at": "2026-12-05"
  },
  {
   "slug": "honpo-20890",
@@ -63064,11 +63066,11 @@
   "address": "栃木県宇都宮市泉が丘",
   "hours": "8:00〜20:00",
   "holiday": "年中無休",
-  "rating_official": 4.95,
-  "review_count_official": 42,
+  "rating_official": 4.94,
+  "review_count_official": 34,
   "source_url": "https://www.osoujihonpo.com/shop/detail/21093/",
   "verified_at": "2026-08-15",
-  "rating_checked_at": "2026-11-01"
+  "rating_checked_at": "2026-12-05"
  },
  {
   "slug": "honpo-21094",
@@ -63409,9 +63411,9 @@
   "holiday": "不定休",
   "source_url": "https://www.osoujihonpo.com/shop/detail/21119/",
   "verified_at": "2026-08-15",
-  "rating_checked_at": "2026-11-01",
+  "rating_checked_at": "2026-12-05",
   "rating_official": 5.0,
-  "review_count_official": 15
+  "review_count_official": 12
  },
  {
   "slug": "honpo-21120",
@@ -63565,10 +63567,10 @@
   "hours": "9：00～18：00",
   "holiday": "不定休",
   "rating_official": 4.89,
-  "review_count_official": 26,
+  "review_count_official": 17,
   "source_url": "https://www.osoujihonpo.com/shop/detail/21130/",
   "verified_at": "2026-08-15",
-  "rating_checked_at": "2026-11-01"
+  "rating_checked_at": "2026-12-05"
  },
  {
   "slug": "honpo-21131",
@@ -66367,10 +66369,10 @@
   "address": "山口県光市光井",
   "hours": "8：00～17：00",
   "holiday": "年中無休",
-  "review_count_official": 1,
+  "review_count_official": 4,
   "source_url": "https://www.osoujihonpo.com/shop/detail/21390/",
   "verified_at": "2026-08-15",
-  "rating_checked_at": "2026-11-01"
+  "rating_checked_at": "2026-12-05"
  },
  {
   "slug": "honpo-21391",

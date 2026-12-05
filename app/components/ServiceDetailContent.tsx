@@ -1,4 +1,5 @@
 import Link from "next/link";
+import ServicePriceTable from "./ServicePriceTable";
 
 type PriceRow = { label: string; price: string };
 type FAQ = { q: string; a: string };
@@ -41,29 +42,7 @@ export default function ServiceDetailContent({ data }: { data: ServiceDetailData
         ))}
       </ul>
 
-      <h2 className="text-xl font-bold border-l-4 border-primary pl-3 mb-3">料金相場の目安</h2>
-      <div className="overflow-x-auto mb-2">
-        <table className="table table-zebra w-full">
-          <thead>
-            <tr>
-              <th>内容</th>
-              <th className="text-right">料金目安（税込）</th>
-            </tr>
-          </thead>
-          <tbody>
-            {data.priceGuide.map((r, i) => (
-              <tr key={i}>
-                <td>{r.label}</td>
-                <td className="text-right font-medium">{r.price}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
-      <p className="text-xs text-base-content/60 mb-8">
-        ※ 上記は一般的な市場相場の目安です。実際の料金は業者・地域・汚れ具合・オプションにより変動し、金額を保証するものではありません。
-        {data.priceNote ? ` ${data.priceNote}` : ""}正確な料金は、見積もりにてご確認ください。
-      </p>
+      <ServicePriceTable name={data.name} />
 
       <h2 className="text-xl font-bold border-l-4 border-primary pl-3 mb-3">依頼前に確認しておきたいポイント</h2>
       <ul className="list-disc pl-6 space-y-1 mb-8 leading-relaxed">
@@ -76,7 +55,7 @@ export default function ServiceDetailContent({ data }: { data: ServiceDetailData
         <p className="font-bold mb-3">{data.name}の料金は業者によって異なります。複数の業者から見積もりを取り、比較することをおすすめします。</p>
         <div className="flex flex-wrap gap-3 justify-center">
           <Link href="/services/aircon/" className="btn btn-primary">業者を探す</Link>
-          <Link href="/price/" className="btn btn-outline">料金相場を見る</Link>
+          <Link href="/price/" className="btn btn-outline">料金の目安を見る</Link>
         </div>
       </div>
 

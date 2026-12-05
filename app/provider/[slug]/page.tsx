@@ -242,6 +242,13 @@ export default async function ProviderPage({ params }: { params: Promise<{ slug:
         </section>
       )}
 
+      {extra?.localFact && (
+        <section className="mb-8 rounded-lg border border-base-300 p-4 text-sm" id="local-fact">
+          <h2 className="font-bold mb-2">同じ地域のほかの店舗との違い</h2>
+          <p>{extra.localFact}（各店の公式店舗ページで照合・2026-12-05 確認）</p>
+        </section>
+      )}
+
       {extra && (extra.leadTitle || extra.leadRows || extra.priceRows || extra.priceSource || extra.hubNote) && (
         <section className="card mb-8 border border-primary/30" id="summary">
           <div className="card-body">

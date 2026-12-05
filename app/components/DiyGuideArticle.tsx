@@ -1,4 +1,5 @@
 import Link from "next/link";
+import ServicePriceTable, { GUIDE_PRICE_KEYS } from "./ServicePriceTable";
 import type { DiyGuide, GuideBlock } from "../data/diyGuides";
 import { DIY_GUIDES } from "../data/diyGuides";
 
@@ -149,6 +150,11 @@ export default function DiyGuideArticle({ g }: { g: DiyGuide }) {
           <p className="text-xs text-gray-500 mb-6">
             ※ {g.checkedAt} に各社公式サイトで確認した通常価格です（キャンペーン価格は掲載していません）。料金は予告なく変わることがあり、汚れの状態・機種・設置状況によって追加料金や対応不可となる場合があります。ご依頼前に、見積もりで最新の料金をご確認ください。
           </p>
+          {GUIDE_PRICE_KEYS[g.slug] && (
+            <div className="mb-6">
+              <ServicePriceTable keys={GUIDE_PRICE_KEYS[g.slug]} heading="大手3社以外も含めた各社の公式料金" />
+            </div>
+          )}
           <div className="bg-base-200 rounded-2xl p-6 text-center">
             <p className="font-bold mb-3">{g.ctaText}</p>
             <div className="flex flex-wrap gap-3 justify-center">

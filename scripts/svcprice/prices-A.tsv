@@ -1,0 +1,243 @@
+company	service	offered	price	unit_condition	notes	source_url	checked_at
+カジタク	aircon_wall	yes	14,300円	壁掛けエアコン スタンダード（お掃除機能なし）1台	2台以上は11,550円/台。ライト10,780円（本体分解なし）・プレミアム25,300円もあり。「今だけ最大6,270円OFF」表示あるが表示価格は14,300円で割引後価格の明示なし。本体価格に税込/税抜の明記なし（同ページのオプション・セットは税込表記）	https://www.kajitaku.com/house-cleaning/airconditioner/	2026-12-05
+カジタク	aircon_auto	yes	25,080円	壁掛けエアコン スタンダード（お掃除機能あり）1台	2台以上は18,900円/台。プレミアム（お掃除機能あり）36,080円。本体価格に税込/税抜の明記なし（同ページのオプション・セットは税込表記）	https://www.kajitaku.com/house-cleaning/airconditioner/	2026-12-05
+カジタク	aircon_ceiling	yes	27,500円（税込）	天井埋め込み（1〜2方向）お掃除機能なし1台	1〜2方向お掃除機能付き36,300円（税込）／4方向お掃除機能なし33,000円（税込）／4方向お掃除機能付き44,000円（税込）。ページ見出しは27,500円〜44,000円（税込）。業務用は対象外（空室クリーニングページ記載）	https://www.kajitaku.com/house-cleaning/airconditioner-ceiling/	2026-12-05
+カジタク	aircon_outdoor	yes	6,600円	室外機クリーニング1台（エアコンクリーニングのオプション）	単独注文不可（壁掛けエアコンのオプション）。オプション詳細欄では6,600円（税込）表記。天井埋め込み型は室外機分解清掃オプション不可	https://www.kajitaku.com/house-cleaning/airconditioner/	2026-12-05
+カジタク	bath	yes	19,580円	浴室クリーニング（エプロン内部・換気扇等は対象外）	浴室プレミアム38,280円。「今だけ10%OFF」「9月24日まで1,958円OFF」の表示が残るが期限経過・表示価格は19,580円。本体価格に税込/税抜の明記なし（同ページのオプション・セットは税込表記）	https://www.kajitaku.com/house-cleaning/bathroom/	2026-12-05
+カジタク	bath_kama	yes	26,400円	浴槽追いだき配管クリーニング（ウルトラファインバブル洗浄）	追い炊き循環口1口タイプが対象。浴室プレミアム（38,280円）にも追い炊き配管内部を含む。本体価格に税込/税抜の明記なし（同ページのオプション・セットは税込表記）	https://www.kajitaku.com/house-cleaning/	2026-12-05
+カジタク	kitchen	yes	19,580円	キッチン（台所）クリーニング	魚焼きグリルは対象外（オプション3,300円（税込））。本体価格に税込/税抜の明記なし（同ページのオプション・セットは税込表記）	https://www.kajitaku.com/house-cleaning/kitchen/	2026-12-05
+カジタク	rangehood	yes	19,580円	レンジフード（換気扇）クリーニング	本体価格に税込/税抜の明記なし（同ページのオプション・セットは税込表記）	https://www.kajitaku.com/house-cleaning/rangehood/	2026-12-05
+カジタク	toilet	yes	19,580円	トイレ＆洗面所クリーニング（2か所セット）	トイレ単独メニューなし。他サービスへの追加オプションとしてトイレ9,900円（税込）あり。本体価格に税込/税抜の明記なし（同ページのオプション・セットは税込表記）	https://www.kajitaku.com/house-cleaning/toilet-washroom/	2026-12-05
+カジタク	washroom	yes	19,580円	トイレ＆洗面所クリーニング（2か所セット）	洗面所単独メニューなし。他サービスへの追加オプションとして洗面所9,900円（税込）あり。本体価格に税込/税抜の明記なし（同ページのオプション・セットは税込表記）	https://www.kajitaku.com/house-cleaning/toilet-washroom/	2026-12-05
+カジタク	washing_machine	yes	14,300円	縦型洗濯機	ページ上「通常価格:14,300円」。「9月30日まで1,430〜1,870円OFF」表示が残るが期限経過。本体価格に税込/税抜の明記なし（同ページのオプション・セットは税込表記）	https://www.kajitaku.com/house-cleaning/washer/	2026-12-05
+カジタク	washing_machine	yes	18,700円	縦型洗濯機（乾燥機能付き）	ページ上「通常価格:18,700円」。本体価格に税込/税抜の明記なし（同ページのオプション・セットは税込表記）	https://www.kajitaku.com/house-cleaning/washer/	2026-12-05
+カジタク	washing_machine	yes	19,800円	ドラム式洗濯機	「9月30日まで1,980円OFF」表示が残るが期限経過・表示価格は19,800円。本体価格に税込/税抜の明記なし（同ページのオプション・セットは税込表記）	https://www.kajitaku.com/house-cleaning/washer/	2026-12-05
+カジタク	balcony	yes	3,960円	バルコニー・ベランダの高圧洗浄 1か所（5平米まで）	空室クリーニング（引越し前後お掃除）のオプションのみ。ハウスクリーニング一覧には単独メニューなし。窓セットではベランダは対象外	https://www.kajitaku.com/kuushitsu/index.html	2026-12-05
+カジタク	window	yes	19,580円	窓・サッシ・網戸セット 2ヶ所（窓ガラス計4㎡まで）	二重窓は2ヶ所分。他サービスへの追加オプション「窓クリーニング（サッシと網戸含む）」9,900円（税込）あり。本体価格に税込/税抜の明記なし（同ページのオプション・セットは税込表記）	https://www.kajitaku.com/house-cleaning/window-set/	2026-12-05
+カジタク	screen	yes	19,580円	窓・サッシ・網戸セット 2ヶ所に含む	網戸単独メニューなし（窓・サッシ・網戸セットとして提供）	https://www.kajitaku.com/house-cleaning/window-set/	2026-12-05
+カジタク	floor_wax	no			ハウスクリーニング一覧に床ワックス・フローリングのメニューなし	https://www.kajitaku.com/house-cleaning/	2026-12-05
+カジタク	carpet	no			ハウスクリーニング一覧にカーペットのメニューなし	https://www.kajitaku.com/house-cleaning/	2026-12-05
+カジタク	sofa	no			ハウスクリーニング一覧にソファのメニューなし	https://www.kajitaku.com/house-cleaning/	2026-12-05
+カジタク	whole_house	yes	31,680円	空室クリーニング 1R・1K 25㎡以下（税込価格表）	お部屋に荷物が無い場合のサービス。間取り・延床面積別：1LDK 39,600円〜、2DK・2LDK 63,360円〜、3DK・3LDK 95,040円〜、4DK・4LDK 158,400円〜、5LDK戸建最大190,080円（いずれも税込価格欄）	https://www.kajitaku.com/kuushitsu/index.html	2026-12-05
+カジタク	ventilation_fan	yes	3,300円	浴室換気扇（浴室クリーニングのオプション）	トイレ換気扇もトイレ・洗面所クリーニングのオプション3,300円。単独注文不可	https://www.kajitaku.com/house-cleaning/	2026-12-05
+ベアーズ	aircon_wall	yes	14,190円（税込）	家庭用壁掛けエアコン 通常タイプ1台	料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。キャンペーン価格の設定なし（campaignWorkingFee空）	https://www.happy-bears.com/houseclean/aircon/	2026-12-05
+ベアーズ	aircon_auto	yes	21,780円（税込）	家庭用壁掛けエアコン お掃除機能付き1台	料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/aircon/	2026-12-05
+ベアーズ	aircon_ceiling	yes	31,240円（税込）	家庭用埋め込みエアコン 1・2方向（通常タイプ）	家庭用4方向（通常）35,090円／1・2方向（お掃除機能付き）46,640円／4方向（お掃除機能付き）50,490円。業務用埋め込み36,520〜59,290円。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/aircon_embedded	2026-12-05
+ベアーズ	aircon_outdoor	yes	+5,500円（税込）	室外機（エアコンクリーニングのオプション）	壁掛け・埋め込みエアコンのオプション。単独メニューなし	https://www.happy-bears.com/houseclean/aircon/	2026-12-05
+ベアーズ	bath	yes	19,910円（税込）	バスルーム（2帖以下）通常タイプ	2帖以上は1帖追加毎に3,300円加算。2点ユニットバス27,280円・3点ユニットバス34,650円。7,700円未満（税込）のみの依頼は別途5,500円（税込）。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/bath/	2026-12-05
+ベアーズ	bath_kama	yes	29,700円（税込）	追い焚き配管洗浄 通常タイプ	ジェットバスタイプ73,700円。浴室クリーニングのオプションとしても+29,700円（税込）。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/furogama	2026-12-05
+ベアーズ	kitchen	yes	18,920円（税込）	I型キッチン	L型24,200円／U型29,370円。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/kitchen/	2026-12-05
+ベアーズ	rangehood	yes	17,600円（税込）	換気扇（シロッコファン／プロペラ）のクリーニング	シロッコ・プロペラとも同額。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/fan/	2026-12-05
+ベアーズ	toilet	yes	10,340円（税込）	トイレ 通常タイプ	基本作業にトイレ換気扇カバーを含む。3点ユニットバス34,650円。7,700円未満（税込）のみの依頼は別途5,500円（税込）。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/toilet	2026-12-05
+ベアーズ	washroom	yes	10,340円（税込）	洗面所 通常タイプ	2点ユニットバス27,280円・3点ユニットバス34,650円。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/lavatory	2026-12-05
+ベアーズ	washing_machine	yes	23,540円（税込）	洗濯機・洗濯槽 タテ型	暮らしサポートサービス枠のメニュー（ハウスクリーニング一覧に掲載）。ページ内比較表にも「縦型：23,540円」。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/kurashi/cleaning/washing-machine	2026-12-05
+ベアーズ	washing_machine	yes	35,170円（税込）	洗濯機・洗濯槽 ドラム式	ページ内比較表にも「ドラム型：35,170円」。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/kurashi/cleaning/washing-machine	2026-12-05
+ベアーズ	balcony	yes	13,200円（税込）	ベランダのクリーニング（2帖まで）	2帖以上は1帖追加ごとに1,100円（税込）、10帖以上は10帖ごとに11,000円（税込）。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/veranda	2026-12-05
+ベアーズ	window	yes	7,370円（税込）	窓・サッシのクリーニング（基本料金。窓の単位は明記なし）	オプション：腰高窓一式（窓2枚・網戸1枚・サッシ）+5,280円／小窓一式+2,640円／出窓一式+7,370円（いずれも税込）。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/window	2026-12-05
+ベアーズ	screen	yes	7,370円（税込）	窓・網戸・サッシクリーニングに含む	網戸単独メニューなし。窓一式（窓2枚・網戸1枚・サッシ）単位のオプション加算	https://www.happy-bears.com/houseclean/window	2026-12-05
+ベアーズ	floor_wax	yes	16,500円（税込）	床・フローリング洗浄+ワックス（20㎡まで）	20㎡以上は1㎡追加ごと990円（税込）。剥離洗浄+ワックスは29,700円（20㎡超は1㎡ごと1,980円）。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/floor/	2026-12-05
+ベアーズ	carpet	yes	25,300円（税込）	敷き詰めタイプ20㎡まで／ラグタイプ10㎡まで	暮らしサポートサービス枠。シミ抜き+6,875円等のオプションあり。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/kurashi/cleaning/carpet	2026-12-05
+ベアーズ	sofa	yes	要見積	ソファークリーニング	料金欄は「要見積」（暮らしサポートサービス枠）	https://www.happy-bears.com/kurashi/cleaning/sofa	2026-12-05
+ベアーズ	whole_house	yes	30,800円（税込）	引っ越し前後・空室 マンション・アパート20㎡以下 1R／1K	「Aエリア」料金表。1DK 36,300円／1LDK・2DK 56,100円／2LDK・3DK 75,900円／3LDK・4DK 97,900円／戸建2LDK・3DK 113,850円／91㎡以上は要見積（税込）。プランAPI上は「要見積」表示もあり	https://www.happy-bears.com/houseclean/all/	2026-12-05
+ベアーズ	whole_house	yes	46,200円（税込）	居住中の全体清掃（最小区分・約300分）	30㎡以下1LDK 54,450円／50㎡以下 84,150円／75㎡以下 113,850円／90㎡以下 146,850円／戸建 170,775円〜／91㎡以上は要見積（税込）。最小区分の面積表記は取得テキストで確認できず	https://www.happy-bears.com/houseclean/allclean/	2026-12-05
+ベアーズ	ventilation_fan	no			浴室・トイレ換気扇の単独メニューなし。浴室クリーニング基本作業に換気扇の表面・フィルター清掃、トイレクリーニングに換気扇カバーを含む	https://www.happy-bears.com/houseclean/bath/	2026-12-05
+CaSy（カジー）	aircon_wall	yes	13,200円(税込)	標準タイプ1台	ページ表記「通常料金」。2台目以降2,200円引き。一覧ページは「13,200円〜（税込）」。駐車場がない場合は別途駐車料金（東京23区内1,980円・その他990円（税込））。	https://casy.co.jp/service/housecleaning/air-conditioner	2026-12-05
+CaSy（カジー）	aircon_auto	yes	21,780円(税込)	お掃除ロボ付きタイプ1台	2台目以降2,200円引き。一覧ページは「21,780円〜（税込）」。駐車場がない場合は別途駐車料金（東京23区内1,980円・その他990円（税込））。	https://casy.co.jp/service/housecleaning/air-conditioner	2026-12-05
+CaSy（カジー）	aircon_ceiling	yes	29,700円(税込)	天井埋め込みタイプ（方向別の区分なし）	2台目以降2,200円引き。店舗用・業務用は対象外	https://casy.co.jp/service/housecleaning/air-conditioner	2026-12-05
+CaSy（カジー）	aircon_outdoor	yes	5,500円	室外機（エアコンクリーニングのオプション・税込表）	オプション料金（税込）表。オプションのみでは不可。ベランダ清掃のオプションとしても室外機5,500円	https://casy.co.jp/service/housecleaning/air-conditioner	2026-12-05
+CaSy（カジー）	bath	yes	19,250円(税込)	浴室クリーニング（壁・天井・床・浴槽・換気扇フィルター/表面）	一覧ページは「19,250円〜（税込）」。駐車場がない場合は別途駐車料金（東京23区内1,980円・その他990円（税込））。	https://casy.co.jp/service/housecleaning/bathroom	2026-12-05
+CaSy（カジー）	bath_kama	yes	16,500円	追い焚き配管洗浄（浴室クリーニングのオプション・税込表）	オプションのみでは不可（浴室クリーニングと同時のみ）	https://casy.co.jp/service/housecleaning/bathroom	2026-12-05
+CaSy（カジー）	kitchen	yes	19,800円(税込)	キッチンクリーニング（ガスレンジ・キッチン台・シンク・壁・上下棚扉表面）	魚焼きグリルはオプション3,850円。駐車場がない場合は別途駐車料金（東京23区内1,980円・その他990円（税込））。	https://casy.co.jp/service/housecleaning/kitchen	2026-12-05
+CaSy（カジー）	rangehood	yes	16,500円(税込)	レンジフード分解洗浄	店舗用・業務用は対象外。駐車場がない場合は別途駐車料金（東京23区内1,980円・その他990円（税込））。	https://casy.co.jp/service/housecleaning/range-hood	2026-12-05
+CaSy（カジー）	toilet	yes	19,800円(税込)	トイレ・洗面台パック（2か所セット）	トイレ単独のピンポイントメニューなし（パックのみ）。水回りパックA（浴室・洗面台・トイレ）28,600円	https://casy.co.jp/service/housecleaning/packaged	2026-12-05
+CaSy（カジー）	washroom	yes	19,800円(税込)	トイレ・洗面台パック（2か所セット）	洗面所単独のピンポイントメニューなし（パックのみ）	https://casy.co.jp/service/housecleaning/packaged	2026-12-05
+CaSy（カジー）	washing_machine	yes	24,200円(税込)	縦型（乾燥機能なし）分解洗浄	一覧ページは「24,200円〜（税込）」。2層式・外国製は対象外	https://casy.co.jp/service/housecleaning/washing-machine	2026-12-05
+CaSy（カジー）	washing_machine	yes	30,800円(税込)	縦型（乾燥機能あり）分解洗浄		https://casy.co.jp/service/housecleaning/washing-machine	2026-12-05
+CaSy（カジー）	washing_machine	yes	36,300円(税込)	ドラム型 分解洗浄	一覧ページは「36,300円〜（税込）」	https://casy.co.jp/service/housecleaning/washing-machine	2026-12-05
+CaSy（カジー）	balcony	yes	11,000円〜(税込)	ベランダ清掃（高圧洗浄）	面積別の内訳は記載なし（「〜」表記）。駐車場がない場合は別途駐車料金（東京23区内1,980円・その他990円（税込））。	https://casy.co.jp/service/housecleaning/garden	2026-12-05
+CaSy（カジー）	window	yes	9,900円(税込)	大窓 一枠（窓2枚・網戸1枚）	大窓 窓1枚5,500円／腰高窓一枠6,600円／腰高窓 窓1枚3,300円／出窓一式9,900円（税込）	https://casy.co.jp/service/housecleaning/window	2026-12-05
+CaSy（カジー）	screen	yes	3,300円(税込)	大窓 網戸（1枚）	腰高窓 網戸2,200円(税込)	https://casy.co.jp/service/housecleaning/window	2026-12-05
+CaSy（カジー）	floor_wax	yes	22,000円(税込)	フローリングクリーニング（〜20㎡）	＋1㎡追加につき1,100円(税込)。駐車場がない場合は別途駐車料金（東京23区内1,980円・その他990円（税込））。	https://casy.co.jp/service/housecleaning/floor	2026-12-05
+CaSy（カジー）	carpet	no			ハウスクリーニング一覧・各メニューページにカーペットのメニューなし	https://casy.co.jp/service/housecleaning	2026-12-05
+CaSy（カジー）	sofa	yes	8,250円(税込)	1人掛け（〜幅100cm）	2人掛け16,500円／2.5人掛け20,625円／3人掛け24,750円／4人掛け33,000円／オットマン6,875円（税込）。天然皮革・シルク等は対象外	https://casy.co.jp/service/housecleaning/sofa	2026-12-05
+CaSy（カジー）	whole_house	yes	24,750円(税込)	空室清掃 集合住宅 1R/1K（〜20㎡）	1DK 34,650円／1LDK・2K・2DK 44,550円／2LDK・3K・3DK 64,350円／3LDK・4K・4DK 79,200円。戸建て1LDK〜 68,063円／2LDK〜 86,625円／3LDK〜 99,000円（税込）	https://casy.co.jp/service/housecleaning/room	2026-12-05
+CaSy（カジー）	ventilation_fan	yes	5,500円	浴室換気扇（内部）（浴室クリーニングのオプション・税込表）	乾燥機能付き浴室換気扇（内部）は9,900円（パックページでは9,625円と表記が異なる）。トイレ換気扇のメニューは見当たらず。オプションのみでは不可	https://casy.co.jp/service/housecleaning/bathroom	2026-12-05
+東京ガス	aircon_wall	yes	13,200円（税込）	壁掛けエアコン（お掃除機能なし）1台	2台目以降9,900円（税込）。メニュー料金とは別に駐車場代がかかる（公式料金一覧に記載）	https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/	2026-12-05
+東京ガス	aircon_auto	yes	22,000円（税込）	壁掛けエアコン（お掃除機能付き）1台	2台目以降16,500円（税込）。ノクリアXシリーズ（ゼネラル製）は差額8,800円（税込）のオプション追加が必要	https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/	2026-12-05
+東京ガス	aircon_ceiling	yes	27,500円（税込）	天井埋め込みエアコン（お掃除機能なし・1方向）	2方向30,800円/4方向38,500円、お掃除機能付き1方向36,300円/2方向39,600円/4方向47,300円（いずれも税込）	https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/	2026-12-05
+東京ガス	aircon_outdoor	yes	3,300円（税込）	室外機（エアコンのオプション）	本メニューとセットで注文できるオプション（単独注文不可）	https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/	2026-12-05
+東京ガス	bath	yes	17,600円（税込）	浴室（鏡のウロコ取りなし）2畳（3.24平米）まで	鏡のウロコ取りあり22,000円（税込）。2畳超は1畳（1.62平米）追加ごと5,500円（税込）	https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/	2026-12-05
+東京ガス	bath_kama	yes	4,400円（税込）	追いだき配管内除菌洗浄（浴室のオプション）	本メニューとセットで注文できるオプション。自動お湯張り・追いだき機能付き給湯器の1つ穴タイプに限り、2つ穴タイプは対応不可	https://kaji.tokyo-gas.co.jp/housecleaning/menu/bathroom/detail_23	2026-12-05
+東京ガス	kitchen	yes	19,800円（税込）	キッチン（I型・L型・U型）間口4mまで	Ⅱ型・アイランド型・ペニンシュラ型は差額3,300円（税込）、間口1m追加3,300円（税込）	https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/	2026-12-05
+東京ガス	rangehood	yes	17,600円（税込）	レンジフード（お掃除機能なし）	お掃除機能付きは差額4,400円（税込）のオプション。換気ダクト9,900円（税込）はオプション	https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/	2026-12-05
+東京ガス	toilet	yes	13,200円（税込）	トイレ 1.5畳（2.43平米）まで	2箇所目以降13,200円（税込）、1畳追加3,300円（税込）	https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/	2026-12-05
+東京ガス	washroom	yes	13,200円（税込）	洗面所 2畳（3.24平米）まで	1畳追加3,300円（税込）、洗面ボウル2個目3,300円（税込）	https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/	2026-12-05
+東京ガス	washing_machine	yes	13,200円（税込）	洗濯機（ドラム式全般／縦型（乾燥機能なし））	簡易乾燥機能は除く	https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/	2026-12-05
+東京ガス	washing_machine	yes	17,600円（税込）	洗濯機（縦型（乾燥機能付き））		https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/	2026-12-05
+東京ガス	balcony	yes	13,200円（税込）	ベランダ 1箇所・8畳（12.96平米）まで	1畳（1.62平米）追加1,100円（税込）	https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/	2026-12-05
+東京ガス	window	yes	13,200円（税込）	窓・網戸・サッシ（2セット）	2セットでの注文メニュー（掃出し窓・腰高窓・小窓の組み合わせ自由）。他メニューのオプションとしては1セット 掃出し窓6,600円/腰高窓4,950円/小窓3,300円（税込）	https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/	2026-12-05
+東京ガス	screen	yes	13,200円（税込）	窓・網戸・サッシ（2セット）に含む	網戸単独の清掃メニューは無く、窓・サッシとのセット料金。網戸の張替え（1枚）13,200円（税込）は別メニュー	https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/	2026-12-05
+東京ガス	floor_wax	no			ハウスクリーニングのメニュー一覧・料金一覧に床ワックスの記載なし	https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/	2026-12-05
+東京ガス	carpet	no			メニュー一覧・料金一覧にカーペットの記載なし	https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/	2026-12-05
+東京ガス	sofa	yes	13,200円（税込）	ソファー（本体・布地）3人掛けまで	1人掛け（人分）・オットマン追加3,300円（税込）	https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/	2026-12-05
+東京ガス	whole_house	no			メニュー一覧・料金一覧に空室・まるごと清掃の記載なし（水まわりセットメニューはあり：水まわり3点セットA 44,000円（税込）等）	https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/	2026-12-05
+東京ガス	ventilation_fan	yes	5,500円（税込）	浴室換気扇（乾燥機能なし）（浴室のオプション）	乾燥機能付き8,800円（税込）。トイレ・洗面所等の換気扇（一辺30cm以上）は5,500円（税込）のオプション。いずれも本メニューとセットで注文	https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/	2026-12-05
+ミニメイド・サービス	aircon_wall	yes	12,100円（税込）	壁掛け式（通常タイプ）1台	公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載。2026/4/7掲載「【先着30名】早割エアコンキャンペーン」（ハウスクリーニングページに「開催中のキャンペーン」としてリンク・期間記載なし・画像表記）で11,000円（税込）	https://www.minimaid.co.jp/service/price/	2026-12-05
+ミニメイド・サービス	aircon_auto	yes	20,900円（税込）	壁掛け式（自動お掃除機能付）1台	公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載。2026/4/7掲載「【先着30名】早割エアコンキャンペーン」（ハウスクリーニングページに「開催中のキャンペーン」としてリンク・期間記載なし・画像表記）で19,800円（税込）	https://www.minimaid.co.jp/service/price/	2026-12-05
+ミニメイド・サービス	aircon_ceiling	yes	27,500円（税込）	天井埋め込み式（１～２方向）	公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載。ハウスクリーニングページでは「天井埋め込み式（通常タイプ）」と表記。2026/4/7掲載「【先着30名】早割エアコンキャンペーン」（ハウスクリーニングページに「開催中のキャンペーン」としてリンク・期間記載なし・画像表記）で26,400円（税込）	https://www.minimaid.co.jp/service/price/	2026-12-05
+ミニメイド・サービス	aircon_outdoor	unknown			公式料金表は「一例」「一部のみ表記」で、この箇所の記載なし。対応可否は営業への確認が必要	https://www.minimaid.co.jp/service/price/	2026-12-05
+ミニメイド・サービス	bath	yes	16,500円（税込）	浴室	公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載	https://www.minimaid.co.jp/service/price/	2026-12-05
+ミニメイド・サービス	bath_kama	unknown			公式料金表は「一例」「一部のみ表記」で、この箇所の記載なし。対応可否は営業への確認が必要	https://www.minimaid.co.jp/service/price/	2026-12-05
+ミニメイド・サービス	kitchen	yes	18,500円（税込）	キッチン	公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載。キッチンの料金はサービス一覧・料金ページのみに記載（ハウスクリーニングページの表には無し）	https://www.minimaid.co.jp/service/price/	2026-12-05
+ミニメイド・サービス	rangehood	yes	16,500円（税込）	換気扇レンジフード	公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載	https://www.minimaid.co.jp/service/price/	2026-12-05
+ミニメイド・サービス	toilet	yes			ハウスクリーニングページに「水回りリセットクリーニング（キッチン・換気扇レンジフード・浴室・トイレ・洗面台など）」とあるが、トイレ単体の料金記載なし（要問い合わせ）	https://www.minimaid.co.jp/service/housecleaning/	2026-12-05
+ミニメイド・サービス	washroom	yes			ハウスクリーニングページに水回りリセットクリーニングの対象として「洗面台」の記載あり。単体の料金記載なし（要問い合わせ）	https://www.minimaid.co.jp/service/housecleaning/	2026-12-05
+ミニメイド・サービス	washing_machine	unknown			公式料金表は「一例」「一部のみ表記」で、この箇所の記載なし。対応可否は営業への確認が必要	https://www.minimaid.co.jp/service/price/	2026-12-05
+ミニメイド・サービス	balcony	unknown			公式料金表は「一例」「一部のみ表記」で、この箇所の記載なし。対応可否は営業への確認が必要	https://www.minimaid.co.jp/service/price/	2026-12-05
+ミニメイド・サービス	window	yes	6,600円（税込）	窓・サッシ1組（大）	公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載	https://www.minimaid.co.jp/service/price/	2026-12-05
+ミニメイド・サービス	screen	unknown			公式料金表は「一例」「一部のみ表記」で、この箇所の記載なし。対応可否は営業への確認が必要	https://www.minimaid.co.jp/service/price/	2026-12-05
+ミニメイド・サービス	floor_wax	yes	16,500円～（税込）	フローリングワックス（面積単位の記載なし）	公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載。サービス一覧・料金ページの表には無く、ハウスクリーニングページのみに記載	https://www.minimaid.co.jp/service/housecleaning/	2026-12-05
+ミニメイド・サービス	carpet	yes			ハウスクリーニングページに「絨毯クリーニング」を提供と記載。料金記載なし（要問い合わせ）	https://www.minimaid.co.jp/service/housecleaning/	2026-12-05
+ミニメイド・サービス	sofa	unknown			公式料金表は「一例」「一部のみ表記」で、この箇所の記載なし。対応可否は営業への確認が必要	https://www.minimaid.co.jp/service/price/	2026-12-05
+ミニメイド・サービス	whole_house	unknown			公式料金表は「一例」「一部のみ表記」で、この箇所の記載なし。対応可否は営業への確認が必要	https://www.minimaid.co.jp/service/price/	2026-12-05
+ミニメイド・サービス	ventilation_fan	unknown			公式料金表は「一例」「一部のみ表記」で、この箇所の記載なし。対応可否は営業への確認が必要（「換気扇レンジフード」はキッチンのレンジフードとして rangehood に計上）	https://www.minimaid.co.jp/service/price/	2026-12-05
+ダスキン サービスマスター	aircon_wall	yes	15,400円（税抜14,000円）	家庭用壁掛けタイプ（幅120cm未満）お掃除機能なし1台	2台セットで25,300円（税抜23,000円）、3台目から追加1台ごとに12,650円（税抜11,500円）。幅120cm以上お掃除機能なし1台18,700円（税抜17,000円）。本体両側にファンがあるタイプ等はお掃除機能付きの料金	https://www.duskin.jp/servicemaster/spot/sm000010/	2026-12-05
+ダスキン サービスマスター	aircon_auto	yes	26,400円（税抜24,000円）	フィルター自動お掃除機能（サイドファン等の付加機能）付きエアコン1台	2台セットで47,300円（税抜43,000円）、3台目から追加1台ごとに23,650円（税抜21,500円）。お掃除機能なし1台＋付き1台で36,300円（税抜33,000円）	https://www.duskin.jp/servicemaster/spot/sm000010/	2026-12-05
+ダスキン サービスマスター	aircon_ceiling	yes	34,100円（税抜31,000円）	天井埋込タイプ（吹出口1・2方向）お掃除機能なし1台	2台目30,800円（税抜28,000円）、3台目から27,500円（税抜25,000円）。フィルター自動お掃除機能付き1台39,600円（税抜36,000円）。ルームエアコンが対象。三菱電機・三菱重工製は別途費用。4方向の料金掲載なし	https://www.duskin.jp/servicemaster/spot/sm000020/	2026-12-05
+ダスキン サービスマスター	aircon_outdoor	yes	6,600円（税抜6,000円）	室外機クリーニング（壁掛けエアコンクリーニングのオプション）	エアコンクリーニングのオプションとして承る。設置場所により見積りの上で可否・料金を提示	https://www.duskin.jp/servicemaster/spot/sm000010/	2026-12-05
+ダスキン サービスマスター	bath	yes	22,000円（税抜20,000円）	浴室1室（床面積3m²、高さ2.4m未満）	床面積1m²追加ごとに5,060円（税抜4,600円）	https://www.duskin.jp/servicemaster/water/sm000090/	2026-12-05
+ダスキン サービスマスター	bath_kama	yes	6,600円（税抜6,000円）	浴槽追いだき配管内除菌クリーニング（浴室クリーニングのオプション）	クリーニング料金にプラスするオプション。ジェットバス配管内除菌クリーニングは12,100円（税抜11,000円）	https://www.duskin.jp/servicemaster/water/sm000090/	2026-12-05
+ダスキン サービスマスター	kitchen	yes	20,680円（税抜18,800円）	キッチン1ヵ所（間口3m未満）	間口1m追加ごとに2,530円（税抜2,300円）	https://www.duskin.jp/servicemaster/water/sm000080/	2026-12-05
+ダスキン サービスマスター	rangehood	yes	22,000円（税抜20,000円）	レンジフードまたはフード付き換気扇1台（幅95cm未満）	幅15cm追加ごとに2,530円（税抜2,300円）	https://www.duskin.jp/servicemaster/water/sm000070/	2026-12-05
+ダスキン サービスマスター	toilet	yes	10,340円（税抜9,400円）	トイレ1室（床面積2m²未満）	便器1台追加ごとに5,060円（税抜4,600円）、床面積1m²追加ごとに2,530円（税抜2,300円）。サービスは1回あたり11,000円（税込）以上で承る（加盟店により異なる場合あり）。土日祝・夜間は追加費用の場合あり	https://www.duskin.jp/servicemaster/water/sm000100/	2026-12-05
+ダスキン サービスマスター	washroom	yes	10,340円（税抜9,400円）	洗面所1ヵ所（床面積3.5m²未満）	床面積1m²追加ごとに2,530円（税抜2,300円）。サービスは1回あたり11,000円（税込）以上で承る（加盟店により異なる場合あり）。土日祝・夜間は追加費用の場合あり	https://www.duskin.jp/servicemaster/water/sm000110/	2026-12-05
+ダスキン サービスマスター	washing_machine	yes	15,400円（税抜14,000円）	縦型全自動洗濯機除菌クリーニング（送風乾燥含む）	2槽式は対象外。乾燥機の取り外しが必要な場合は別途3,630円（税抜3,300円）	https://www.duskin.jp/servicemaster/water/sm000170/	2026-12-05
+ダスキン サービスマスター	washing_machine	yes	18,700円（税抜17,000円）	縦型全自動洗濯乾燥機除菌クリーニング（ヒーター自然排気・ヒーター除湿タイプ）		https://www.duskin.jp/servicemaster/water/sm000170/	2026-12-05
+ダスキン サービスマスター	washing_machine	yes	22,000円（税抜20,000円）	ドラム式洗濯乾燥機除菌クリーニング		https://www.duskin.jp/servicemaster/water/sm000170/	2026-12-05
+ダスキン サービスマスター	balcony	no			サービスマスターのメニュー一覧（エアコン/水まわり/お部屋/窓まわり/家中いろいろ/その他）にベランダ清掃なし。「庭・ベランダ」ページは鳩対策ネットのみ	https://www.duskin.jp/servicemaster/	2026-12-05
+ダスキン サービスマスター	window	yes	1,496円〜（税抜1,360円〜）	ガラス・サッシクリーニング 小窓0.5m²未満 1枚あたり（S・Aエリア）	地域区分 Sエリア=東京・神奈川／Aエリア=茨城・栃木・群馬・埼玉・千葉・岐阜・静岡・愛知・三重・滋賀・奈良・京都・大阪・兵庫・和歌山／Bエリア=その他道県。S・Aエリア：腰高窓0.5〜1m²未満2,244円〜、掃き出し窓1〜2m²未満2,992円〜、2〜3m²未満3,740円〜（税込）。Bエリア小窓1,320円〜・腰高窓1,980円〜（税込）。高所ガラス（地上2m以上）は見積り	https://www.duskin.jp/servicemaster/window/sm000130/	2026-12-05
+ダスキン サービスマスター	screen	yes	748円〜（税抜680円〜）	網戸クリーニング 小窓0.5m²未満 1枚あたり（S・Aエリア）	地域区分 Sエリア=東京・神奈川／Aエリア=茨城・栃木・群馬・埼玉・千葉・岐阜・静岡・愛知・三重・滋賀・奈良・京都・大阪・兵庫・和歌山／Bエリア=その他道県。S・Aエリア：腰高窓1,122円〜、掃き出し窓1〜2m²未満1,496円〜、2〜3m²未満1,870円〜（税込）。Bエリア小窓660円〜・腰高窓990円〜（税込）	https://www.duskin.jp/servicemaster/window/sm000130/	2026-12-05
+ダスキン サービスマスター	floor_wax	yes	11,425円〜（税抜10,387円〜）	フロアクリーニング（フローリング・クッションフロア）10m²（S・Aエリア）	汚れ除去＋ワックス仕上げ。地域区分 Sエリア=東京・神奈川／Aエリア=茨城・栃木・群馬・埼玉・千葉・岐阜・静岡・愛知・三重・滋賀・奈良・京都・大阪・兵庫・和歌山／Bエリア=その他道県。S・Aエリア17m² 18,929円〜・25m² 26,413円〜（税込）。Bエリア10m² 10,081円〜（税込）	https://www.duskin.jp/servicemaster/spot/sm000030/	2026-12-05
+ダスキン サービスマスター	carpet	yes	11,920円〜（税抜10,837円〜）	カーペット ウール・化繊 10m²（S・Aエリア）	地域区分 Sエリア=東京・神奈川／Aエリア=茨城・栃木・群馬・埼玉・千葉・岐阜・静岡・愛知・三重・滋賀・奈良・京都・大阪・兵庫・和歌山／Bエリア=その他道県。S・Aエリア25m² 28,025円〜、だんつう1m²あたり2,244円〜（税込）。Bエリア10m² 10,518円〜（税込）	https://www.duskin.jp/servicemaster/spot/sm000040/	2026-12-05
+ダスキン サービスマスター	sofa	yes	11,874円〜（税抜10,795円〜）	ファニチャークリーニング 布 3人掛け（S・Aエリア）	地域区分 Sエリア=東京・神奈川／Aエリア=茨城・栃木・群馬・埼玉・千葉・岐阜・静岡・愛知・三重・滋賀・奈良・京都・大阪・兵庫・和歌山／Bエリア=その他道県。S・Aエリア布1人掛け5,142円〜、ビニールレザー1人掛け3,740円〜・3人掛け7,480円〜（税込）。Bエリア布3人掛け10,477円〜（税込）	https://www.duskin.jp/servicemaster/spot/sm000050/	2026-12-05
+ダスキン サービスマスター	whole_house	yes	52,800円（税抜48,000円）	ハウスワイドサービス マンション1R／1K（30m²）Aセット（S・Aエリア）	Aセット=水まわり5点＋窓ガラス・サッシ・網戸のモデルプラン（引越し・新築・大掃除向け）。地域区分 Sエリア=東京・神奈川／Aエリア=茨城・栃木・群馬・埼玉・千葉・岐阜・静岡・愛知・三重・滋賀・奈良・京都・大阪・兵庫・和歌山／Bエリア=その他道県。S・Aエリア マンションBセット1R/1K 59,400円、2LDK/3DK Aセット103,400円、戸建て2LDK/3DK Aセット114,400円（税込）。Bエリア マンション1R/1K Aセット50,600円（税込）	https://www.duskin.jp/servicemaster/house/sm000180/	2026-12-05
+ダスキン サービスマスター	ventilation_fan	yes	5,830円（税抜5,300円）	浴室暖房乾燥機（換気扇）内部クリーニング（ファン取外し不可）浴室クリーニングのオプション	ファン取外し可能10,120円（税抜9,200円）。浴室換気扇内部クリーニングのみの場合11,000円（税抜10,000円）。トイレ換気扇単体メニューの記載なし	https://www.duskin.jp/servicemaster/water/sm000090/	2026-12-05
+ナックダスキン	aircon_wall	yes	15,400円～（税込）	壁掛けタイプ（幅120cm未満）	＋抗菌コートは18,150円（税込）。室外機は別途見積り。土日祝は別途休日料金加算・駐車できない場合は駐車料金負担・料金は標準的な金額（機種・素材・要望で変動）	https://nac-duskin.com/duskin-acclean/	2026-12-05
+ナックダスキン	aircon_auto	yes	26,400円（税込）	フィルター自動お掃除機能付き 壁掛けタイプ（幅120cm未満）	＋抗菌コートは29,150円（税込）。土日祝は別途休日料金加算・駐車できない場合は駐車料金負担・料金は標準的な金額（機種・素材・要望で変動）	https://nac-duskin.com/duskin-acclean/	2026-12-05
+ナックダスキン	aircon_ceiling	unknown			対象は家庭用壁掛けエアコン。「その他の機種・室外機につきましては、別途お見積り」との記載のみで、天井埋込の対応可否・料金は明記なし	https://nac-duskin.com/duskin-acclean/	2026-12-05
+ナックダスキン	aircon_outdoor	yes	別途お見積り	室外機	金額表記なし（「室外機の清掃は別途お見積りさせていただきます」）	https://nac-duskin.com/duskin-acclean/	2026-12-05
+ナックダスキン	bath	yes	22,000円（税込）～	浴室クリーニング 標準料金	料金は画像表記（公式画像を目視で読取。altは無関係な文言）。カビ防止コート+5,060円（税込）・浴槽エプロン内部+5,060円（税込）。土日祝は別途休日料金加算・駐車できない場合は駐車料金負担・料金は標準的な金額（機種・素材・要望で変動）	https://nac-duskin.com/duskin-bathcleaning/	2026-12-05
+ナックダスキン	bath_kama	no			家庭用ハウスクリーニングのメニュー（エアコン／浴室・洗面所／レンジフード・キッチン／トイレ／ハウスクリーニング(家中いろいろ)／おそうじ定額）に単品メニュー無し（浴室ページのオプションにも追い焚き配管の記載なし）	https://nac-duskin.com/duskin-bathcleaning/	2026-12-05
+ナックダスキン	kitchen	yes	20,680円（税込）	キッチンクリーニング	料金は画像表記（公式画像を目視で読取。altは無関係な文言）。土日祝は別途休日料金加算・駐車できない場合は駐車料金負担・料金は標準的な金額（機種・素材・要望で変動）	https://nac-duskin.com/duskin-kitchencleaning/	2026-12-05
+ナックダスキン	rangehood	yes	22,000円（税込）～	レンジフードクリーニング	料金は画像表記（公式画像を目視で読取。altは無関係な文言）。土日祝は別途休日料金加算・駐車できない場合は駐車料金負担・料金は標準的な金額（機種・素材・要望で変動）	https://nac-duskin.com/duskin-kitchencleaning/	2026-12-05
+ナックダスキン	toilet	yes	10,340円(税込)～	トイレ1室（床面積2m2未満）	汚れ防止コート（便器内部1台）3,850円(税込)。サービス実施最低料金11,000円(税込)。土日祝は別途休日料金加算・駐車できない場合は駐車料金負担・料金は標準的な金額（機種・素材・要望で変動）	https://nac-duskin.com/duskin-toiletcleaning/	2026-12-05
+ナックダスキン	washroom	yes	10,340円（税込）	洗面所クリーニング 標準料金	料金は画像表記（公式画像を目視で読取。altは無関係な文言）。汚れ防止コート2,530円（税込）。土日祝は別途休日料金加算・駐車できない場合は駐車料金負担・料金は標準的な金額（機種・素材・要望で変動）	https://nac-duskin.com/duskin-bathcleaning/	2026-12-05
+ナックダスキン	washing_machine	no			家庭用ハウスクリーニングのメニュー（エアコン／浴室・洗面所／レンジフード・キッチン／トイレ／ハウスクリーニング(家中いろいろ)／おそうじ定額）に単品メニュー無し	https://nac-duskin.com/personal/	2026-12-05
+ナックダスキン	balcony	no			家庭用ハウスクリーニングのメニュー（エアコン／浴室・洗面所／レンジフード・キッチン／トイレ／ハウスクリーニング(家中いろいろ)／おそうじ定額）に単品メニュー無し	https://nac-duskin.com/personal/	2026-12-05
+ナックダスキン	window	no			単品メニュー無し。ハウスクリーニング(家中いろいろ)の家じゅうまとめてお掃除プラン（水回り＋ガラス、サッシ、網戸）に含まれる	https://nac-duskin.com/duskin-homecleaning/	2026-12-05
+ナックダスキン	screen	no			単品メニュー無し。ハウスクリーニング(家中いろいろ)の家じゅうまとめてお掃除プラン（水回り＋ガラス、サッシ、網戸）に含まれる	https://nac-duskin.com/duskin-homecleaning/	2026-12-05
+ナックダスキン	floor_wax	no			家庭用ハウスクリーニングのメニュー（エアコン／浴室・洗面所／レンジフード・キッチン／トイレ／ハウスクリーニング(家中いろいろ)／おそうじ定額）に単品メニュー無し	https://nac-duskin.com/personal/	2026-12-05
+ナックダスキン	carpet	no			家庭用ハウスクリーニングのメニュー（エアコン／浴室・洗面所／レンジフード・キッチン／トイレ／ハウスクリーニング(家中いろいろ)／おそうじ定額）に単品メニュー無し	https://nac-duskin.com/personal/	2026-12-05
+ナックダスキン	sofa	no			家庭用ハウスクリーニングのメニュー（エアコン／浴室・洗面所／レンジフード・キッチン／トイレ／ハウスクリーニング(家中いろいろ)／おそうじ定額）に単品メニュー無し	https://nac-duskin.com/personal/	2026-12-05
+ナックダスキン	whole_house	yes	75,900円～	マンション1LDK（水回り＜浴室、キッチン、トイレ、洗面所、レンジフード＞＋ガラス、サッシ、網戸）	税込/税抜の表記なし。マンション2LDK 100,100円～・3LDK 106,700円～。お部屋のバキューム・ダスティングは別料金・戸建ては別料金。広さ・掃除箇所・地域で異なる。土日祝は別途休日料金加算・駐車できない場合は駐車料金負担・料金は標準的な金額（機種・素材・要望で変動）	https://nac-duskin.com/duskin-homecleaning/	2026-12-05
+ナックダスキン	ventilation_fan	no			浴室・トイレ換気扇の単品メニュー無し。浴室クリーニングのオプションに「浴室暖房乾燥機内部 +5,830円（税込）／+10,120円（税込）」（2段の区分は画像に明記なし）	https://nac-duskin.com/duskin-bathcleaning/	2026-12-05
+おそうじ本舗	aircon_wall	yes	14,300（税込）／台	壁掛けタイプ（お掃除機能なし）1台	2台以上同時注文で12,100（税込）／台（まとめ割・同一世帯・家庭用壁掛けのみ・他割引と併用不可）。完全分解洗浄オプション+8,800（税込）／台。サービス内容と価格は予告無く変更する場合あり（公式記載）	https://www.osoujihonpo.com/house-cleaning/aircon/wall/	2026-12-05
+おそうじ本舗	aircon_auto	yes	24,200（税込）／台	壁掛けタイプ（お掃除機能付き）1台	2台以上同時注文で22,000（税込）／台（まとめ割）。サービス内容と価格は予告無く変更する場合あり（公式記載）	https://www.osoujihonpo.com/house-cleaning/aircon/wall/	2026-12-05
+おそうじ本舗	aircon_ceiling	yes	27,500（税込）／台	天井埋め込みタイプエアコン	お掃除機能付きは+8,800（税込）／台のオプション。まとめ割対象外。サービス内容と価格は予告無く変更する場合あり（公式記載）	https://www.osoujihonpo.com/house-cleaning/aircon/ceil/	2026-12-05
+おそうじ本舗	aircon_outdoor	yes	5,500（税込）／台	室外機（壁掛けタイプのオプション）	天井埋め込みタイプのオプションでは8,800（税込）／台。大掃除キャンペーンに「エアコン＆室外機まるごとセット」あり。サービス内容と価格は予告無く変更する場合あり（公式記載）	https://www.osoujihonpo.com/house-cleaning/aircon/wall/	2026-12-05
+おそうじ本舗	bath	yes	19,800（税込）／式	風呂・浴室クリーニング	洗面台クリーニングとのセット18,700（税込）／セット（浴室が単品より1,100円お得）。特殊汚れ/強い汚れ/追加範囲0.5㎡ごとに3,300（税込）。大掃除キャンペーンのセットあり（浴室・洗面台攻略セット35,750円等）。サービス内容と価格は予告無く変更する場合あり（公式記載）	https://www.osoujihonpo.com/house-cleaning/water/bathroom/	2026-12-05
+おそうじ本舗	bath_kama	yes	25,300（税込）／式	浴室（風呂釜）の追い焚き配管除菌クリーニング（単品）	浴室クリーニングのオプションとして注文する場合は22,000（税込）／式。サービス内容と価格は予告無く変更する場合あり（公式記載）	https://www.osoujihonpo.com/house-cleaning/water/pipe/	2026-12-05
+おそうじ本舗	kitchen	yes	19,800（税込）／式	キッチンクリーニング	長さ3.5ｍ以上またはL型は追加5,500（税込）。換気扇とのセットで換気扇16,500（税込）。サービス内容と価格は予告無く変更する場合あり（公式記載）	https://www.osoujihonpo.com/house-cleaning/kitchen/kitchen/	2026-12-05
+おそうじ本舗	rangehood	yes	19,800（税込）／式	レンジフード・換気扇クリーニング	お掃除機能付き+6,600（税込）・アイランド型+2,200（税込）。キッチンとのセットでキッチン16,500（税込）。大掃除キャンペーン：エアコン＆換気扇がんこ汚れ一掃セット29,700（税込）（期間限定4,400円OFF）等。サービス内容と価格は予告無く変更する場合あり（公式記載）	https://www.osoujihonpo.com/house-cleaning/kitchen/fan/	2026-12-05
+おそうじ本舗	toilet	yes	9,900（税込）／式	トイレクリーニング	便器追加5,500（税込）／基。サービス内容と価格は予告無く変更する場合あり（公式記載）	https://www.osoujihonpo.com/house-cleaning/water/toilet/	2026-12-05
+おそうじ本舗	washroom	yes	9,350（税込）／式	洗面台クリーニング	横幅1.2m以上は追加2,200（税込）。サービス内容と価格は予告無く変更する場合あり（公式記載）	https://www.osoujihonpo.com/house-cleaning/water/lavatory/	2026-12-05
+おそうじ本舗	washing_machine	yes	12,100（税込）／台	縦型洗濯機	完全分解洗浄オプション+11,000（税込）／台・日立製+5,500（税込）／台。サービス内容と価格は予告無く変更する場合あり（公式記載）	https://www.osoujihonpo.com/house-cleaning/washer/top/	2026-12-05
+おそうじ本舗	washing_machine	yes	18,700（税込）／台	ドラム式洗濯機	完全分解洗浄オプション+19,800（税込）／台（機種により不可）。サービス内容と価格は予告無く変更する場合あり（公式記載）	https://www.osoujihonpo.com/house-cleaning/washer/front/	2026-12-05
+おそうじ本舗	balcony	yes	11,000（税込）／式	ベランダ・外回り高圧洗浄（ベランダ／カーポート／外壁／玄関ポーチ等 10㎡まで）	1㎡追加ごとに1,100（税込）。ベランダ専用メニューではなく外回り高圧洗浄として掲載。サービス内容と価格は予告無く変更する場合あり（公式記載）	https://www.osoujihonpo.com/house-cleaning/others/exterior/	2026-12-05
+おそうじ本舗	window	yes	11,000（税込）／式	ガラス・サッシクリーニング（ガラス面／サッシ枠の内側・外側 10㎡以下一律）	雨戸1枚1,100（税込）。サービス内容と価格は予告無く変更する場合あり（公式記載）	https://www.osoujihonpo.com/house-cleaning/room/glass/	2026-12-05
+おそうじ本舗	screen	yes	550（税込）／枚	網戸1枚（ガラス・サッシクリーニングのオプション）	サービス内容と価格は予告無く変更する場合あり（公式記載）	https://www.osoujihonpo.com/house-cleaning/room/glass/	2026-12-05
+おそうじ本舗	floor_wax	yes	13,200（税込）／式	フローリング洗浄ワックス（10帖以下一律料金）	10帖超は1,320円（税込）／帖。フローリングハクリ＆ワックス10帖以下46,200（税込）・追加1帖4,620（税込）。サービス内容と価格は予告無く変更する場合あり（公式記載）	https://www.osoujihonpo.com/house-cleaning/room/flooring/	2026-12-05
+おそうじ本舗	carpet	yes	16,500（税込）／式	カーペットクリーニング（10帖以下一律料金・天然素材は含まず）	10帖を超える場合は別途見積り。サービス内容と価格は予告無く変更する場合あり（公式記載）	https://www.osoujihonpo.com/house-cleaning/room/carpet/	2026-12-05
+おそうじ本舗	sofa	yes	5,500（税込）／式	ソファ・椅子クリーニング（通常2人掛け）	サービス範囲：座面／背もたれ部／肘掛部。サービス内容と価格は予告無く変更する場合あり（公式記載）	https://www.osoujihonpo.com/house-cleaning/room/sofa/	2026-12-05
+おそうじ本舗	whole_house	yes	26,400〜（税込）／式	お引越し前・後まるごとクリーニング マンション・アパート1K/1DK（30㎡以下）	価格範囲¥26,400～¥52,800（税込）。1LDK/2DK（40㎡以下）35,200〜・2LDK/3DK（60㎡以下）48,400〜・3LDK/4DK（75㎡以下）61,600〜・4LDK/5DK（85㎡以下）74,800〜／一戸建て2LDK/3DK 60,500〜・3LDK/4DK 73,700〜・4LDK/5DK 86,900〜（税込）。表示価格は間取りに対する最低価格。5DK以上は別途見積り。サービス内容と価格は予告無く変更する場合あり（公式記載）	https://www.osoujihonpo.com/house-cleaning/pack/move/	2026-12-05
+おそうじ本舗	whole_house	yes	39,600〜（税込）／式	在宅まるごとクリーニング マンション・アパート1K/1DK（30㎡以下）	価格範囲¥39,600～¥74,800（税込）。1LDK/2DK 48,400〜・2LDK/3DK 63,800〜・3LDK/4DK 79,200〜・4LDK/5DK 94,600〜／一戸建て2LDK/3DK 77,000〜・3LDK/4DK 92,400〜・4LDK/5DK 107,800〜（税込）。範囲=キッチン／換気扇／浴室／洗面台／トイレ／ガラス・サッシ。サービス内容と価格は予告無く変更する場合あり（公式記載）	https://www.osoujihonpo.com/house-cleaning/pack/entirety/	2026-12-05
+おそうじ本舗	ventilation_fan	yes	3,300（税込）／式	トイレ換気扇クリーニング（トイレクリーニングのオプション）	浴室換気扇の単独メニューは無し。浴室乾燥機クリーニング11,000（税込）／台（単品・/house-cleaning/water/drier/）・浴室クリーニングのオプションでは7,700（税込）。換気ダクト系は換気扇・換気扇ダクトセット36,300（税込）（/house-cleaning/room/duct/）。サービス内容と価格は予告無く変更する場合あり（公式記載）	https://www.osoujihonpo.com/house-cleaning/water/toilet/	2026-12-05
+おそうじ革命	aircon_wall	yes	9,980円（税込）	壁掛けタイプ（お掃除機能なし）1台	表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円	https://www.osoujikakumei.jp/price/	2026-12-05
+おそうじ革命	aircon_auto	yes	18,700円（税込）	壁掛けお掃除機能付きタイプ1台	表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円	https://www.osoujikakumei.jp/price/	2026-12-05
+おそうじ革命	aircon_ceiling	yes	20,900円（税込）	家庭用天井埋め込み型	業務用天井埋め込み型（天カセ）26,400円・業務用天井吊り下げ型26,400円。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円	https://www.osoujikakumei.jp/price/	2026-12-05
+おそうじ革命	aircon_outdoor	yes	3,300円（税込）	室外機（エアコンクリーニングのオプション）	大型室外機9,900円。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円	https://www.osoujikakumei.jp/price/	2026-12-05
+おそうじ革命	bath	yes	17,930円（税込）	浴室	シャワー室11,000円・浴室（便器付きor洗面ボウル）21,230円・浴室3点ユニット25,630円。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円	https://www.osoujikakumei.jp/price/	2026-12-05
+おそうじ革命	bath_kama	yes	18,700円（税込）	浴室追い焚き配管除菌洗浄	浴室＋追い焚き配管34,980円。水回りセットで浴室選択時のオプション注文は2,200円引き。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円	https://www.osoujikakumei.jp/price/	2026-12-05
+おそうじ革命	kitchen	yes	17,930円（税込）	キッチン	表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円	https://www.osoujikakumei.jp/price/	2026-12-05
+おそうじ革命	rangehood	yes	17,930円（税込）	レンジフード	フード無しプロペラ・天埋換気扇タイプ9,900円。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円	https://www.osoujikakumei.jp/price/	2026-12-05
+おそうじ革命	toilet	yes	8,250円（税込）	トイレ	表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円	https://www.osoujikakumei.jp/price/	2026-12-05
+おそうじ革命	washroom	yes	8,250円（税込）	洗面所	表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円	https://www.osoujikakumei.jp/price/	2026-12-05
+おそうじ革命	washing_machine	yes	17,600円（税込）	縦型8kg未満	8kg以上（縦型）20,900円・8kg未満（縦型）乾燥機能付23,100円・8kg以上（縦型）乾燥機能付26,400円。二槽式・海外製斜めドラムは対象外。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円	https://www.osoujikakumei.jp/price/	2026-12-05
+おそうじ革命	washing_machine	yes	30,800円～（要見積り）（税込）	ドラム式洗濯機	メーカー・容量・ヒートポンプ有無で対応可否・料金が異なる。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円	https://www.osoujikakumei.jp/price/	2026-12-05
+おそうじ革命	balcony	yes	7,700円（税込）	10㎡未満	10㎡以上20㎡未満15,400円・20㎡以上30㎡未満23,100円。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円	https://www.osoujikakumei.jp/price/	2026-12-05
+おそうじ革命	window	yes	3,850円（税込）	窓ガラス・サッシ（単位の明記なし）	二重窓1か所につき1,650円（二重窓は内枠・外枠で2枠計算）。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円	https://www.osoujikakumei.jp/price/	2026-12-05
+おそうじ革命	screen	yes	1,100円（税込）	網戸洗浄（窓ガラス・サッシクリーニングのオプション）	単位の明記なし。網戸張替1枚3,850円。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円	https://www.osoujikakumei.jp/price/	2026-12-05
+おそうじ革命	floor_wax	yes	605円（税込）	清掃＋スタンダードワックス(1回塗り) 1㎡あたり	拭き清掃＋掃除機がけ330円/㎡・清掃＋ハイグレードワックス(2回塗り)1,100円/㎡・剥離洗浄1,100円/㎡。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円	https://www.osoujikakumei.jp/price/	2026-12-05
+おそうじ革命	carpet	yes	1,100円（税込）	カーペット 1㎡あたり（フローリング/カーペットクリーニングのオプション）	化学繊維以外のカーペットは洗浄不可。防汚コーティング1,100円/㎡。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円	https://www.osoujikakumei.jp/price/	2026-12-05
+おそうじ革命	sofa	yes	訪問見積り	ソファクリーニング	料金は訪問見積り（金額表記なし）。布地以外のソファは不可	https://www.osoujikakumei.jp/price/	2026-12-05
+おそうじ革命	whole_house	yes	90,750円（税込）	在宅丸ごとお掃除パック 25㎡未満一律	25㎡以上は㎡単価3,630円。2階建て追加5,500円等。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円	https://www.osoujikakumei.jp/price/	2026-12-05
+おそうじ革命	whole_house	yes	24,750円（税込）	空室 徹底清掃パック 25㎡未満一律	25㎡以上は㎡単価1,045円。間取り別参考：25㎡（ワンルーム～1K）26,125円・45㎡（1LDK～2DK）47,025円・65㎡（2LDK～3DK）67,925円・80㎡（3LDK～4DK）83,600円。簡易清掃パック25㎡未満13,750円。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円	https://www.osoujikakumei.jp/price/	2026-12-05
+おそうじ革命	ventilation_fan	yes	3,850円（税込）	通常換気扇クリーニング（浴室・洗面所・トイレのオプション）	浴室乾燥機クリーニング11,000円。表示価格は消費税・出張費込み・全国一律。最低出張料金7,700円	https://www.osoujikakumei.jp/price/	2026-12-05
+フォーエル	aircon_wall	yes	1台目 11,000円（税込）	家庭用壁掛け（ノーマルタイプ・横幅1m迄・お掃除機能なし）	キャンペーン価格（期間記載なし）。通常料金12,000円（税込）。2台目以降9,000円（税込）／台。抗菌・防カビコート+2,000円。サイドファン付き+5,000円	https://www.4l-japan.com/ac.html	2026-12-05
+フォーエル	aircon_auto	yes	1台目 16,000円（税込）	フィルターお掃除機能付きエアコン	キャンペーン価格（期間記載なし）。通常料金18,000円（税込）。2台目以降14,000円（税込）／台	https://www.4l-japan.com/ac.html	2026-12-05
+フォーエル	aircon_ceiling	yes	29,700円（税込）	業務用エアコン（天井埋め込み、天井吊り下げタイプ）	方向別の区分なし。抗菌防カビコート3,000円・室外機8,000円（オプション・地域により非対応あり）	https://www.4l-japan.com/gac.html	2026-12-05
+フォーエル	aircon_outdoor	yes	簡易洗浄 4,000円（税込）／分解洗浄 7,000円（税込）	家庭用エアコンのオプション	オプション料金。吊り下げ型・高所は施工不可の場合あり。業務用エアコンのオプションは室外機8,000円（税込）	https://www.4l-japan.com/ac.html	2026-12-05
+フォーエル	bath	yes	16,500円（税込）	浴室（4㎡まで）	トイレ付ユニットバス22,000円（税込）。4㎡超は+3,000円/1㎡。エプロン内部洗浄込み。オプション：うろこ落とし5,500円・浴室乾燥機7,000円	https://www.4l-japan.com/b.html	2026-12-05
+フォーエル	bath_kama	no			メニュー一覧（ichiran.html）・浴室ページのオプションに風呂釜・追い焚き配管洗浄の記載なし	https://www.4l-japan.com/ichiran.html	2026-12-05
+フォーエル	kitchen	yes	16,500円（税込）	I型キッチン	L型キッチン19,500円（税込）・U型キッチン22,500円（税込）・ミニキッチン11,000円（税込）	https://www.4l-japan.com/kt.html	2026-12-05
+フォーエル	rangehood	yes	16,500円（税込）	レンジフード	プロペラタイプ9,800円（税込）。オプション：フッソコーティング5,000円	https://www.4l-japan.com/rf.html	2026-12-05
+フォーエル	toilet	yes	11,000円（税込）	トイレ1か所	オプション：タンク内洗浄5,000円・ウォシュレット分解洗浄5,000円・尿石除去5,000円~（税込）	https://www.4l-japan.com/wc.html	2026-12-05
+フォーエル	washroom	yes	11,000円（税込）	洗面所（4㎡まで）	4㎡超は+1,500円/1㎡。オプション：洗濯機置きパン3,500円・鏡のうろこおとし5,500円	https://www.4l-japan.com/s.html	2026-12-05
+フォーエル	washing_machine	no			洗濯機・洗濯槽クリーニングのメニューなし（洗面所オプションの洗濯機置きパン3,500円のみ）	https://www.4l-japan.com/ichiran.html	2026-12-05
+フォーエル	balcony	yes	11,000円（税込）	4帖迄	窓ガラス網戸サッシのオプションとして掲載（単品メニューではない）	https://www.4l-japan.com/w.html	2026-12-05
+フォーエル	window	yes	4,500円（税込）	1枠（窓ガラス2枚・網戸・サッシで1枠）	窓のみのご依頼は最低4枠からの料金。オプション：うろこ落とし5,500円	https://www.4l-japan.com/w.html	2026-12-05
+フォーエル	screen	yes	4,500円（税込）	窓ガラス網戸サッシ1枠に含む	網戸単体の料金設定はなく、窓ガラス2枚・網戸・サッシで1枠のセット料金	https://www.4l-japan.com/w.html	2026-12-05
+フォーエル	floor_wax	yes	1,650円（税込）	フロアワックス1帖	10帖未満の場合16,500円。剥離洗浄ワックス1帖2,750円（税込）・10帖未満の場合27,500円	https://www.4l-japan.com/wax.html	2026-12-05
+フォーエル	carpet	no			メニュー一覧にカーペットクリーニングの記載なし	https://www.4l-japan.com/ichiran.html	2026-12-05
+フォーエル	sofa	no			メニュー一覧にソファクリーニングの記載なし	https://www.4l-japan.com/ichiran.html	2026-12-05
+フォーエル	whole_house	yes	ワックス無 28,000円（税込）／ワックス有 30,000円（税込）	空室まるごとパック・東京・神奈川エリア・1R（20㎡迄）マンション	空室限定。東京・神奈川：1LDK迄38,000/43,000円、2LDK52,000/59,000円（戸建85,000/95,000円）～5LDK～はマンション92,000円～/115,000円～・戸建138,000円～/154,000円～（いずれも税込・ワックス無/有）	https://www.4l-japan.com/marugoto.html	2026-12-05
+フォーエル	whole_house	yes	ワックス無 25,000円（税込）／ワックス有 27,000円（税込）	空室まるごとパック・東京・神奈川を除くエリア・1R（20㎡迄）マンション	空室限定。1LDK迄30,000/35,000円、2LDK45,000/52,000円（戸建65,000/75,000円）～5LDK～はマンション80,000円～/93,000円～・戸建118,000円～/134,000円～（いずれも税込・ワックス無/有）	https://www.4l-japan.com/marugoto.html	2026-12-05
+フォーエル	ventilation_fan	yes	7,000円（税込）	浴室乾燥機（浴室クリーニングのオプション）	換気扇単体のメニューはなし（浴室・トイレ・洗面所の作業範囲に換気扇カバー洗浄を含む）。浴室乾燥機を換気扇相当として計上。オプションは地域により非対応あり	https://www.4l-japan.com/b.html	2026-12-05
+ハートクリーニング	aircon_wall	yes	通常15,180円→感謝価格10,780円（税込）	壁掛けエアコン（フィルターお掃除機能なし）・1台	2台目以降9,680円。防臭防カビコーティング3,300円→0円（今だけキャンペーン）。元値はトップページ（https://heart-clean.jp/）の表記「15,180円 ➡ 10,780円/税込・感謝価格28%OFF」。感謝価格の終了日の記載なし	https://heart-clean.jp/parts/air-conditioning.html	2026-12-05
+ハートクリーニング	aircon_auto	yes	17,380円（税込）	お掃除機能付（一部機種除く）・1台	シャープ機能付・富士通ノクリアXシリーズ・三菱FZシリーズなどは21,780円（税込）。元値・2台目割引の記載なし。ページに「※全て税込みの金額表記となります」	https://heart-clean.jp/parts/air-conditioning.html	2026-12-05
+ハートクリーニング	aircon_ceiling	yes	16,280円（税込）	家庭用埋込式1方向	家庭用埋込式2方向21,780円（税込）・業務用埋込天吊1方向・2方向・4方向27,500円（税込）。2方向の価格は画像表記（オファー画像を目視で読取）	https://heart-clean.jp/parts/air-conditioning/in-air-conditioning.html	2026-12-05
+ハートクリーニング	aircon_outdoor	yes	6,280円＞5,280円	室外機清掃（エアコンクリーニングのオプション）	ページに「※全て税込みの金額表記となります」。値下げ表記の期間記載なし。ベランダ・玄関・オールクリーニングのページでは「室外機洗浄 6,380円/1台」と別価格表記	https://heart-clean.jp/parts/air-conditioning.html	2026-12-05
+ハートクリーニング	bath	yes	通常24,200円→感謝価格19,800円（税込）	バスルーム・浴室1か所	エプロンカバー内部清掃or鱗取りのオプション（4,400円相当）どちらか無料サービス（画像表記）。元値はトップページ（https://heart-clean.jp/）の表記「24,200円 ➡ 19,800円/税込・感謝価格19%OFF」。感謝価格の終了日の記載なし	https://heart-clean.jp/parts/bathroom.html	2026-12-05
+ハートクリーニング	bath_kama	yes	19,800円	追い焚き配管クリーニング・単品	浴室と同時申込は14,800円。一部地域は除く。このページに税込/税抜の明記なし	https://heart-clean.jp/parts/bathroom.html	2026-12-05
+ハートクリーニング	kitchen	yes	通常19,500円→感謝価格15,180円（税込）	キッチン・台所1か所	I型/L型の区分なし。元値はトップページ（https://heart-clean.jp/）の表記「19,500円 ➡ 15,180円/税込・感謝価格22%OFF」。感謝価格の終了日の記載なし	https://heart-clean.jp/parts/kitchen.html	2026-12-05
+ハートクリーニング	rangehood	yes	通常19,580円→感謝価格15,180円（税込）	換気扇・レンジフード1か所	プロペラレンジ11,000円（オプション）。元値はトップページ（https://heart-clean.jp/）の表記「19,580円 ➡ 15,180円/税込・感謝価格22%OFF」。感謝価格の終了日の記載なし	https://heart-clean.jp/parts/rangehood.html	2026-12-05
+ハートクリーニング	toilet	yes	13,200円（税込）	トイレ1か所	値引き表記なし（トップページ「13,200円/税込」）。価格はオファー画像表記を目視で読取	https://heart-clean.jp/parts/toilet.html	2026-12-05
+ハートクリーニング	washroom	yes	13,200円（税込）	洗面所1か所	値引き表記なし（トップページ「13,200円/税込」）。価格はオファー画像表記を目視で読取	https://heart-clean.jp/parts/washroom.html	2026-12-05
+ハートクリーニング	washing_machine	no			部分清掃プラン一覧（/parts/）に洗濯機・洗濯槽のメニューなし	https://heart-clean.jp/parts/	2026-12-05
+ハートクリーニング	balcony	yes	13,200円（税込）	ベランダ1か所（床・壁面・手すり・排水溝）	値引き表記なし。価格はオファー画像表記を目視で読取	https://heart-clean.jp/parts/veranda.html	2026-12-05
+ハートクリーニング	window	yes	13,200円（税込）	窓ガラス・サッシ2組（1組で2枚）	単品の場合は2組（4枚）から注文可。作業範囲に網戸を含む。価格はオファー画像表記を目視で読取	https://heart-clean.jp/parts/window.html	2026-12-05
+ハートクリーニング	screen	yes	13,200円（税込）	窓ガラス・サッシ2組に含む	網戸単体の料金設定なし（窓・サッシの作業範囲に網戸を含む）	https://heart-clean.jp/parts/window.html	2026-12-05
+ハートクリーニング	floor_wax	yes	ワックス掛け 1㎡￥660～	オールクリーニングへの追加料金	単独メニューとしての掲載なし（オールクリーニングページの追加料金として記載）。税表記なし	https://heart-clean.jp/parts/allclean.html	2026-12-05
+ハートクリーニング	carpet	no			部分清掃プラン一覧（/parts/）にカーペットのメニューなし	https://heart-clean.jp/parts/	2026-12-05
+ハートクリーニング	sofa	no			部分清掃プラン一覧（/parts/）にソファのメニューなし	https://heart-clean.jp/parts/	2026-12-05
+ハートクリーニング	whole_house	yes	38,500円	オールクリーニング・マンション・アパート ワンルーム20m²以内	1DK・1K 30m²以内44,000円（戸建60,500円）、1LDK・2DK 45m²以内71,500円、2LDK・3DK 65m²以内82,500円（戸建88,000円）、3LDK・4DK 80m²以内93,500円（戸建115,500円）、4LDK・5DK 100m²以内137,500円、5LDK・6DK 130m²以上別途見積。料金表に税表記なし（オファー画像は「38,500円税込～」）。在宅でも可	https://heart-clean.jp/parts/allclean.html	2026-12-05
+ハートクリーニング	ventilation_fan	yes	12,650円	浴室乾燥機（浴室のオプション・1か所～・分解洗浄）	換気扇単体のメニューはなし（浴室・トイレの作業範囲に換気扇を含む）。浴室乾燥機を換気扇相当として計上。税表記なし	https://heart-clean.jp/parts/bathroom.html	2026-12-05
+お掃除専門店クリーンクルー	aircon_wall	yes	標準価格：13,200(税込)	家庭用壁掛タイプ・1台	2台目以降：9,900(税込)（料金一覧・キャンペーンページ。キャンペーン期間2026年12月1日～12月31日）。ただし個別ページ（/air_conditioner/home_wall）は「2台以上 10,500（税込￥11,550）」と表記が不一致。年式15年以上は別途1台4,400円	https://www.cleancrew.jp/price/	2026-12-05
+お掃除専門店クリーンクルー	aircon_auto	yes	標準価格：22,000(税込)	家庭用壁掛タイプ【お掃除機能付き】・1台	2台目以降：18,700(税込)	https://www.cleancrew.jp/price/	2026-12-05
+お掃除専門店クリーンクルー	aircon_ceiling	yes	標準価格：26,400(税込)	家庭用埋込タイプ	2台目以降23,100。家庭用埋込【お掃除機能付き】31,900、業務用埋込4方向/1方向/2方向 各38,500、業務用天井吊り下げ39,600、業務用壁掛33,000（いずれも標準価格・税込）	https://www.cleancrew.jp/price/	2026-12-05
+お掃除専門店クリーンクルー	aircon_outdoor	yes	SALE：4,400(税込)	エアコン★室外機（オプション）	SALE期間・元値の記載なし。防カビ・抗菌・室外機セット（家庭用のみ）SALE 6,600。天吊タイプの室外機は別途¥3,000(税込)	https://www.cleancrew.jp/price/	2026-12-05
+お掃除専門店クリーンクルー	bath	yes	標準価格：19,800(税込)	浴室のおそうじ	オプション：浴槽内部洗浄SALE 3,300・浴槽内部高圧洗浄（防カビ仕上）SALE 8,800・鏡のウロコ取りSALE 5,500。※汚れや広さ、タイプなどによって料金が変わる場合あり（公式注記）	https://www.cleancrew.jp/price/	2026-12-05
+お掃除専門店クリーンクルー	bath_kama	yes	標準価格：19,800(税込)	風呂釜洗浄	※汚れや広さ、タイプなどによって料金が変わる場合あり（公式注記）	https://www.cleancrew.jp/price/	2026-12-05
+お掃除専門店クリーンクルー	kitchen	yes	標準価格：19,800(税込)	キッチンのおそうじ	I型/L型の区分記載なし。※汚れや広さ、タイプなどによって料金が変わる場合あり（公式注記）	https://www.cleancrew.jp/price/	2026-12-05
+お掃除専門店クリーンクルー	rangehood	yes	標準価格：19,800(税込)	レンジフードのおそうじ	レンジフード+交換フィルターセット（販売）SALE 30,250	https://www.cleancrew.jp/price/	2026-12-05
+お掃除専門店クリーンクルー	toilet	yes	標準価格：13,200(税込)	トイレのおそうじ	オプション：ウォシュレット分解SALE 5,500	https://www.cleancrew.jp/price/	2026-12-05
+お掃除専門店クリーンクルー	washroom	yes	標準価格：12,100(税込)	洗面所のおそうじ	※汚れや広さ、タイプなどによって料金が変わる場合あり（公式注記）	https://www.cleancrew.jp/price/	2026-12-05
+お掃除専門店クリーンクルー	washing_machine	yes	SALE：24,200(税込)	洗濯機分解クリーニング（オプション）	縦型/ドラムの区分記載なし。オプション欄に掲載。SALE期間・元値の記載なし	https://www.cleancrew.jp/price/	2026-12-05
+お掃除専門店クリーンクルー	balcony	yes	標準価格：16,500(税込)	ベランダのおそうじ	※汚れや広さ、タイプなどによって料金が変わる場合あり（公式注記）	https://www.cleancrew.jp/price/	2026-12-05
+お掃除専門店クリーンクルー	window	yes	標準価格：11,000(税込)	1枠2枚（180×180）＋サッシ	個別ページに「上記価格は1枠2枚（180×180）＋サッシを含みます」	https://www.cleancrew.jp/housecleaning/product/window	2026-12-05
+お掃除専門店クリーンクルー	screen	yes	SALE：1,650(税込)	窓★網戸(1枚)（オプション）	SALE期間・元値の記載なし	https://www.cleancrew.jp/price/	2026-12-05
+お掃除専門店クリーンクルー	floor_wax	yes	標準価格：17,600(税込)	床(フローリング)のワックス・10帖まで	10帖以上は1帖毎にワックスプラス¥1,650。ワックス作業は床洗浄（16,500・10帖まで、以降1帖+¥1,430）または剥離（27,500・10帖まで、以降1帖+¥2,640）が必要	https://www.cleancrew.jp/housecleaning/product/flooring	2026-12-05
+お掃除専門店クリーンクルー	carpet	no			料金一覧（おそうじサービス・セット・オプション）にカーペットのメニューなし	https://www.cleancrew.jp/price/	2026-12-05
+お掃除専門店クリーンクルー	sofa	no			料金一覧（おそうじサービス・セット・オプション）にソファのメニューなし	https://www.cleancrew.jp/price/	2026-12-05
+お掃除専門店クリーンクルー	whole_house	yes	33,000円～ 現地見積必要	引越しまるごとお掃除・20㎡～（目安価格）	30㎡～55,000円～、50㎡～77,000円～、60㎡以上は現地見積（いずれも目安・税表記なし）。キッチン＋換気扇＋浴室＋トイレ＋床＋窓・ベランダの6点。料金一覧では「定価：111,100／SALE：24,200」と表示され個別ページと不一致	https://www.cleancrew.jp/housecleaning/set/moving	2026-12-05
+お掃除専門店クリーンクルー	ventilation_fan	yes	SALE：4,400(税込)	浴室★換気扇（オプション）	浴室★多機能換気扇SALE 6,600（ファン分解の場合+5,500円）。トイレ換気扇の記載なし。SALE期間・元値の記載なし	https://www.cleancrew.jp/price/	2026-12-05
