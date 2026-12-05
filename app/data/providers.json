@@ -64195,22 +64195,6 @@
   "review_count_official": 26
  },
  {
-  "slug": "honpo-21194",
-  "brand": "honpo",
-  "brand_name": "おそうじ本舗",
-  "name": "おそうじ本舗 高崎片岡店",
-  "pref_ja": "群馬県",
-  "pref": "gunma",
-  "address": "群馬県高崎市片岡町",
-  "hours": "9：00～18：00",
-  "holiday": "不定休",
-  "source_url": "https://www.osoujihonpo.com/shop/detail/21194/",
-  "verified_at": "2026-08-15",
-  "rating_checked_at": "2026-10-16",
-  "rating_official": 5.0,
-  "review_count_official": 24
- },
- {
   "slug": "honpo-21197",
   "brand": "honpo",
   "brand_name": "おそうじ本舗",
@@ -64879,22 +64863,6 @@
   "source_url": "https://www.osoujihonpo.com/shop/detail/21252/",
   "verified_at": "2026-08-15",
   "rating_checked_at": "2026-11-01"
- },
- {
-  "slug": "honpo-21253",
-  "brand": "honpo",
-  "brand_name": "おそうじ本舗",
-  "name": "おそうじ本舗 堺鉄砲町店",
-  "pref_ja": "大阪府",
-  "pref": "osaka",
-  "address": "大阪府堺市堺区鉄砲町",
-  "hours": "9：00～18：00",
-  "holiday": "年中無休",
-  "rating_official": 4.83,
-  "review_count_official": 17,
-  "source_url": "https://www.osoujihonpo.com/shop/detail/21253/",
-  "verified_at": "2026-08-15",
-  "rating_checked_at": "2026-10-16"
  },
  {
   "slug": "honpo-21254",

@@ -1911,7 +1911,7 @@
   ],
   "parent": null,
   "children": [],
-  "count": 13
+  "count": 12
  },
  "saitama": {
   "slug": "saitama",
@@ -3734,7 +3734,7 @@
     "name": "茨木市"
    }
   ],
-  "count": 254
+  "count": 253
  },
  "osaka-miyakojima": {
   "slug": "osaka-miyakojima",
@@ -4214,7 +4214,7 @@
   ],
   "parent": null,
   "children": [],
-  "count": 25
+  "count": 24
  },
  "neyagawa": {
   "slug": "neyagawa",
@@ -5752,7 +5752,7 @@
     "name": "高崎市"
    }
   ],
-  "count": 52
+  "count": 51
  },
  "toyama-ken": {
   "slug": "toyama-ken",

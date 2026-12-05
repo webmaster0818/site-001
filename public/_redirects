@@ -22,3 +22,6 @@
 /provider/honpo-20612/ /areas/shimonoseki/ 301
 /provider/honpo-17715/ /areas/tottori/ 301
 /provider/honpo-19505/ /areas/tokyo-toshima/ 301
+# 公式店舗ページ 404・公式の市区の店舗一覧に無い本舗2店を掲載から外す（2026-12-05 再確認・12/4 宣言の既定案）→その店を載せていた最も狭いエリアページへ
+/provider/honpo-21194/ /areas/takasaki/ 301
+/provider/honpo-21253/ /areas/sakai/ 301

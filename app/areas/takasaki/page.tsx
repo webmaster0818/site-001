@@ -74,8 +74,8 @@ const PROPS = {
     {
       "brand": "おそうじ本舗",
       "official": "7店",
-      "listed": 8,
-      "note": "7店が一致。当サイト掲載の高崎片岡店は公式店舗ページが表示されず、公式の一覧にもないため、上の店名には含めておりません",
+      "listed": 7,
+      "note": "7店とも一致",
       "sources": [
         {
           "name": "高崎市の一覧",
@@ -114,8 +114,7 @@ const PROPS = {
       "href": "/areas/gunma/"
     }
   ],
-  "duskinAreaLabel": "群馬県",
-  "storesNote": "（おそうじ本舗 高崎片岡店は公式の店舗ページが表示されず、公式の高崎市の店舗一覧にもないため、ここには掲載しておりません・2026年11月29日確認）"
+  "duskinAreaLabel": "群馬県"
 } as const;
 
 export default function Area_takasaki() {

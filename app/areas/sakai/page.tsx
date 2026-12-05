@@ -122,8 +122,8 @@ const PROPS = {
     {
       "brand": "おそうじ本舗",
       "official": "堺区2店・中区2店・東区1店・西区3店・南区2店・北区2店（美原区0店）",
-      "listed": 13,
-      "note": "12店が一致。当サイト掲載の堺鉄砲町店は公式店舗ページが表示されず、公式の堺区の一覧にもないため、上の店名には含めておりません",
+      "listed": 12,
+      "note": "12店とも一致",
       "sources": [
         {
           "name": "堺区",
@@ -222,8 +222,7 @@ const PROPS = {
       "href": "/areas/higashiosaka/"
     }
   ],
-  "duskinAreaLabel": "大阪府",
-  "storesNote": "（おそうじ本舗 堺鉄砲町店は公式の店舗ページが表示されず、公式の堺区の店舗一覧にもないため、ここには掲載しておりません・2026年11月30日確認）"
+  "duskinAreaLabel": "大阪府"
 } as const;
 
 export default function Area_sakai() {
