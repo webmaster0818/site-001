@@ -1134,3 +1134,10 @@ GSC実数診断:
 - 手順は 3a4681f1 と同じ: providers.json から削除、_redirects で 21194→/areas/takasaki/・21253→/areas/sakai/ 301。HONPO_HUB_NOTE 1,861→1,859。areaMap 再生成（takasaki 13→12・sakai 25→24・gunma 52→51・osaka 254→253）。高崎市・堺市ページの本舗照合「当サイト8店/13店・◯◯店は…」→「7店とも一致」「12店とも一致」・storesNote 削除
 - 件数: 全 3,509→3,507店・本舗 1,861→1,859。out 3,955→3,953 HTML・本文が変わったのは60頁（index 49）・sitemap 430 URL 不変（2店は noindex で元々除外）・lastmod 49（2026-12-05）。precheck 全項目OK。push 09:23 → CF 反映 09:3x（約15分）→ 本番 ?cb= で2店 301・TOP/brand/高崎/堺/群馬/大阪/ranking に旧店名・1,861・3,509 が0件・TOP 新値6件・brand 18件・sitemap 430。Indexing API 未送信
 - trust-audit 12/5: cleaning は NG 0・要確認は C9「guide-detail/2：34URL中 表示あり 21%」のみ＝変更なし（12/2 から guide-detail 新規作成は一時停止・回復プランで観測中）
+
+### 2026-12-05 回復プラン①の残り: 186エリアを各社公式の対応状況表に作り直し（3999ee3e）
+- 対象 targets2.tsv（186＝区120・市36・県30）。25社の対応・出張費・料金を 12/5 に各社公式で確認（raw2・調査は5グループ並列）→ coverage.tsv に追記（計 216エリア×26社）
+- gen-area-coverage.py に BATCHES "2026-12-05"（targets2.tsv）・targets2 のラベル・エリアの checkedAt＝行の確認日の最小値。apply-area-coverage.py で page.tsx 157頁を置換、[pref] の29県は AreaCoverageTable が自動で描画
+- store-summary.tsv: 186行追加＋既存行を最新 providers.json で再計算（12/3 以降の掲載外し分・計16行更新）。店舗を外したら store_summary(2).py を再実行して差し替える
+- アールクリーニング: 2台目以降 9,345→8,800円（税込9,680円）・エアコン9,800円は12/10受付までの特別価格（通常19,350円）を既存30エリアにも注記 → 12/11 に再確認
+- out: 216エリアすべてに表・旧見出し（おすすめ業者比較／各業者の詳細／料金相場）0・noindex 0・計測リンク数は本番と同じ。precheck 全項目OK。sitemap lastmod 216
