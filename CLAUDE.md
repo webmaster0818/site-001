@@ -1128,3 +1128,9 @@ GSC実数診断:
 - 公表3社未満のサービスは無し（最少 カーペット5社）→ services-detail の noindex なし
 - provider: providerExtras に localFact（同じ市の他店との違い・公式照合）17店、評価/件数を 12/5 公式値に、honpo-20147 の電話を本部番号に、honpo-17888 甲府大里（公式404）の extra を削除＝noindex（sitemap から削除）
 - sitemap lastmod 2026-12-05: 38（services 10・guide 21・provider 7）＋18。precheck 全項目OK。6a706589
+
+### 2026-12-05 朝ルーチン: 公式404の本舗2店（高崎片岡・堺鉄砲町）を掲載から外し 301（12/4 宣言の既定案）（017a3007）
+- 公式再確認（12/5 09:20 生HTML・UA 指定なし）: 店舗ページ 21194 高崎片岡・21253 堺鉄砲町とも 404（対照 21064 は 200）。一覧にも無し＝高崎市 /shop/kanto/gunma/10202/ 7店（15232・17979・18633・19751・20786・20888・20902）・堺区 /shop/kinki/osaka/27141/ 2店（19291・19462）。復活した店なし
+- 手順は 3a4681f1 と同じ: providers.json から削除、_redirects で 21194→/areas/takasaki/・21253→/areas/sakai/ 301。HONPO_HUB_NOTE 1,861→1,859。areaMap 再生成（takasaki 13→12・sakai 25→24・gunma 52→51・osaka 254→253）。高崎市・堺市ページの本舗照合「当サイト8店/13店・◯◯店は…」→「7店とも一致」「12店とも一致」・storesNote 削除
+- 件数: 全 3,509→3,507店・本舗 1,861→1,859。out 3,955→3,953 HTML・本文が変わったのは60頁（index 49）・sitemap 430 URL 不変（2店は noindex で元々除外）・lastmod 49（2026-12-05）。precheck 全項目OK。push 09:23 → CF 反映 09:3x（約15分）→ 本番 ?cb= で2店 301・TOP/brand/高崎/堺/群馬/大阪/ranking に旧店名・1,861・3,509 が0件・TOP 新値6件・brand 18件・sitemap 430。Indexing API 未送信
+- trust-audit 12/5: cleaning は NG 0・要確認は C9「guide-detail/2：34URL中 表示あり 21%」のみ＝変更なし（12/2 から guide-detail 新規作成は一時停止・回復プランで観測中）
