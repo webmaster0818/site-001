@@ -1121,3 +1121,10 @@ GSC実数診断:
 - 公開直前の公式再確認（12/3 18:5x 生HTML）: アールクリーニング 10,780/19,800/18,700・「価格凍結宣言 12月10日まで」→ 12/11以降に再確認要。ワンヒッター 10,780/18,480/18,480・12月 +3,300
 - partners.ts ダスキン area の「料金表は都道府県によりS・A・Bの3区分」→ 主要メニューは全国同額・S/A/B はハウスワイド/フロア等（表示が変わったのは review 2・ranking 5・services 3）
 - out: 本文が変わったのは41頁のみ・precheck 全項目OK・noindex 3,524 不変・計測リンク href 1,392→1,392（対象30頁は前後とも0）・sitemap lastmod 40（2026-12-03）。本番 ?cb= 30/30・sitemap 再送信・Indexing API 30/30
+
+### 2026-12-05 回復プラン②（MediaXAI「回復の道筋進めて」）: サービス詳細10頁・ガイド21本に各社の公式料金表、店舗18頁に公式照合の事実（1デプロイ）
+- 元データ: scripts/svcprice/prices-A.tsv・prices-B.tsv（25社×19サービス・各社公式の料金ページを 12/5 確認・offered/price/条件/注記/出典URL）→ `scripts/gen-service-prices.py` → app/data/servicePrices.json。最安・中央値・最高は税込額が読め単位指定のない行が3社以上のサービス（壁掛け/お掃除機能付き/浴室/キッチン/レンジフード/トイレ/洗面所）のみ。110番は除外
+- 部品 app/components/ServicePriceTable.tsx（SERVICE_PRICE_KEYS＝サービス名→キー、GUIDE_PRICE_KEYS＝ガイド slug→キー）。ServiceDetailContent の「料金相場の目安」（出典なしの幅）を置換。DiyGuideArticle は大手3社表の下に追加（21本。壁紙・玄関は該当キーなし）
+- 公表3社未満のサービスは無し（最少 カーペット5社）→ services-detail の noindex なし
+- provider: providerExtras に localFact（同じ市の他店との違い・公式照合）17店、評価/件数を 12/5 公式値に、honpo-20147 の電話を本部番号に、honpo-17888 甲府大里（公式404）の extra を削除＝noindex（sitemap から削除）
+- sitemap lastmod 2026-12-05: 38（services 10・guide 21・provider 7）＋18。precheck 全項目OK。6a706589
