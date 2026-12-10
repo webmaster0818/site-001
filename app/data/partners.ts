@@ -1098,9 +1098,10 @@ export const PARTNERS: Partner[] = [
     checkedPages: ["トップ", "ハウスクリーニング トップ", "ハウスクリーニングの特徴", "料金", "ハウスクリーニングの流れ", "よくある質問", "エアコンクリーニング・お掃除", "埋め込みエアコン", "浴室クリーニング", "キッチンクリーニング", "換気扇クリーニング", "サービス提供エリア", "ハウスクリーニング認定パートナー募集", "会社概要", "家事代行 トップ", "家事代行 料金", "家事代行 よくある質問", "家事代行 ベアーズパック（ライトB）", "ニュース（2026年12月4日・11月17日のお知らせ）"],
     confirmedAt: "2026年11月29日",
     extraTables: [KAJI_COMPARE_1209],
-    affiliateUrl: "https://px.a8.net/svt/ejp?a8mat=4B66KG+8J8BAY+4W8Q+HV7V6",
-    affiliateLabel: "ベアーズのエアコンクリーニング",
-    affiliatePixel: "https://www18.a8.net/0.gif?a8mat=4B66KG+8J8BAY+4W8Q+HV7V6",
+    // 2026-12-10 A8 s00000022841003（2,000円税抜）→ afb 15046（3,300円税込）へ差し替え（同じベアーズのエアコンクリーニング・高単価側）
+    affiliateUrl: "https://t.afi-b.com/visit.php?a=q15046l-D493051X&p=9993623k",
+    affiliateLabel: "【ベアーズ】Webで完結♪簡単申込！",
+    affiliatePixel: "https://t.afi-b.com/lead/q15046l/9993623k/D493051X",
   },
   {
     // 2026-11-18 追加（A8.net CaSy（家事代行）s00000015619002・リンクコード受領・MediaXAI）。公式サイト生HTMLで確認
