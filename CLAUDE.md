@@ -1153,3 +1153,10 @@ GSC実数診断:
 - 波及させないため据え置き: confirmedAt（タイトル【11月確認】）・prices 先頭/note・cancel・guarantee・reviewPoints。quickAnswerCheckedAt のみ 12/7。sitemap lastmod 4頁のみ 2026-12-07
 - out: 4頁以外（/review/・/scene/moving-aircon/・guide-detail 4本・/services/aircon/・TOP・他 review 4頁）は本番と本文一致。計測リンク href/1x1 は4頁とも前後同数。precheck 全項目OK。push 00:14 → 本番 00:17 ?cb= で4頁とも build と一致・sitemap 4件 12-07。Indexing は親がまとめて送信
 - 差分メモ: workspace/growth/ukezara-serp/2026-12-07/cleaning.md
+
+### 2026-12-10 朝ルーチン: キャプチャの既定案A（12/6 宣言）＝おそうじ本舗だけ個別日付・共通10社を撮り直し（860800f4）
+- **capture-date.ts**: SHARED_DATE_SLUGS から osoujihonpo を外した（10社）。`CAPTURE_DATE_JA`（エリア216頁・StoreShotNote のまとめ注記で使用）は本舗の日付が違うとき「2026年12月10日、おそうじ本舗は2026年11月1日」と併記。1社分の出典（TOP の大手ブランド3枠・services の COMPANIES 行・/company/[id]/）は新しい `captureDateJaFor(slug or 画像パス)` で各社の captured_at。エリア頁のファイルは触っていない（別セッションの回復作業と重ならないように）
+- **撮影（12/10 09:29〜09:31）**: /tmp/cl1210/cap.mjs＝リポの cap.mjs から `--user-agent` と `Network.setUserAgentOverride` を外し、`--use-mock-keychain --password-store=basic`・計測ドメイン（felmat/a8/moshimo/rentracks/afi-b 等）を Network.setBlockedURLs で遮断。共通10社（kajitaku・osoujikakumei・duskin・tokyogas・bears・sanikleen・osoji-master・azuma・kurashi-saison・edion）は全社取得・目視でブロック画面/ポップアップなし。duskin・sanikleen・osoji-master は webp が前回とバイト一致（見た目の変化なし）。captured_at は10社とも 2026-12-10
+- 本舗は撮っていない（既定案どおり 11/1 のまま）。参考：12/10 09:29 に curl（既定 UA）で https://www.osoujihonpo.com/ が 200（12/6 は CloudFront 403）＝次の月次で偽 UA なしの撮影を試せる
+- out: 計測リンク 1,890→1,890・precheck 全項目OK・noindex 3,523。sitemap は変えていない（画像の日付だけの変更）。リポの cap.mjs / cap-click.mjs の偽 UA は未修正（月次の手順変更は別途）
+- 点検 C3（/review/minimaid/「1時間あたりに直した料金（当サイト計算）」）: 公式料金表 12/10 の 8,712・13,035・10,428・18,810・16,830・20,790 円と一致し、割り算も正しい（4,356・5,214・5,214・6,270・5,610・6,930）＝計算方法の明示で体験の主張ではない＝誤検知（変更なし）
