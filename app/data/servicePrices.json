@@ -45,11 +45,11 @@
     "href": "/review/r-cleaning/",
     "price": "9,800円（税込10,780円）",
     "unit": "ノーマルエアコン1台目",
-    "notes": "特別価格（12月10日までの受付）。通常価格19,350円（税込）。2台目以降8,800円（税込9,680円）/台。対象エリア内は出張費無料（エリア外3,000円〜）",
+    "notes": "特別価格（12月20日までの受付）。通常価格19,350円（税込）。2台目以降8,800円（税込9,680円）/台。対象エリア内は出張費無料（エリア外3,000円〜）",
     "sources": [
      "https://www.r-cleaning.com/air-conditioner/"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2026-12-11",
     "taxIn": 10780,
     "market": false
    },
@@ -289,7 +289,7 @@
    }
   ],
   "companies": 20,
-  "checkedAt": "2026-12-05",
+  "checkedAt": "2026-12-11",
   "stats": {
    "n": 12,
    "min": 9800,
@@ -382,11 +382,11 @@
     "href": "/review/r-cleaning/",
     "price": "17,000円（税込18,700円）",
     "unit": "お掃除機能付きエアコン1台",
-    "notes": "特別価格（12月10日までの受付）。通常価格24,750円（税込）",
+    "notes": "特別価格（12月20日までの受付）。通常価格24,750円（税込）",
     "sources": [
      "https://www.r-cleaning.com/air-conditioner/"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2026-12-11",
     "taxIn": 18700,
     "market": false
    },
@@ -574,7 +574,7 @@
    }
   ],
   "companies": 19,
-  "checkedAt": "2026-12-05",
+  "checkedAt": "2026-12-11",
   "stats": {
    "n": 14,
    "min": 6600,
