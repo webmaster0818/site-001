@@ -107,35 +107,35 @@ const BRAND_GUIDE: Record<
         q: "おそうじ革命の料金はいくらですか？",
         a: "公式の料金ページの全国一律価格（税込）は、エアコン（壁掛け・お掃除機能なし）9,980円、お掃除機能付き18,700円、キッチン・レンジフード・浴室が各17,930円、トイレ・洗面所が各8,250円です。エアコンの2台目以降は1台につき最大2,000円引き（お掃除機能なし7,980円〜・お掃除機能付き16,700円〜）と公式のエアコンクリーニングのページに記載されています。",
         src: "https://www.osoujikakumei.jp/price/",
-        checked: "2026-12-04",
+        checked: "2026-12-14",
       },
       {
         q: "追加料金や駐車場代はかかりますか？",
         a: "公式のよくある質問に「当ホームページに記載の料金以外に、別途料金や追加料金がかかることはございません」「駐車料金はご請求しません」と記載されています。",
         src: "https://www.osoujikakumei.jp/support/faq/",
-        checked: "2026-12-04",
+        checked: "2026-12-14",
       },
       {
         q: "キャンセル料はかかりますか？",
         a: "公式のよくある質問には、作業日の2日前までのキャンセルは無料、前日は作業料金の50%、当日は100%と記載されています。",
         src: "https://www.osoujikakumei.jp/support/faq/",
-        checked: "2026-12-04",
+        checked: "2026-12-14",
       },
       {
         q: "土日祝は料金が変わりますか？",
         a: "公式のよくある質問に「年末年始を除き、土日祝日も営業しております。料金は変わりません」と記載されています。",
         src: "https://www.osoujikakumei.jp/support/faq/",
-        checked: "2026-12-04",
+        checked: "2026-12-14",
       },
       {
         q: "作業中の事故に備えた保険はありますか？",
         a: "公式のよくある質問に「損害賠償保険に加入しております」と記載されています。例外として、製造から10年以上のエアコン、7年以上の洗濯機は補償の対象外です。",
         src: "https://www.osoujikakumei.jp/support/faq/",
-        checked: "2026-12-04",
+        checked: "2026-12-14",
       },
       {
         q: "近くの店舗はどう探せばよいですか？",
-        a: "このページの「都道府県から探す」で都道府県を選ぶと、当サイトが公式サイトで所在を確認した店舗の一覧に移動します。公式の全国店舗一覧でも店舗名・地域名から探せます。公式サイトには「全国の各エリアに対応しています（一部を除く）」と記載されています。",
+        a: "このページの「都道府県から探す」で都道府県を選ぶと、当サイトが公式サイトで所在を確認した店舗の一覧に移動します。公式の全国店舗一覧でも店舗名・地域名から探せます。公式サイトには「全国の各エリアに対応しています（一部を除く）」と記載されています。公式のよくある質問には「サービス対象外の地域でも対応が可能な場合がございます」とあり、近くに店舗が見当たらない場合も相談できます（よくある質問・2026-12-14確認）。",
         src: "https://www.osoujikakumei.jp/locations/",
         checked: "2026-11-04",
       },
@@ -143,19 +143,19 @@ const BRAND_GUIDE: Record<
         q: "おそうじ革命の予約・申し込みはどうすればよいですか？",
         a: "公式サイトの専用フォームか電話（0120-963-933）で申し込みます。公式「初めての方へ」の流れは、お問い合わせ→料金の案内（内容により無料の訪問見積り）→予約確定→作業当日の再確認→作業→仕上がりを確認して支払い、です。予約は依頼日から半年先までが目安で、対応する決済方法は店舗により異なります。",
         src: "https://www.osoujikakumei.jp/support/first-time",
-        checked: "2026-12-04",
+        checked: "2026-12-14",
       },
       // 2026-12-04: 「おそうじ革命 口コミ／評判」上位（asahieito・mynavi）は割引を具体的に書いているのに、このページには割引の答えが無かった
       {
         q: "おそうじ革命に割引・キャンペーンはありますか？",
         a: "公式サイトには、エアコンの2台目以降は1台につき最大2,000円引き、キッチン・レンジフード・浴室などの対象の水回りメニューと同時に注文するとエアコンクリーニングが2,000円引き（受付2027年3月31日まで・作業は4月30日まで・公式サイトの対象見積りフォームからの注文のみ。電話・店舗への直接注文・定期清掃は対象外）、12歳以下の子と同居または妊娠中の方は注文総額から3%OFFの子育て支援割（予約時の申告が必要）が掲載されています。併用については、キャンペーンのページは「その他の割引との併用はできません」、子育て支援割のページは「他の割引とも併用が可能」と記載が異なるため、予約時にご確認ください。",
         src: "https://www.osoujikakumei.jp/news/archives/201",
-        checked: "2026-12-04",
+        checked: "2026-12-14",
       },
       // 2026-11-14: 「おそうじ革命 口コミ／評判」の上位（みん評・比較サイト）は第三者の評価を出しているのに、このページには評判の答えが無かった。出典を開いて確認できた数値だけを書く
       {
         q: "おそうじ革命の口コミ・評判は？",
-        a: "第三者の調査では、オリコン顧客満足度調査「2026年 ハウスクリーニング」（調査期間 2025年12月4日〜22日・回答5,211人・13社）で、おそうじ革命は総合3位（79.4点・おそうじ本舗と同点）、評価項目「コストパフォーマンス」は4位（79.6点）です。公式サイトは「2020〜2025年 オリコン顧客満足度調査 ハウスクリーニング コストパフォーマンス第1位」と掲示しています（2026年版のコストパフォーマンス1位はアイ・コーポレーション）。公式トップには「店舗全体のGoogle口コミ平均4.9」と記載があり、各店舗の公式ページに利用者の声が載っています（公式トップ・2026-11-14確認）。当サイト独自の口コミ・評価は掲載していません。",
+        a: "第三者の調査では、オリコン顧客満足度調査「2026年 ハウスクリーニング」（調査期間 2025年12月4日〜22日・回答5,211人・13社）で、おそうじ革命は総合3位（79.4点・おそうじ本舗と同点）、評価項目「コストパフォーマンス」は4位（79.6点）です。公式サイトは「2020〜2025年 オリコン顧客満足度調査 ハウスクリーニング コストパフォーマンス第1位」と掲示しています（2026年版のコストパフォーマンス1位はアイ・コーポレーション）。公式トップには「店舗全体のGoogle口コミ平均4.9」と記載があり、各店舗の公式ページに利用者の声が載っています（公式トップ・2026-11-14確認）。別の第三者調査「GMO顧客満足度ランキング」（GMOリサーチ&AI・調査期間 2025年7月28日〜9月8日・調査対象者4,324名）では、おそうじ革命は総合6位（51.40点）・コストパフォーマンス1位（70.62点）と、同社のコラムに掲載されています（2026-12-14確認）。調査によって順位が違うため、どちらか一方だけで判断しないことをおすすめします。当サイト独自の口コミ・評価は掲載していません。",
         src: "https://life.oricon.co.jp/rank-house-cleaning/",
         checked: "2026-11-14",
       },
@@ -344,7 +344,8 @@ export default async function BrandPage({ params }: { params: Promise<{ brand: s
               {brand === "osoujikakumei" && (
                 <li>
                   ・評判（第三者の調査）: オリコン顧客満足度調査「2026年 ハウスクリーニング」で<strong>総合3位（79.4点）</strong>・コストパフォーマンス4位（79.6点）。公式サイトの「コストパフォーマンス6年連続第1位」は2020〜2025年の結果です（
-                  <a href="https://life.oricon.co.jp/rank-house-cleaning/" target="_blank" rel="noopener noreferrer" className="underline text-primary">オリコン</a>・2026-11-14確認）。
+                  <a href="https://life.oricon.co.jp/rank-house-cleaning/" target="_blank" rel="noopener noreferrer" className="underline text-primary">オリコン</a>・2026-11-14確認）。GMO顧客満足度ランキング（2025年7〜9月調査）では総合6位・コストパフォーマンス1位（
+                  <a href="https://r-portal.gmo-research.ai/ranking/columns/about-osoujikakumei/" target="_blank" rel="noopener noreferrer" className="underline text-primary">GMOリサーチ&amp;AI</a>・2026-12-14確認）。
                   <a href="#faq" className="underline text-primary">口コミの確認先</a>
                 </li>
               )}
@@ -388,7 +389,7 @@ export default async function BrandPage({ params }: { params: Promise<{ brand: s
               {brand === "osoujikakumei" && (
                 <li>
                   ・割引: エアコン2台目以降は1台につき最大2,000円引き。水回りメニューと同時注文でエアコン2,000円引き（2027年3月31日受付分まで・公式の対象見積りフォーム限定）、子育て支援割3%OFFもあります（併用の可否は公式の記載が分かれるため予約時に確認。
-                  <a href="https://www.osoujikakumei.jp/news/archives/201" target="_blank" rel="noopener noreferrer" className="underline text-primary">公式</a>・2026-12-04確認）。
+                  <a href="https://www.osoujikakumei.jp/news/archives/201" target="_blank" rel="noopener noreferrer" className="underline text-primary">公式</a>・2026-12-14確認）。
                   <a href="/review/osoujikakumei/" className="underline text-primary">割引と条件の詳細</a>
                 </li>
               )}
@@ -462,6 +463,8 @@ export default async function BrandPage({ params }: { params: Promise<{ brand: s
             </ol>
             <ul className="text-sm text-ink-soft leading-relaxed mt-3 space-y-1">
               <li>・予約は依頼日から半年先までが目安。翌日の予約も空き状況しだい</li>
+              {/* 2026-12-14: 「おそうじ革命 口コミ／評判」上位3件がそろって「予約が取りにくい」を挙げていたため、公式FAQの答えを1行 */}
+              <li>・予約の取りやすい時期：公式FAQは「比較的9～10月、1～2月のご予約が取りやすい傾向」。エアコンは冷房を使う6〜8月が大変混み合うと記載</li>
               <li>・作業日前日などの事前連絡は行っていない（公式FAQ）</li>
               <li>・支払い：一般家庭は現金・クレジットカード・電子マネー・交通系IC・各種ポイント（PayPayなどのバーコード決済にも対応と記載）。対応する決済方法は店舗により異なるため事前に確認が必要</li>
               <li>・最低出張料金は7,700円（作業料金がこれを下回る場合は差額を請求）。夕方〜夜の作業は時間外料金がかかる場合あり</li>
@@ -470,7 +473,7 @@ export default async function BrandPage({ params }: { params: Promise<{ brand: s
               出典：
               <a href="https://www.osoujikakumei.jp/support/first-time" className="underline" target="_blank" rel="noopener noreferrer">おそうじ革命「初めての方へ」</a>・
               <a href="https://www.osoujikakumei.jp/support/faq/" className="underline" target="_blank" rel="noopener noreferrer">よくある質問</a>・
-              <a href="https://www.osoujikakumei.jp/price/" className="underline" target="_blank" rel="noopener noreferrer">料金</a>（2026年12月4日確認）
+              <a href="https://www.osoujikakumei.jp/price/" className="underline" target="_blank" rel="noopener noreferrer">料金</a>（2026年12月14日確認）
             </p>
           </div>
         </section>
