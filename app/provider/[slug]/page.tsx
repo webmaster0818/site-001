@@ -4,6 +4,7 @@ import { SITE_OPEN_GRAPH, SITE_TWITTER } from "../../siteOpenGraph";
 import providers from "../../data/providers.json";
 // CTR実験(2026-09-11開始): GSC表示上位50店のみtitle/descに比較フックを追加。2週間で判定→全展開or撤収
 import KakumeiAffiliateCTA from "../../components/KakumeiAffiliateCTA";
+import HonpoAffiliateCTA from "../../components/HonpoAffiliateCTA";
 import { prefPageHref } from "../../components/areaIndexData";
 import areaMap from "../../data/areaMap.json";
 import { BRAND_PRICES } from "../../data/brandPrices";
@@ -390,6 +391,7 @@ export default async function ProviderPage({ params }: { params: Promise<{ slug:
       )}
 
       {p.brand === "kakumei" && <KakumeiAffiliateCTA variant="text2" />}
+      {p.brand === "honpo" && <HonpoAffiliateCTA />}
 
       <section className="card mb-8">
         <div className="card-body">

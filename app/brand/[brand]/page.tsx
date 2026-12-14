@@ -2,6 +2,7 @@ import { PartnerShot, StoreBrandShot } from "../../components/CompanyShot";
 import type { Metadata } from "next";
 import providers from "../../data/providers.json";
 import KakumeiAffiliateCTA from "../../components/KakumeiAffiliateCTA";
+import HonpoAffiliateCTA from "../../components/HonpoAffiliateCTA";
 import { prefPageHref } from "../../components/areaIndexData";
 import { withPageSocial } from "../../siteOpenGraph";
 import { BRAND_PRICES, KAKUMEI_HUB_PRICES } from "../../data/brandPrices";
@@ -444,6 +445,7 @@ export default async function BrandPage({ params }: { params: Promise<{ brand: s
           </p>
         )}
         {brand === "osoujikakumei" && <KakumeiAffiliateCTA variant="text1" banner />}
+        {brand === "osoujihonpo" && <HonpoAffiliateCTA banner />}
       </section>
 
       {brand === "osoujikakumei" && (
