@@ -340,6 +340,23 @@ export default function CompanyPageClient({ id }: { id: string }) {
           );
         })()}
 
+        {/* 東京ガス＝afb 15270（2026-12-23）。リンクと計測画像は発行コードのまま */}
+        {id === "4" && (
+          <section className="bg-white rounded-lg shadow-sm p-6 mt-8 text-center">
+            <a
+              href="https://t.afi-b.com/visit.php?a=R15270v-A498378f&p=9993623k"
+              rel="sponsored nofollow noopener"
+              target="_blank"
+              className="inline-block rounded-lg bg-amber-600 px-6 py-3 text-sm md:text-base font-bold text-white hover:bg-amber-700 transition"
+            >
+              東京ガスのハウスクリーニング
+            </a>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img width={1} height={1} src="https://t.afi-b.com/lead/R15270v/9993623k/A498378f" alt="" style={{ border: "none" }} />
+            <p className="mt-2 text-[11px] text-gray-500">PR・東京ガスのハウスクリーニング公式サイトへ移動します。対応エリアは東京・神奈川・埼玉・千葉と群馬・茨城の一部です。</p>
+          </section>
+        )}
+
         {/* 同じカテゴリの掲載業者 */}
         {Object.keys(COMPANY_DATA).some((k) => k !== id && COMPANY_DATA[k].categorySlug === company.categorySlug) && (
           <section className="bg-white rounded-lg shadow-sm p-6 mt-8">
