@@ -37,6 +37,7 @@ export type Partner = {
   affiliateLabel?: string; // 計測リンクのテキスト(felmat指定文言・改変不可)
   affiliatePixel?: string; // インプレッション計測用1x1画像(必須)
   extraAffiliates?: { href: string; label: string; pixel: string; note?: string }[]; // 同じ会社の別プラン用の計測リンク（ASP提供の文言・1x1をそのまま使う）
+  affiliateByCategory?: Record<string, { url: string; label: string; pixel: string }>; // /services/<category>/ だけ別プログラムのリンクを出す（サービス対象が違う案件）
   extraAffiliatesHeading?: string; // extraAffiliates の小見出し（無ければ「時間パックで申し込む場合」）
   banner?: { href: string; img: string; width: number; height: number; pixel?: string }; // バナー(あれば検証ページに併設)。pixel=A8等でバナー別に計測画像がある場合
   // 2026-10-09 追加: 検証ページ固有の情報(すべて公式の生HTMLで確認したもののみ)
@@ -1200,6 +1201,13 @@ export const PARTNERS: Partner[] = [
     affiliateUrl: "https://t.afi-b.com/visit.php?a=q15046l-D493051X&p=9993623k",
     affiliateLabel: "【ベアーズ】Webで完結♪簡単申込！",
     affiliatePixel: "https://t.afi-b.com/lead/q15046l/9993623k/D493051X",
+    // 2026-12-23 A8 s00000022841002（水回りのハウスクリーニング・2,000円税抜・同日承認）。エアコンの afb 15046 とは対象サービスが別のため併設。提供コードのまま
+    extraAffiliatesHeading: "水まわりのハウスクリーニングを申し込む場合",
+    extraAffiliates: [{ href: "https://px.a8.net/svt/ejp?a8mat=4BGO4M+403JJU+4W8Q+C2O5E", label: "ハウスクリーニング ベアーズ", pixel: "https://www12.a8.net/0.gif?a8mat=4BGO4M+403JJU+4W8Q+C2O5E" }],
+    affiliateByCategory: {
+      bathroom: { url: "https://px.a8.net/svt/ejp?a8mat=4BGO4M+403JJU+4W8Q+C2O5E", label: "ハウスクリーニング ベアーズ", pixel: "https://www12.a8.net/0.gif?a8mat=4BGO4M+403JJU+4W8Q+C2O5E" },
+      kitchen: { url: "https://px.a8.net/svt/ejp?a8mat=4BGO4M+403JJU+4W8Q+C2O5E", label: "ハウスクリーニング ベアーズ", pixel: "https://www12.a8.net/0.gif?a8mat=4BGO4M+403JJU+4W8Q+C2O5E" },
+    },
   },
   {
     // 2026-11-18 追加（A8.net CaSy（家事代行）s00000015619002・リンクコード受領・MediaXAI）。公式サイト生HTMLで確認
@@ -2198,10 +2206,10 @@ export const PARTNERS: Partner[] = [
     checkedPages: ["トップ", "ニコッとプラン特設ページ", "サービス一覧", "ニコッとプラン", "サンキュープラン", "エアコンクリーニング", "浴室クリーニング", "キッチンクリーニング", "トイレクリーニング", "洗面所クリーニング", "対応エリア一覧", "加盟店一覧", "よくある質問", "私たちについて", "特定商取引法に基づく表記"],
     confirmedAt: "2026年12月14日",
     // 2026-12-14 A8 s00000027901001（websiteId 030）提供コード。href・pixel は改変なし（リンク文言のみ変更・上記コメント参照）
-    affiliateUrl: "https://px.a8.net/svt/ejp?a8mat=4BGO4M+4FKTA2+5ZAA+5YJRM",
+// 2026-12-23 A8 s00000027901001（4,500円）→ もしも 7744（7,500円・クリーンナビ 699734）へ差し替え（同じおそうじニコッと・高単価側）。href・計測画像は提供コードのまま（先頭に https: を付加）、文言は（自由テキスト）の原稿
+    affiliateUrl: "https://af.moshimo.com/af/c/click?a_id=5984751&p_id=7744&pc_id=22453&pl_id=96545",
     affiliateLabel: "【おそうじニコッと】",
-    affiliatePixel: "https://www12.a8.net/0.gif?a8mat=4BGO4M+4FKTA2+5ZAA+5YJRM",
-    banner: { href: "https://px.a8.net/svt/ejp?a8mat=4BGO4M+4FKTA2+5ZAA+5ZEMP", img: "https://www20.a8.net/svt/bgt?aid=261118246268&wid=030&eno=01&mid=s00000027901001005000&mc=1", width: 300, height: 250, pixel: "https://www14.a8.net/0.gif?a8mat=4BGO4M+4FKTA2+5ZAA+5ZEMP" },
+    affiliatePixel: "https://i.moshimo.com/af/i/impression?a_id=5984751&p_id=7744&pc_id=22453&pl_id=96545",
   },
 ];
 

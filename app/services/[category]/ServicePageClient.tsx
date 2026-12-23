@@ -92,7 +92,7 @@ export default function ServicePageClient({ category }: { category: string }) {
         key: p.slug, name: p.name, href: `/review/${p.slug}/`, image: hasCap(p.slug) ? `/images/partners/${p.slug}.webp` : "",
         caption: hasCap(p.slug) ? `出典：${p.name} 公式サイト（${jp(capAt(p.slug))}時点）` : "", area: p.area,
         priceText: pr ? `${pr.menu} ${pr.price}` : `${categoryInfo?.title ?? "このサービス"}の料金は検証ページでご確認ください`, price: pr ? yen(pr.price) : NaN, features: [p.company],
-        pr: p.affiliateUrl ? { url: p.affiliateUrl, label: p.affiliateLabel ?? `${p.name}の公式サイトへ`, pixel: p.affiliatePixel } : undefined,
+        pr: p.affiliateByCategory?.[category] ? p.affiliateByCategory[category] : p.affiliateUrl ? { url: p.affiliateUrl, label: p.affiliateLabel ?? `${p.name}の公式サイトへ`, pixel: p.affiliatePixel } : undefined,
         company: COMPANY_PAGE[p.slug],
       };
     }),
