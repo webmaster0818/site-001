@@ -44,7 +44,7 @@ export const BRAND_PRICES: Record<string, { checkedAt: string; rows: BrandPriceR
 // checkedAt はブランドハブ（/brand/osoujikakumei/）の表示だけで使う（OosoujiPriceAnswer は rows のみ参照）
 const KAKUMEI_PRICE_URL = "https://www.osoujikakumei.jp/price/";
 export const KAKUMEI_HUB_PRICES: { checkedAt: string; rows: BrandPriceRow[]; notes: string[] } = {
-  checkedAt: "2026-12-14",
+  checkedAt: "2026-12-24",
   rows: [
     ["エアコン（壁掛け・お掃除機能なし）", "9,980円／台", KAKUMEI_PRICE_URL],
     ["エアコン（壁掛け・お掃除機能付き）", "18,700円／台", KAKUMEI_PRICE_URL],
