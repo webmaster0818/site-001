@@ -199,13 +199,13 @@
    {
     "company": "フォーエル",
     "href": "/review/four-l/",
-    "price": "1台目 11,000円（税込）",
+    "price": "1台目 12,000円（税込）",
     "unit": "家庭用壁掛け（ノーマルタイプ・横幅1m迄・お掃除機能なし）",
-    "notes": "キャンペーン価格（期間記載なし）。通常料金12,000円（税込）。2台目以降9,000円（税込）／台。抗菌・防カビコート+2,000円。サイドファン付き+5,000円",
+    "notes": "2台目以降10,000円（税込）／台（公式の「キャンペーン料金」欄・期間記載なし）。抗菌・防カビコート+2,000円。サイドファン付き+5,000円",
     "sources": [
      "https://www.4l-japan.com/ac.html"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2026-12-24",
     "taxIn": null,
     "market": false
    },
@@ -313,19 +313,6 @@
     "market": false
    },
    {
-    "company": "フォーエル",
-    "href": "/review/four-l/",
-    "price": "1台目 16,000円（税込）",
-    "unit": "フィルターお掃除機能付きエアコン",
-    "notes": "キャンペーン価格（期間記載なし）。通常料金18,000円（税込）。2台目以降14,000円（税込）／台",
-    "sources": [
-     "https://www.4l-japan.com/ac.html"
-    ],
-    "checkedAt": "2026-12-05",
-    "taxIn": 16000,
-    "market": false
-   },
-   {
     "company": "ハートクリーニング",
     "href": "/review/heart-cleaning/",
     "price": "17,380円（税込）",
@@ -336,6 +323,19 @@
     ],
     "checkedAt": "2026-12-05",
     "taxIn": 17380,
+    "market": false
+   },
+   {
+    "company": "フォーエル",
+    "href": "/review/four-l/",
+    "price": "1台目 18,000円（税込）",
+    "unit": "フィルターお掃除機能付きエアコン",
+    "notes": "2台目以降16,000円（税込）／台（公式の「キャンペーン料金」欄・期間記載なし）",
+    "sources": [
+     "https://www.4l-japan.com/ac.html"
+    ],
+    "checkedAt": "2026-12-24",
+    "taxIn": 18000,
     "market": false
    },
    {
