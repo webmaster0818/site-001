@@ -1210,3 +1210,8 @@ GSC実数診断:
 - 無作為の抜き取り: noindex 店舗 50本中17本が除外済み／エリア 25本中15本が未登録で、15本とも作り直し後のクロールなし。12/5 以降に読まれた6本はすべて登録
 - 詳細と A/B（A 1/13 まで観測延長＋未クロールのエリアに Indexing 1日10本〔推〕／B 未登録エリアを noindex）は workspace/growth/cleaning-gsc-drop-20261207.md。sitemap-noindex.xml は残す
 - thin-audit の 🚨 は急落判定の継続。12/24 から平均の窓が 11/22 以降だけになり消える見込み（回復ではない）
+
+### 2026-12-24 朝ルーチン: /review/osouji-nikotto/ キッチンのオプション「収納内部・表面 3,300円」を追記／点検2件は誤検知／アールクリーニングの期限を確認
+- **おそうじニコッと公式（osoujinikotto.site・12/24 09:2x・200）**: /service/kitchen-cleaning/＝壁面 3,300・天板 1,100・収納内部・表面 3,300・魚焼きグリル 5,500・床面 3,300〜（広さによる）。他メニュー（エアコン・浴室・トイレ・洗面所・2プラン）と特商法の金額も partners.ts と一致。⚠️ 特設ページは osoujinikottolivelife.com（www なし）だと名前解決できず、**www.osoujinikottolivelife.com は 200**（12/18 の「応答なし」はこのため）
+- 点検: /provider/honpo-21429/ C5＝「公式クチコミ 0件（2026-11-07 時点）」を件数・確認日・出典つきで本文に掲載。/review/minimaid/ C3＝公式の時間別料金を時間で割った値で計算の元も明記 → どちらも誤検知
+- アールクリーニング（r-cleaning.com/air-conditioner/ 12/24）＝「12月31日までの受付」9,680円・2台目 9,350円・お掃除機能付き 18,700円（税込）。金額は同じで期限だけ延長。「12月20日までの受付」の一括置換の対象は app/data/areaCoverage.json（216件＝エリア216頁）と app/data/servicePrices.json（2件＝guide-detail 3頁）。partners.ts の記述は履歴として日付つき＝置換しない
