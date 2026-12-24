@@ -67,15 +67,15 @@ const BRAND_GUIDE: Record<
     faq: [
       {
         q: "おそうじ本舗の料金はいくらですか？",
-        a: "公式サイトの通常価格（税込）は、エアコン（壁掛け・お掃除機能なし）14,300円／台（2台以上の注文は12,100円／台）、キッチン・浴室・レンジフードが各19,800円／式、トイレ9,900円／式です。期間限定のキャンペーン価格が別に表示されることがあります。",
-        src: "https://www.osoujihonpo.com/house-cleaning/kitchen/kitchen/",
-        checked: "2026-10-26",
+        a: "公式サイトの通常価格（税込）は、エアコン（壁掛け・お掃除機能なし）14,300円／台（2台以上の注文は12,100円／台）、お掃除機能付き24,200円／台（2台以上は22,000円／台）、キッチン・浴室・レンジフードが各19,800円／式、トイレ9,900円／式です。複数箇所をまとめるセット料金と、2026年内の作業を対象にした大掃除キャンペーンのセット価格もあります（このページの「大掃除キャンペーン」の表を参照）。",
+        src: "https://www.osoujihonpo.com/house-cleaning/faq/price_payment/",
+        checked: "2026-12-24",
       },
       {
         q: "追加料金がかかるのはどんな場合ですか？",
-        a: "公式サイトの各サービスページには、特殊な汚れ・強い汚れ・追加範囲は0.5㎡ごとに3,300円（税込）の追加費用がかかると記載されています。オプション（コーティング等）も別料金です。見積もりの際に総額をご確認ください。",
-        src: "https://www.osoujihonpo.com/house-cleaning/water/bathroom/",
-        checked: "2026-10-26",
+        a: "公式サイトの各サービスページには、特殊な汚れ・強い汚れ・追加範囲は0.5㎡ごとに3,300円（税込）の追加費用がかかると記載されています。オプション（コーティング等）も別料金です。公式のよくある質問では、出張料金は基本的にかからず、遠方の場合の交通費と、駐車スペースがない場合の駐車料金が必要になる場合があるとされています。見積もりの際に総額をご確認ください。",
+        src: "https://www.osoujihonpo.com/house-cleaning/faq/price_payment/",
+        checked: "2026-12-24",
       },
       {
         q: "近くの店舗はどう探せばよいですか？",
@@ -85,16 +85,47 @@ const BRAND_GUIDE: Record<
       },
       {
         q: "作業中の事故に備えた保険はありますか？",
-        a: "公式のよくある質問に「万一に備えて責任保険に加入しております」「補償期間は作業後30日間です」と記載されています。",
+        a: "公式のよくある質問に「万一に備えて責任保険に加入しております」「補償期間は作業後30日間です」と記載されています。製造から9年以上経過したエアコン・換気扇・浴室乾燥機は、サービスを断る場合や保証できない可能性があると大掃除キャンペーンのページに記載されています。",
         src: "https://www.osoujihonpo.com/house-cleaning/faq/service/",
-        checked: "2026-10-26",
+        checked: "2026-12-24",
       },
       // 2026-10-28: 「おそうじ本舗」の検索で知りたいことのうち、問い合わせ先がページに無かったため追加（公式店舗ページの記載）
       {
         q: "おそうじ本舗の電話番号（問い合わせ先）は？",
-        a: "依頼・見積もりは各店舗のフリーダイヤルが窓口です（番号は公式の各店舗ページに記載）。公式の店舗ページには「上記の電話番号へ通話できない場合は、店舗の携帯電話か本部フリーダイヤル（0120-24-1000 ※年末年始を除き平日・土日祝問わず9:00～18:00）へ」と記載されています。",
+        a: "依頼・見積もりは各店舗のフリーダイヤルが窓口です（番号は公式の各店舗ページに記載）。公式の店舗ページには「上記の電話番号へ通話できない場合は、店舗の携帯電話か本部フリーダイヤル（0120-24-1000 ※年末年始を除き平日・土日祝問わず9:00～18:00）へ」と記載されています。2026年の年末は12月26日（土）17時が電話の最終受付で、2027年1月4日（月）9時に再開します。",
         src: "https://www.osoujihonpo.com/shop/detail/20047/",
-        checked: "2026-10-28",
+        checked: "2026-12-24",
+      },
+      // 2026-12-24: 「おそうじ本舗 口コミ／評判」上位が答えていてこのページに無かった項目（年末年始・キャンセル・支払い・立ち会い・予約時期・人数）。すべて公式の記載
+      {
+        q: "おそうじ本舗は年末年始も営業していますか？",
+        a: "公式のお知らせ（2026年12月17日）では、電話での見積もり・問い合わせ窓口を2026年12月26日（土）から2027年1月4日（月）8時59分まで休業し、最終受付は12月26日（土）17時、営業開始は1月4日（月）9時とされています。休業期間中に公式サイトから送った見積もり依頼・問い合わせへの返信は、1月4日以降に順次行うと記載されています。各店舗が年末年始に作業を行うかどうかはお知らせに記載がないため、依頼する店舗にご確認ください。",
+        src: "https://www.osoujihonpo.com/info/news/2026-1217-01/",
+        checked: "2026-12-24",
+      },
+      {
+        q: "おそうじ本舗のキャンセル料はいつからかかりますか？",
+        a: "公式のよくある質問では、見積もり後でもキャンセルは可能で、作業日前3日以内のキャンセルは料金が発生する場合があるとされています。金額は記載されていないため、予約時に担当店舗へご確認ください。",
+        src: "https://www.osoujihonpo.com/house-cleaning/faq/estimate_application/",
+        checked: "2026-12-24",
+      },
+      {
+        q: "おそうじ本舗の支払い方法は？",
+        a: "作業後に現金・クレジットカード・電子決済（楽天ペイ）で支払います。クレジットカード・電子決済は一部対応できない店舗があるため、事前に店舗へ確認するよう案内されています。",
+        src: "https://www.osoujihonpo.com/campaign/yearend-oosouji/",
+        checked: "2026-12-24",
+      },
+      {
+        q: "おそうじ本舗は何日前までに予約すればよいですか？",
+        a: "公式サイトから申し込む場合は、希望日の3営業日前までの依頼が勧められています。急ぎの場合は、申し込みの前に電話か問い合わせフォームで相談する案内です。エアコンクリーニングの繁忙期は5月中旬〜9月上旬頃と11月中旬〜12月中旬と記載されています。",
+        src: "https://www.osoujihonpo.com/house-cleaning/faq/service/",
+        checked: "2026-12-24",
+      },
+      {
+        q: "作業中の立ち会いは必要ですか？スタッフは何人で来ますか？",
+        a: "作業中の立ち会いは不要で、外出もできます。作業開始時の内容・最終見積もりの確認と、終了時の仕上がり確認・支払いの際は立ち会いが必要です。スタッフは通常1名で、日程や作業内容、店舗によって2名以上の場合もあります。女性スタッフの希望は、担当店舗か近隣の店舗に在籍していれば対応できるとされています。",
+        src: "https://www.osoujihonpo.com/house-cleaning/faq/customer_reparation/",
+        checked: "2026-12-24",
       },
     ],
   },
@@ -203,6 +234,33 @@ const BRAND_GUIDE: Record<
 
 // 2026-11-16: ダスキンハブの料金表を公式（sm000010/70/80/90/100/170）で再確認し全行一致。表示日はハブだけ更新（BRAND_PRICES.duskin.checkedAt は店舗ページ1,197頁に出るため据え置き）
 const DUSKIN_HUB_CHECKED = "2026-11-16";
+
+// 2026-12-24: おそうじ本舗ハブの料金表を公式の各サービスページで再確認し全6行一致。表示日はハブだけ更新（BRAND_PRICES.honpo.checkedAt は店舗ページに出るため据え置き）
+const HONPO_HUB_CHECKED = "2026-12-24";
+
+// 2026-12-24: 標準料金の表（6行）に無いメニューと通年セットの公式料金（税込）。ハブだけに出す
+const HONPO_MORE_PRICES: [string, string, string][] = [
+  ["洗面台", "9,350円／式（浴室とのセット 28,050円）", "https://www.osoujihonpo.com/house-cleaning/water/lavatory/"],
+  ["浴室乾燥機", "11,000円／式（浴室とのセット 27,500円）", "https://www.osoujihonpo.com/campaign/yearend-oosouji/"],
+  ["レンジフード・換気扇＋キッチンのセット", "36,300円／式", "https://www.osoujihonpo.com/house-cleaning/kitchen/fan/"],
+  ["縦型洗濯機", "12,100円／台（完全分解洗浄は＋11,000円）", "https://www.osoujihonpo.com/house-cleaning/washer/top/"],
+  ["追い焚き配管（風呂釜）の除菌", "25,300円／式", "https://www.osoujihonpo.com/house-cleaning/water/pipe/"],
+  ["ガラス・サッシ（10㎡まで）", "11,000円", "https://www.osoujihonpo.com/campaign/yearend-oosouji/"],
+  ["エアコンの追加メニュー", "完全分解洗浄 8,800円／防カビチタンコーティング 3,300円／室外機 5,500円（各1台・東芝とダイキンの完全分解洗浄は12,100円で対応店舗が限られる）", "https://www.osoujihonpo.com/house-cleaning/aircon/wall/"],
+];
+
+// 2026-12-24: 大掃除キャンペーン（公式 /campaign/yearend-oosouji/）。オフピーク割は 2027-01-06〜01-31 の作業でさらに2,200円引き＝期間が終わったらこの節ごと外す
+const HONPO_YEAREND_SETS: [string, string, string, string][] = [
+  ["大そうじ完全制覇セット", "浴室・キッチン・換気扇", "50,600円", "48,400円"],
+  ["まるごとセット（お掃除機能なし）", "エアコン・室外機・防カビチタンコーティング", "19,800円", "17,600円"],
+  ["まるごとセット（お掃除機能付き）", "エアコン・室外機・防カビチタンコーティング", "29,700円", "27,500円"],
+  ["がんこ汚れ一掃セット（お掃除機能なし）", "エアコン・換気扇", "29,700円", "27,500円"],
+  ["がんこ汚れ一掃セット（お掃除機能付き）", "エアコン・換気扇", "39,600円", "37,400円"],
+  ["浴室・洗面台攻略セット", "浴室・浴室乾燥機・洗面台・鏡の水アカ除去", "35,750円", "33,550円"],
+  ["福招きセット", "キッチンか浴室・トイレ・玄関床", "36,300円", "34,100円"],
+  ["難所撃退セット（お掃除機能なし）", "エアコン・換気扇・窓ガラス", "40,700円", "38,500円"],
+  ["難所撃退セット（お掃除機能付き）", "エアコン・換気扇・窓ガラス", "50,600円", "48,400円"],
+];
 
 // 2026-12-24: おそうじ革命の新店舗（公式お知らせ 2026-12-21 公開の表記どおり・開業日順）。providers.json に載せた店舗は次の確認時にここから外す
 const KAKUMEI_NEW_STORES: [string, string, string][] = [
@@ -388,6 +446,19 @@ export default async function BrandPage({ params }: { params: Promise<{ brand: s
                   <a href="https://www.duskin.co.jp/company/business/cleancare/" target="_blank" rel="noopener noreferrer" className="underline text-primary">株式会社ダスキン 事業内容</a>・2026-11-16確認）。当サイトの{stores.length.toLocaleString("ja-JP")}店舗は、公式の店舗一覧で所在を確認できた店舗の数です
                 </li>
               )}
+              {/* 2026-12-24: 年末年始の窓口（公式 12/17 のお知らせ） */}
+              {brand === "osoujihonpo" && (
+                <li>
+                  ・年末年始の受付: 電話での見積もり・問い合わせは<strong>2026年12月26日（土）17時が最終受付</strong>、2027年1月4日（月）9時に再開。店舗ごとの作業日は店舗に直接確認（
+                  <a href="https://www.osoujihonpo.com/info/news/2026-1217-01/" target="_blank" rel="noopener noreferrer" className="underline text-primary">公式のお知らせ</a>・2026-12-24確認）
+                </li>
+              )}
+              {brand === "osoujihonpo" && (
+                <li>
+                  ・キャンセル: 作業日前3日以内は料金が発生する場合あり。支払いは作業後に現金・クレジットカード・電子決済（一部店舗は現金以外に非対応）。
+                  <a href="#faq" className="underline text-primary">条件の詳細</a>
+                </li>
+              )}
               <li>
                 ・公式の店舗検索:{" "}
                 <a href={guide.officialStoreUrl} target="_blank" rel="noopener noreferrer" className="underline text-primary">{guide.officialStoreLabel}</a>
@@ -407,16 +478,23 @@ export default async function BrandPage({ params }: { params: Promise<{ brand: s
               </tbody>
             </table>
             <ul className="text-xs text-muted mt-3 space-y-1">
-              <li>・{brand === "duskin" ? DUSKIN_HUB_CHECKED : prices.checkedAt}に{b.name}公式サイトで確認した{brand === "osoujikakumei" ? "全国一律の料金です。" : "ブランド共通の料金です。店舗ごとの料金は見積もりでご確認ください。"}</li>
+              <li>・{brand === "duskin" ? DUSKIN_HUB_CHECKED : brand === "osoujihonpo" ? HONPO_HUB_CHECKED : prices.checkedAt}に{b.name}公式サイトで確認した{brand === "osoujikakumei" ? "全国一律の料金です。" : "ブランド共通の料金です。店舗ごとの料金は見積もりでご確認ください。"}</li>
               {brand === "duskin" && (
                 <li>
                   ・エアコンの複数台料金（同一世帯）: 壁掛け 2台セット25,300円・3台目から1台12,650円、お掃除機能付き 2台セット47,300円・3台目から1台23,650円、お掃除機能なし1台＋付き1台 36,300円（
                   <a href="https://www.duskin.jp/servicemaster/spot/sm000010/" target="_blank" rel="noopener noreferrer" className="underline text-primary">公式</a>・{DUSKIN_HUB_CHECKED}確認）
                 </li>
               )}
-              {prices.notes.map((n) => (
+              {/* 本舗ハブは大掃除キャンペーンの表を別に出すため、「キャンペーン価格は掲載していません」の注記（店舗ページ用）は出さない */}
+              {prices.notes.filter((n) => !(brand === "osoujihonpo" && n.includes("キャンペーン価格は掲載していません"))).map((n) => (
                 <li key={n}>・{n}</li>
               ))}
+              {brand === "osoujihonpo" && (
+                <li>
+                  ・公式サイトの通常価格（税込）です。2026年内と2027年1月の作業を対象にしたセット価格は
+                  <a href="#yearend" className="underline text-primary">大掃除キャンペーンの表</a>をご覧ください。
+                </li>
+              )}
               {/* 2026-12-04: 割引の要約（詳細と併用の注意は検証ページ・FAQ） */}
               {brand === "osoujikakumei" && (
                 <li>
@@ -478,6 +556,60 @@ export default async function BrandPage({ params }: { params: Promise<{ brand: s
         {brand === "osoujikakumei" && <KakumeiAffiliateCTA variant="text1" banner />}
         {brand === "osoujihonpo" && <HonpoAffiliateCTA banner />}
       </section>
+
+      {brand === "osoujihonpo" && (
+        <section className="container mx-auto px-4 pb-8 max-w-4xl" id="yearend">
+          <div className="card p-6">
+            <h2 className="text-xl font-bold text-ink mb-3">おそうじ本舗の大掃除キャンペーン（2026年内・2027年1月の作業）</h2>
+            <p className="text-sm text-ink-soft leading-relaxed mb-3">
+              公式の「大掃除キャンペーン」のセット価格（税込）です。2027年1月6日〜31日の作業を指定すると「オフピーク割」でさらに2,200円引きになります。申込時に「オフピーク割」の選択（電話の場合は希望の申し出）が必要です。
+            </p>
+            <div className="overflow-x-auto">
+              <table className="table">
+                <thead>
+                  <tr><th>セット</th><th>内容</th><th>2026年内の作業</th><th>1月6日〜31日の作業（当サイト計算）</th></tr>
+                </thead>
+                <tbody>
+                  {HONPO_YEAREND_SETS.map(([name, content, price, off]) => (
+                    <tr key={name}>
+                      <th>{name}</th>
+                      <td>{content}</td>
+                      <td className="whitespace-nowrap">{price}</td>
+                      <td className="whitespace-nowrap">{off}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <ul className="text-sm text-ink-soft leading-relaxed mt-3 space-y-1">
+              <li>・オフピーク割の対象はこのキャンペーンのセットのみで、単品のサービスは対象外</li>
+              <li>・セット内のエアコンは、2台以上の注文で1台あたりの料金が下がる「まとめ割」の対象外</li>
+              <li>
+                ・公式サイトの見積もり依頼で使える歳末感謝クーポン（2,200円引き・利用期限は2026年12月25日）は、オフピーク割と併用可。クーポンの対象は2027年3月末までの作業で、年末は混み合うため作業日が1月以降になる場合があると案内されています（
+                <a href="https://www.osoujihonpo.com/info/news/2026-1210-01/" className="underline text-primary" target="_blank" rel="noopener noreferrer">公式のお知らせ</a>）
+              </li>
+            </ul>
+            <h3 className="font-bold text-ink mt-6 mb-2">その他のメニューとセットの通常価格（公式サイト記載・税込）</h3>
+            <table className="table">
+              <tbody>
+                {HONPO_MORE_PRICES.map(([k, v, u]) => (
+                  <tr key={k}>
+                    <th className="w-64">{k}</th>
+                    <td>
+                      {v}（<a href={u} target="_blank" rel="noopener noreferrer" className="underline text-primary">公式</a>）
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+            <p className="text-xs text-muted mt-3">
+              出典：
+              <a href="https://www.osoujihonpo.com/campaign/yearend-oosouji/" className="underline" target="_blank" rel="noopener noreferrer">おそうじ本舗「大掃除キャンペーン」</a>
+              と各サービスページ（{HONPO_HUB_CHECKED}確認）。サービス内容と価格は予告なく変更する場合があると記載されています。
+            </p>
+          </div>
+        </section>
+      )}
 
       {brand === "osoujikakumei" && (
         <section className="container mx-auto px-4 pb-8 max-w-4xl" id="flow">
@@ -596,7 +728,7 @@ export default async function BrandPage({ params }: { params: Promise<{ brand: s
           })}
         </div>
         {guide && (
-          <div className="mt-10" id={brand === "osoujikakumei" ? "faq" : undefined}>
+          <div className="mt-10" id={brand === "osoujikakumei" || brand === "osoujihonpo" ? "faq" : undefined}>
             <h2 className="text-xl font-bold text-ink mb-4">{b.name}についてよくある質問</h2>
             <div className="space-y-4">
               {faqs.map((f) => (

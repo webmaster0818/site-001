@@ -23,9 +23,9 @@ const COMPANIES = [
     name: "東京ガス ハウスクリーニング",
     category: "kitchen",
     price: 19800,
-    area: "東京・神奈川・埼玉・千葉と群馬・茨城の一部",
+    area: "東京・神奈川・埼玉・千葉・群馬の一部",
     image: "/images/partners/tokyogas.webp",
-    features: ["東京ガスが提供", "土日祝も対応（12/29〜1/4除く）", "支払いはクレジットカードのみ"],
+    features: ["東京ガスが提供", "土日祝も対応（12/30〜1/4除く）", "Web注文はクレジットカード払い"],
   },
 ];
 

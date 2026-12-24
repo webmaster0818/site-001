@@ -94,17 +94,17 @@ const COMPANY_DATA: { [key: string]: any } = {
     category: "キッチンクリーニング",
     categorySlug: "kitchen",
     price: 19800,
-    area: "東京・神奈川・埼玉・千葉と群馬・茨城の一部",
+    area: "東京・神奈川・埼玉・千葉・群馬の一部",
     image: "/images/partners/tokyogas.webp",
     description:
-      "東京ガスが提供するハウスクリーニング。対応エリアは東京・神奈川・埼玉・千葉と群馬・茨城の一部（公式の対応エリア一覧で市区町村を指定）。東京ガスとガス・電気の契約がなくても、対応エリア内なら利用できます。支払いはクレジットカードのみ。",
-    features: ["東京ガスが提供", "土日祝も対応（12/29〜1/4除く）", "支払いはクレジットカードのみ"],
+      "東京ガスが提供するハウスクリーニング。対応エリアは東京・神奈川・埼玉・千葉・群馬の一部（公式の対応エリア一覧で市区町村を指定）。東京ガスとガス・電気の契約がなくても、対応エリア内なら利用できます。支払いは、Web注文がクレジットカードのみ、電話注文（手数料550円・税込）はクレジットカードのほか後払い（コンビニ・郵便局・銀行・PayPay）も利用できます。",
+    features: ["東京ガスが提供", "土日祝も対応（12/30〜1/4除く）", "Web注文はクレジットカード払い"],
     services: [
       { name: "キッチン（I型・L型・U型）", price: 19800 },
       { name: "浴室（鏡のウロコ取りなし）", price: 17600 },
       { name: "トイレ", price: 13200 },
     ],
-    workingHours: "訪問開始8:30〜18:00の時間帯から選択（土日祝も可・12/29〜1/4除く）",
+    workingHours: "訪問開始8:30〜18:00の時間帯から選択（土日祝も可・12/30〜1/4除く）",
     phone: "公式サイトからWeb予約",
     email: "公式サイトの問い合わせフォームをご利用ください",
   },
@@ -353,7 +353,7 @@ export default function CompanyPageClient({ id }: { id: string }) {
             </a>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img width={1} height={1} src="https://t.afi-b.com/lead/R15270v/9993623k/A498378f" alt="" style={{ border: "none" }} />
-            <p className="mt-2 text-[11px] text-gray-500">PR・東京ガスのハウスクリーニング公式サイトへ移動します。対応エリアは東京・神奈川・埼玉・千葉と群馬・茨城の一部です。</p>
+            <p className="mt-2 text-[11px] text-gray-500">PR・東京ガスのハウスクリーニング公式サイトへ移動します。対応エリアは東京・神奈川・埼玉・千葉・群馬の一部です。</p>
           </section>
         )}
 
