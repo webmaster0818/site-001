@@ -1228,5 +1228,5 @@ GSC実数診断:
 
 ### 2026-12-25 朝 ①朝ルーチン: アールクリーニング エアコン特別価格の受付期限 12/20→12/31 をエリア216頁・料金表・口コミ頁の FAQ に反映（既定案）
 - **公式（12/25 09:16・curl 既定UA・200）**: /air-conditioner/「12/31までの受付!」「12月31日までの受付なら今だけ特別価格」1台目 税込9,680円・2台目以降 9,350円・お掃除機能付き 18,700円（通常 19,350／24,750円）＝金額は不変。/bathroom/ 19,800・/kittin/ 18,700・/area/ の対象エリアとエリア外 3,000円〜 も一致
-- 変更: areaCoverage.json 216件（本文・条件・checkedAt 12/25）・servicePrices.json 2件・coverage.tsv・prices-B.tsv・gen-area-coverage.py（RCLEAN_FREEZE）・partners.ts は FAQ の現在値1か所のみ（「12月20日までの受付」の誤記→12月31日。履歴の記述は残した）。sitemap lastmod 218件
+- 変更: areaCoverage.json 216件（本文・条件・checkedAt 12/25）・servicePrices.json 2件・coverage.tsv・prices-B.tsv・gen-area-coverage.py（RCLEAN_FREEZE）・partners.ts は FAQ の現在値1か所のみ（「12月20日までの受付」の誤記→12月31日。履歴の記述は残した）。sitemap lastmod 220件（エリア216・/review/r-cleaning/・guide-detail の aircon-cleaning-spray/water-leak/not-cooling。servicePrices.json の行が出るのはこの3頁で、/services/aircon/ には出ない）
 - **1/1 以降に再見直し**（特別価格の期限切れ）。計測リンク数は前後同じ・precheck 全項目OK
