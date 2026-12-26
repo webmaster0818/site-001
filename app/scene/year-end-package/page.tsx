@@ -11,11 +11,15 @@ export const metadata: Metadata = withPageSocial({
 const faqs = [
   {
     q: "年末の大掃除はいつ予約すべきですか？",
-    a: "年末（11〜12月）はハウスクリーニングの繁忙期にあたり、希望日が埋まりやすくなる傾向があります。日程の選択肢を確保するには、需要が本格化する前の10〜11月中にご予約を検討することをおすすめします。",
+    a: "年末（11〜12月）はハウスクリーニングの繁忙期にあたり、希望日が埋まりやすくなる傾向があります。日程の選択肢を確保するには、需要が本格化する前の10〜11月中にご予約を検討することをおすすめします。年内の希望日が取れない場合は、1月の作業日も候補に入れると日程を選びやすくなります。",
   },
   {
     q: "大掃除では、どの箇所をプロに依頼するのがよいですか？",
     a: "ご家庭で落としにくい汚れがたまりやすい、エアコン内部・キッチンの換気扇や油汚れ・浴室のカビなどは、専用の機材や洗剤を使うプロに依頼する方が多い箇所です。ご自身で対応できる箇所（床・窓拭きなど）と分担すると、費用を抑えられます。",
+  },
+  {
+    q: "年末年始もハウスクリーニングを依頼できますか？",
+    a: "業者によって異なります。カジタクは、作業を年末年始を除く日に行うと案内しています。おそうじ革命は本部が2026年12月30日〜2027年1月3日に休業し、各店舗の休業日は店舗への直接の問い合わせを案内しています。おそうじ本舗は、電話での見積もり・問い合わせ窓口を2027年1月4日8時59分まで休業します（いずれも2026年12月26日に各社の公式サイトで確認）。",
   },
   {
     q: "費用はどのくらいかかりますか？",
@@ -24,6 +28,31 @@ const faqs = [
   {
     q: "どの業者に依頼すればよいですか？",
     a: "全国チェーンは対応エリアが広く、予約の仕組みが整っています。当サイトでは、各ブランド公式サイトで所在を確認した全国3,500店舗超の店舗情報を地域別に掲載しています。お住まいの地域からお探しください。",
+  },
+];
+
+// 2026-12-26 各社の公式サイトで確認
+const HOLIDAYS = [
+  {
+    name: "おそうじ本舗",
+    href: "/brand/osoujihonpo/",
+    text: "電話での見積もり・問い合わせ窓口は、12月26日（土）17時が最終受付で、1月4日（月）9時に営業を開始します。休業期間中にサイトから送った依頼には、1月4日以降に順次対応するとしています。",
+    src: "https://www.osoujihonpo.com/info/news/2026-1217-01/",
+    srcLabel: "お知らせ",
+  },
+  {
+    name: "おそうじ革命",
+    href: "/brand/osoujikakumei/",
+    text: "12月30日（水）〜1月3日（日）が休業で、1月4日（月）から通常営業です。各店舗の休業日は、店舗への直接の問い合わせを案内しています。",
+    src: "https://www.osoujikakumei.jp/news/archives/208",
+    srcLabel: "お知らせ",
+  },
+  {
+    name: "カジタク",
+    href: "/review/kajitaku/",
+    text: "作業と電話受付は、いずれも年末年始を除くと案内しています。休業する日付は、確認したページに記載がありませんでした。",
+    src: "https://www.kajitaku.com/house-cleaning/",
+    srcLabel: "ハウスクリーニング",
   },
 ];
 
@@ -99,10 +128,43 @@ export default function YearEndPage() {
           <li>・繁忙期は予約が早く埋まります。候補の業者を早めに2〜3社選んでおくことをおすすめします</li>
         </ul>
 
+        {/* 2026-12-26 追加（公式照合）。年末年始の休業は 2027-01-04 以降、オフピーク割は 2027-01-31 を過ぎたら外す（FAQ「年末年始も〜」も同時に） */}
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">年末年始の受付と作業（2026年12月〜2027年1月）</h2>
+        <div className="overflow-x-auto mb-3">
+          <table className="w-full min-w-[640px] text-sm border-collapse">
+            <thead>
+              <tr className="bg-gray-50 text-left">
+                <th className="p-3 border border-gray-200 font-bold text-gray-700">業者</th>
+                <th className="p-3 border border-gray-200 font-bold text-gray-700">年末年始の休業</th>
+                <th className="p-3 border border-gray-200 font-bold text-gray-700">公式サイト</th>
+              </tr>
+            </thead>
+            <tbody>
+              {HOLIDAYS.map((h) => (
+                <tr key={h.name}>
+                  <td className="p-3 border border-gray-200 font-bold text-gray-900 align-top whitespace-nowrap">
+                    <a href={h.href} className="text-sky-600 hover:underline">{h.name}</a>
+                  </td>
+                  <td className="p-3 border border-gray-200 text-gray-700 align-top">{h.text}</td>
+                  <td className="p-3 border border-gray-200 text-gray-700 align-top whitespace-nowrap">
+                    <a href={h.src} target="_blank" rel="noopener noreferrer" className="underline text-sky-600">{h.srcLabel}</a>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-gray-500 mb-8">2026年12月26日に各社の公式サイトで確認した内容です。店舗ごとの作業日は、各店舗にご確認ください。</p>
+
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">1月の作業を対象にした大掃除の割引</h2>
+        <p className="text-sm text-gray-700 leading-relaxed mb-10">
+          おそうじ本舗の「大掃除キャンペーン」では、2027年1月6日〜31日の作業を指定すると、キャンペーンのセット価格からさらに2,200円引きになる「オフピーク割」を実施しています。たとえば、浴室・キッチン・換気扇のセットは50,600円から48,400円（当サイト計算）になります（税込）。単品のサービスは対象外で、申込時に「オフピーク割」の選択が必要です（2026年12月26日に<a href="https://www.osoujihonpo.com/campaign/yearend-oosouji/" target="_blank" rel="noopener noreferrer" className="underline text-sky-600">公式サイト</a>で確認）。ほかのセットの価格は<a href="/brand/osoujihonpo/" className="underline text-sky-600">おそうじ本舗のページ</a>に掲載しています。
+        </p>
+
         <div className="rounded-xl border border-amber-200 bg-amber-50/40 p-5 mb-10">
           <p className="text-sm font-bold text-gray-900 mb-2">定額のセットでまとめて依頼する例：カジタク（イオングループ）</p>
           <p className="text-sm text-gray-700 leading-relaxed">
-            大掃除2点セットA（浴室・レンジフード）34,800円、4ヶ所セット（浴室・レンジフード・キッチン・トイレまたは洗面所）61,600円（いずれも税込・2026年10月13日に公式サイトで確認）。見積もりなしの全国一律料金ですが、作業日は申込日から5日後以降で、11月上旬〜12月下旬は予約が取りづらいと公式に記載されています。
+            大掃除2点セットA（浴室・レンジフード）34,800円、4ヶ所セット（浴室・レンジフード・キッチン・トイレまたは洗面所）61,600円、5点セットB（浴室プレミアム・キッチン・レンジフード・トイレ・洗面所）79,800円（いずれも税込・2026年12月26日に公式サイトで確認）。見積もりなしの全国一律料金で、作業は年末年始を除く日に行われます。申込みから作業日までの日数は、公式サイトの中で「最短でも3日後以降」と「お申込日から5日後以降」の2つの記載があるため、予約画面で選べる日をご確認ください。
             詳しくは<a href="/review/kajitaku/" className="underline text-sky-600">カジタクの検証ページ</a>をご覧ください。
           </p>
           <div className="mt-4 flex justify-center">

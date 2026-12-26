@@ -1230,3 +1230,9 @@ GSC実数診断:
 - **公式（12/25 09:16・curl 既定UA・200）**: /air-conditioner/「12/31までの受付!」「12月31日までの受付なら今だけ特別価格」1台目 税込9,680円・2台目以降 9,350円・お掃除機能付き 18,700円（通常 19,350／24,750円）＝金額は不変。/bathroom/ 19,800・/kittin/ 18,700・/area/ の対象エリアとエリア外 3,000円〜 も一致
 - 変更: areaCoverage.json 216件（本文・条件・checkedAt 12/25）・servicePrices.json 2件・coverage.tsv・prices-B.tsv・gen-area-coverage.py（RCLEAN_FREEZE）・partners.ts は FAQ の現在値1か所のみ（「12月20日までの受付」の誤記→12月31日。履歴の記述は残した）。sitemap lastmod 220件（エリア216・/review/r-cleaning/・guide-detail の aircon-cleaning-spray/water-leak/not-cooling。servicePrices.json の行が出るのはこの3頁で、/services/aircon/ には出ない）
 - **1/1 以降に再見直し**（特別価格の期限切れ）。計測リンク数は前後同じ・precheck 全項目OK
+
+### 2026-12-26 朝 ①朝ルーチン: /scene/year-end-package/（料金の確認日 10/13 で最古）を公式で照合・年末年始の休業と1月の割引を追加
+- **公式（12/26 09:19〜09:21・curl 既定UA・200）**: kajitaku.com /house-cleaning/・/generalcleaning-set/・/set-2a/・/set-5b/・/guide/law（34,800・61,600・79,800円＝一致。作業日は「最短3日後以降」と「5日後以降」が併存）／osoujihonpo.com お知らせ 12/17・/campaign/yearend-oosouji/（オフピーク割 1/6〜1/31・2,200円引き）／osoujikakumei.jp /news/archives/208（12/30〜1/3 休業）
+- 「11月上旬〜12月下旬は予約が取りづらいと公式に記載」は、確認した上記ページに記載が見つからず、この頁から外した。**同じ根拠の partners.ts カジタク peakSeason（/review/kajitaku/・/guide-detail/cleaning-timing/）は未変更＝出典ページの確認が残り**
+- **期限**: 1/4 以降に年末年始の表と FAQ「年末年始も〜」を外す・1/31 を過ぎたらオフピーク割の節を外す
+- precheck 全項目OK・計測リンク（felmat）2→2・sitemap lastmod はこの1件のみ
