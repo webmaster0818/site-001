@@ -1234,5 +1234,6 @@ GSC実数診断:
 ### 2026-12-26 朝 ①朝ルーチン: /scene/year-end-package/（料金の確認日 10/13 で最古）を公式で照合・年末年始の休業と1月の割引を追加
 - **公式（12/26 09:19〜09:21・curl 既定UA・200）**: kajitaku.com /house-cleaning/・/generalcleaning-set/・/set-2a/・/set-5b/・/guide/law（34,800・61,600・79,800円＝一致。作業日は「最短3日後以降」と「5日後以降」が併存）／osoujihonpo.com お知らせ 12/17・/campaign/yearend-oosouji/（オフピーク割 1/6〜1/31・2,200円引き）／osoujikakumei.jp /news/archives/208（12/30〜1/3 休業）
 - 「11月上旬〜12月下旬は予約が取りづらいと公式に記載」は、確認した上記ページに記載が見つからず、この頁から外した。**同じ根拠の partners.ts カジタク peakSeason（/review/kajitaku/・/guide-detail/cleaning-timing/）は未変更＝出典ページの確認が残り**
+- 🔁 **10時台に訂正**: この記載は公式 /guide/terms-service（サービス利用規約 第三項「繁忙期（6月下旬~7月下旬、11月上旬～12月下旬）は予約が大変取りづらくなっております」）に実在した。朝の削除は誤り＝出典名を添えて戻した。partners.ts の peakSeason は正しいので変更なし。**カジタクの照合では /guide/terms-service も読む**
 - **期限**: 1/4 以降に年末年始の表と FAQ「年末年始も〜」を外す・1/31 を過ぎたらオフピーク割の節を外す
 - precheck 全項目OK・計測リンク（felmat）2→2・sitemap lastmod はこの1件のみ
