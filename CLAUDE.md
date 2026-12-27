@@ -1237,3 +1237,10 @@ GSC実数診断:
 - 🔁 **10時台に訂正**: この記載は公式 /guide/terms-service（サービス利用規約 第三項「繁忙期（6月下旬~7月下旬、11月上旬～12月下旬）は予約が大変取りづらくなっております」）に実在した。朝の削除は誤り＝出典名を添えて戻した。partners.ts の peakSeason は正しいので変更なし。**カジタクの照合では /guide/terms-service も読む**
 - **期限**: 1/4 以降に年末年始の表と FAQ「年末年始も〜」を外す・1/31 を過ぎたらオフピーク割の節を外す
 - precheck 全項目OK・計測リンク（felmat）2→2・sitemap lastmod はこの1件のみ
+
+### 2026-12-27 朝 ①朝ルーチン: 観測を 1/13 まで延長（既定案A）・未登録エリア10頁へ Indexing 通知・/price/ を公式で照合
+- **GSC 観測は 2027-01-13 まで延長**（12/26 宣言の既定案）。判定は 1/13：7日表示 230 以上なら継続、未満なら未登録エリア頁の統合・noindex を検討。**未登録エリア頁へ1日10本まで Indexing 通知**（「当日直した頁だけ」の例外）。観測メモと送信リストは workspace/growth/cleaning-gsc-drop-20261207.md
+- 今日の10本（すべて 200）: saitama-omiya・yokohama-naka・tokyo-meguro・tokyo-suginami・osaka-chuo・osaka-miyakojima・chiba-wakaba・tokyo-shinjuku・tokyo-minato・sapporo-shiroishi（落ちる前の表示が多い順。本番200・index 可・canonical 自己参照・sitemap 掲載を確認してから送信）
+- **/price/（確認日 11/24 で料金ページの最古）を公式で照合（12/27 09:2x・curl 既定UA・200）**: 本舗 aircon/wall・kitchen/fan・kitchen/kitchen・water/bathroom・water/toilet／ダスキン sm000010・070・080・090・100・180／革命 /price/＝早見表・セット・カビ取りの全値が一致。追記＝ダスキンの受付下限 11,000円（トイレ 10,340円は単独では届かない）
+- /price/ の下段「サービス別料金相場」（PRICE_DATA）とその注記（繁忙期の値上げ・セット割 10〜20%ほか）は出典なし＝判断待ちとして報告
+- precheck 全項目OK・計測リンク不変・sitemap lastmod はこの1件のみ
