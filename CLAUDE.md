@@ -1244,3 +1244,10 @@ GSC実数診断:
 - **/price/（確認日 11/24 で料金ページの最古）を公式で照合（12/27 09:2x・curl 既定UA・200）**: 本舗 aircon/wall・kitchen/fan・kitchen/kitchen・water/bathroom・water/toilet／ダスキン sm000010・070・080・090・100・180／革命 /price/＝早見表・セット・カビ取りの全値が一致。追記＝ダスキンの受付下限 11,000円（トイレ 10,340円は単独では届かない）
 - /price/ の下段「サービス別料金相場」（PRICE_DATA）とその注記（繁忙期の値上げ・セット割 10〜20%ほか）は出典なし＝判断待ちとして報告
 - precheck 全項目OK・計測リンク不変・sitemap lastmod はこの1件のみ
+
+### 2026-12-28 朝 ①朝ルーチン：フォーエルのエアコン旧料金をエリア109頁で一括訂正（12/27 宣言の既定案）
+- **公式（12/28 09:17・curl 既定UA・200・robots 許可）**: ac.html＝「キャンペーン料金」1台目 12,000円・2台目以降 10,000円／台、お掃除機能付き 18,000円・16,000円／台（期限の記載なし・税込）。b.html・kt.html・area.html も本文と一致。エリア109頁の対応可否・駐車場代の区分（東京・神奈川だけ客負担）を area.html の市区町村一覧と機械照合＝食い違い0
+- 直した所: scripts/citydata/coverage.tsv 109行 → gen-area-coverage.py で areaCoverage.json を再生成（条件文と確認日 12/28 だけが変わる）・sitemap lastmod 109件。/review/on/・/review/seifu/ の共用表と servicePrices.json（guide-detail 3頁）は 12/24 までに新料金へ直っていた＝変更なし
+- 旧値の残り: /review/four-l/ と /scene/moving-aircon/ の「12月14日の確認時は1台目11,000円…」だけ（日付つきの履歴）
+- 🚨 **生成元の TSV が JSON より古かった**: 12/24 のユアマイスター改定が JSON だけに入り、coverage.tsv（216行）と svcprice/prices-B.tsv（3行）は旧値のまま＝再生成すると 9,800円→11,800円 に戻る状態だった。TSV を JSON に合わせた。**料金は TSV を直してから再生成する**（JSON だけを直さない）
+- precheck 全項目OK・計測リンク不変
