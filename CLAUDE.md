@@ -1251,3 +1251,9 @@ GSC実数診断:
 - 旧値の残り: /review/four-l/ と /scene/moving-aircon/ の「12月14日の確認時は1台目11,000円…」だけ（日付つきの履歴）
 - 🚨 **生成元の TSV が JSON より古かった**: 12/24 のユアマイスター改定が JSON だけに入り、coverage.tsv（216行）と svcprice/prices-B.tsv（3行）は旧値のまま＝再生成すると 9,800円→11,800円 に戻る状態だった。TSV を JSON に合わせた。**料金は TSV を直してから再生成する**（JSON だけを直さない）
 - precheck 全項目OK・計測リンク不変
+
+### 2026-12-29 朝 ①朝ルーチン：/review/minimaid/ と /review/heart-cleaning/ の公式と違う値だけを訂正
+- **公式（12/29 09:17〜09:18・curl 既定UA・200・robots 許可）**: minimaid.co.jp /houseclean/（旧 /service/housecleaning/ から転送）＝キッチン 18,150円～・諸経費（交通費、資材代など）1,100円・対応エリア18都府県／/houseclean/aircon/＝製造から10年以上は故障時の補償の対象外／/service/price/＝キッチン 18,500円・「対象エリアは東京です」のまま（公式内で食い違うため両方を書いた）。heart-clean.jp のトップのバナー画像＝「〜2027.1/31(日)まで」（12/29 から延長）・壁掛け 10,780円は不変
+- 直した所: partners.ts（quickAnswer・description・prices・areaNote・guarantee・facts・unconfirmed・reviewPoints・FAQ）・prices-A.tsv のキッチン行 → gen-service-prices.py で再生成（gas-stove-cleaning・sink-water-stains の表に出る）。頁全体の確認日 12/20 は動かしていない（照合したのは該当箇所だけ）
+- 残り（12/30 0:00 の回）: 新料金表・ハートクリーニングの京都/岐阜の注記・prices-A.tsv の洗面台/トイレ/カーペット/床ワックスの注記（いずれも新しい公式ページと合わない）。**2/1 に感謝キャンペーンの期限を見直す**
+- precheck 全項目OK・計測リンク不変

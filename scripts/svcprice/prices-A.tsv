@@ -88,7 +88,7 @@ CaSy（カジー）	ventilation_fan	yes	5,500円	浴室換気扇（内部）（�
 ミニメイド・サービス	aircon_outdoor	unknown			公式料金表は「一例」「一部のみ表記」で、この箇所の記載なし。対応可否は営業への確認が必要	https://www.minimaid.co.jp/service/price/	2026-12-05
 ミニメイド・サービス	bath	yes	16,500円（税込）	浴室	公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載	https://www.minimaid.co.jp/service/price/	2026-12-05
 ミニメイド・サービス	bath_kama	unknown			公式料金表は「一例」「一部のみ表記」で、この箇所の記載なし。対応可否は営業への確認が必要	https://www.minimaid.co.jp/service/price/	2026-12-05
-ミニメイド・サービス	kitchen	yes	18,500円（税込）	キッチン	公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載。キッチンの料金はサービス一覧・料金ページのみに記載（ハウスクリーニングページの表には無し）	https://www.minimaid.co.jp/service/price/	2026-12-05
+ミニメイド・サービス	kitchen	yes	18,500円（税込）	キッチン	公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載。サービス一覧・料金のページの金額。ハウスクリーニングのページでは18,150円～（税込）で、別途諸経費1,100円（税込）がかかると記載	https://www.minimaid.co.jp/service/price/	2026-12-29
 ミニメイド・サービス	rangehood	yes	16,500円（税込）	換気扇レンジフード	公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載	https://www.minimaid.co.jp/service/price/	2026-12-05
 ミニメイド・サービス	toilet	yes			ハウスクリーニングページに「水回りリセットクリーニング（キッチン・換気扇レンジフード・浴室・トイレ・洗面台など）」とあるが、トイレ単体の料金記載なし（要問い合わせ）	https://www.minimaid.co.jp/service/housecleaning/	2026-12-05
 ミニメイド・サービス	washroom	yes			ハウスクリーニングページに水回りリセットクリーニングの対象として「洗面台」の記載あり。単体の料金記載なし（要問い合わせ）	https://www.minimaid.co.jp/service/housecleaning/	2026-12-05
