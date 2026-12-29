@@ -58,9 +58,10 @@
     "href": "/review/minimaid/",
     "price": "12,100円（税込）",
     "unit": "壁掛け式（通常タイプ）1台",
-    "notes": "公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載。2026/4/7掲載「【先着30名】早割エアコンキャンペーン」（ハウスクリーニングページに「開催中のキャンペーン」としてリンク・期間記載なし・画像表記）で11,000円（税込）",
+    "notes": "公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載。別途、諸経費（交通費、資材代など）1,100円（税込）がかかると記載（2026年12月30日確認）",
     "sources": [
-     "https://www.minimaid.co.jp/service/price/"
+     "https://www.minimaid.co.jp/service/price/",
+     "https://www.minimaid.co.jp/houseclean/aircon/"
     ],
     "checkedAt": "2026-12-05",
     "taxIn": 12100,
@@ -393,11 +394,12 @@
    {
     "company": "ミニメイド・サービス",
     "href": "/review/minimaid/",
-    "price": "20,900円（税込）",
-    "unit": "壁掛け式（自動お掃除機能付）1台",
-    "notes": "公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載。2026/4/7掲載「【先着30名】早割エアコンキャンペーン」（ハウスクリーニングページに「開催中のキャンペーン」としてリンク・期間記載なし・画像表記）で19,800円（税込）",
+    "price": "20,900円〜（税込）",
+    "unit": "壁掛け式（お掃除機能付き）1台",
+    "notes": "公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載。別途、諸経費（交通費、資材代など）1,100円（税込）がかかると記載（2026年12月30日確認）",
     "sources": [
-     "https://www.minimaid.co.jp/service/price/"
+     "https://www.minimaid.co.jp/service/price/",
+     "https://www.minimaid.co.jp/houseclean/aircon/"
     ],
     "checkedAt": "2026-12-05",
     "taxIn": 20900,
@@ -692,10 +694,11 @@
     "company": "ミニメイド・サービス",
     "href": "/review/minimaid/",
     "price": "27,500円（税込）",
-    "unit": "天井埋め込み式（１～２方向）",
-    "notes": "公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載。ハウスクリーニングページでは「天井埋め込み式（通常タイプ）」と表記。2026/4/7掲載「【先着30名】早割エアコンキャンペーン」（ハウスクリーニングページに「開催中のキャンペーン」としてリンク・期間記載なし・画像表記）で26,400円（税込）",
+    "unit": "天井埋め込み式（1〜2方向）",
+    "notes": "お掃除機能付きは30,800円〜（税込）、4方向は33,000円（税込）。別途、諸経費（交通費、資材代など）1,100円（税込）がかかると記載（2026年12月30日確認）",
     "sources": [
-     "https://www.minimaid.co.jp/service/price/"
+     "https://www.minimaid.co.jp/service/price/",
+     "https://www.minimaid.co.jp/houseclean/aircon/"
     ],
     "checkedAt": "2026-12-05",
     "taxIn": 27500,
@@ -930,6 +933,19 @@
     "market": false
    },
    {
+    "company": "ミニメイド・サービス",
+    "href": "/review/minimaid/",
+    "price": "5,500円〜（税込）",
+    "unit": "エアコンクリーニングのオプション",
+    "notes": "別途、諸経費（交通費、資材代など）1,100円（税込）がかかると記載（2026年12月30日確認）",
+    "sources": [
+     "https://www.minimaid.co.jp/houseclean/aircon/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 5500,
+    "market": false
+   },
+   {
     "company": "おそうじ本舗",
     "href": "/brand/osoujihonpo/",
     "price": "5,500（税込）／台",
@@ -1060,7 +1076,7 @@
     "market": true
    }
   ],
-  "companies": 16,
+  "companies": 17,
   "checkedAt": "2026-12-17",
   "stats": null
  },
@@ -1095,11 +1111,12 @@
    {
     "company": "ミニメイド・サービス",
     "href": "/review/minimaid/",
-    "price": "16,500円（税込）",
+    "price": "16,500円〜（税込）",
     "unit": "浴室",
-    "notes": "公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載",
+    "notes": "公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載。別途、諸経費（交通費、資材代など）1,100円（税込）がかかると記載（2026年12月30日確認）",
     "sources": [
-     "https://www.minimaid.co.jp/service/price/"
+     "https://www.minimaid.co.jp/service/price/",
+     "https://www.minimaid.co.jp/houseclean/bath/"
     ],
     "checkedAt": "2026-12-05",
     "taxIn": 16500,
@@ -1919,11 +1936,12 @@
    {
     "company": "ミニメイド・サービス",
     "href": "/review/minimaid/",
-    "price": "16,500円（税込）",
+    "price": "16,500円〜（税込）",
     "unit": "換気扇レンジフード",
-    "notes": "公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載",
+    "notes": "公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載。別途、諸経費（交通費、資材代など）1,100円（税込）がかかると記載（2026年12月30日確認）",
     "sources": [
-     "https://www.minimaid.co.jp/service/price/"
+     "https://www.minimaid.co.jp/service/price/",
+     "https://www.minimaid.co.jp/houseclean/fan/"
     ],
     "checkedAt": "2026-12-05",
     "taxIn": 16500,
@@ -2189,6 +2207,19 @@
     "market": false
    },
    {
+    "company": "ミニメイド・サービス",
+    "href": "/review/minimaid/",
+    "price": "9,900円〜（税込）",
+    "unit": "トイレ",
+    "notes": "別途、諸経費（交通費、資材代など）1,100円（税込）がかかると記載（2026年12月30日確認）",
+    "sources": [
+     "https://www.minimaid.co.jp/houseclean/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 9900,
+    "market": false
+   },
+   {
     "company": "おそうじ本舗",
     "href": "/brand/osoujihonpo/",
     "price": "9,900（税込）／式",
@@ -2410,12 +2441,12 @@
     "market": true
    }
   ],
-  "companies": 18,
+  "companies": 19,
   "checkedAt": "2026-12-05",
   "stats": {
-   "n": 11,
+   "n": 12,
    "min": 8000,
-   "median": 10340,
+   "median": 10270,
    "max": 13200
   }
  },
@@ -2458,6 +2489,19 @@
     ],
     "checkedAt": "2026-12-05",
     "taxIn": 8250,
+    "market": false
+   },
+   {
+    "company": "ミニメイド・サービス",
+    "href": "/review/minimaid/",
+    "price": "9,350円〜（税込）",
+    "unit": "洗面台",
+    "notes": "別途、諸経費（交通費、資材代など）1,100円（税込）がかかると記載（2026年12月30日確認）",
+    "sources": [
+     "https://www.minimaid.co.jp/houseclean/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 9350,
     "market": false
    },
    {
@@ -2682,12 +2726,12 @@
     "market": true
    }
   ],
-  "companies": 18,
+  "companies": 19,
   "checkedAt": "2026-12-05",
   "stats": {
-   "n": 10,
+   "n": 11,
    "min": 8000,
-   "median": 10270,
+   "median": 10200,
    "max": 13200
   }
  },
@@ -3241,19 +3285,6 @@
     "market": false
    },
    {
-    "company": "ミニメイド・サービス",
-    "href": "/review/minimaid/",
-    "price": "6,600円（税込）",
-    "unit": "窓・サッシ1組（大）",
-    "notes": "公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載",
-    "sources": [
-     "https://www.minimaid.co.jp/service/price/"
-    ],
-    "checkedAt": "2026-12-05",
-    "taxIn": 6600,
-    "market": false
-   },
-   {
     "company": "ベアーズ",
     "href": "/review/bears/",
     "price": "7,370円（税込）",
@@ -3300,6 +3331,20 @@
     "notes": "2セットでの注文メニュー（掃出し窓・腰高窓・小窓の組み合わせ自由）。他メニューのオプションとしては1セット 掃出し窓6,600円/腰高窓4,950円/小窓3,300円（税込）",
     "sources": [
      "https://kaji.tokyo-gas.co.jp/housecleaning/guide/price/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
+    "company": "ミニメイド・サービス",
+    "href": "/review/minimaid/",
+    "price": "6,600円〜（税込）",
+    "unit": "窓・サッシ・網戸（大・ガラス2枚と網戸1枚のセット）",
+    "notes": "中 4,950円〜・小 2,200円〜（税込）。別途、諸経費（交通費、資材代など）1,100円（税込）がかかると記載（2026年12月30日確認）",
+    "sources": [
+     "https://www.minimaid.co.jp/service/price/",
+     "https://www.minimaid.co.jp/houseclean/"
     ],
     "checkedAt": "2026-12-05",
     "taxIn": null,
@@ -3951,6 +3996,19 @@
     "market": false
    },
    {
+    "company": "ミニメイド・サービス",
+    "href": "/review/minimaid/",
+    "price": "4,620円〜（税込）",
+    "unit": "浴室換気扇の内部（浴室クリーニングのオプション）",
+    "notes": "別途、諸経費（交通費、資材代など）1,100円（税込）がかかると記載（2026年12月30日確認）",
+    "sources": [
+     "https://www.minimaid.co.jp/houseclean/bath/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": 4620,
+    "market": false
+   },
+   {
     "company": "東京ガス",
     "href": null,
     "price": "5,500円（税込）",
@@ -4042,7 +4100,7 @@
     "market": true
    }
   ],
-  "companies": 9,
+  "companies": 10,
   "checkedAt": "2026-12-05",
   "stats": null
  },
@@ -4077,11 +4135,11 @@
    {
     "company": "ミニメイド・サービス",
     "href": "/review/minimaid/",
-    "price": "16,500円～（税込）",
-    "unit": "フローリングワックス（面積単位の記載なし）",
-    "notes": "公式の料金は「上記は一例です（ご希望箇所の対応・金額については営業にお申し付けください。）」との記載。サービス一覧・料金ページの表には無く、ハウスクリーニングページのみに記載",
+    "price": "16,500円〜（税込）",
+    "unit": "フローリングワックス（20㎡以下）",
+    "notes": "20㎡を超える分は1㎡あたり990円〜（税込）。別途、諸経費（交通費、資材代など）1,100円（税込）がかかると記載（2026年12月30日確認）",
     "sources": [
-     "https://www.minimaid.co.jp/service/housecleaning/"
+     "https://www.minimaid.co.jp/houseclean/"
     ],
     "checkedAt": "2026-12-05",
     "taxIn": null,
@@ -4264,6 +4322,19 @@
     "market": false
    },
    {
+    "company": "ミニメイド・サービス",
+    "href": "/review/minimaid/",
+    "price": "19,800円〜（税込）",
+    "unit": "カーペット（20㎡以下）",
+    "notes": "20㎡を超える分は1㎡あたり1,100円〜（税込）。別途、諸経費（交通費、資材代など）1,100円（税込）がかかると記載（2026年12月30日確認）",
+    "sources": [
+     "https://www.minimaid.co.jp/houseclean/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
     "company": "ダスキン サービスマスター",
     "href": "/review/duskin/",
     "price": "11,920円〜（税抜10,837円〜）",
@@ -4329,7 +4400,7 @@
     "market": true
    }
   ],
-  "companies": 5,
+  "companies": 6,
   "checkedAt": "2026-12-05",
   "stats": null
  },
