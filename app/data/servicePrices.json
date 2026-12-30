@@ -63,7 +63,7 @@
      "https://www.minimaid.co.jp/service/price/",
      "https://www.minimaid.co.jp/houseclean/aircon/"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2026-12-30",
     "taxIn": 12100,
     "market": false
    },
@@ -290,7 +290,7 @@
    }
   ],
   "companies": 20,
-  "checkedAt": "2026-12-25",
+  "checkedAt": "2026-12-30",
   "stats": {
    "n": 12,
    "min": 9680,
@@ -401,7 +401,7 @@
      "https://www.minimaid.co.jp/service/price/",
      "https://www.minimaid.co.jp/houseclean/aircon/"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2026-12-30",
     "taxIn": 20900,
     "market": false
    },
@@ -576,7 +576,7 @@
    }
   ],
   "companies": 19,
-  "checkedAt": "2026-12-25",
+  "checkedAt": "2026-12-30",
   "stats": {
    "n": 14,
    "min": 6600,
@@ -700,7 +700,7 @@
      "https://www.minimaid.co.jp/service/price/",
      "https://www.minimaid.co.jp/houseclean/aircon/"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2026-12-30",
     "taxIn": 27500,
     "market": false
    },
@@ -836,7 +836,7 @@
    }
   ],
   "companies": 17,
-  "checkedAt": "2026-12-05",
+  "checkedAt": "2026-12-30",
   "stats": null
  },
  "aircon_outdoor": {
@@ -941,7 +941,7 @@
     "sources": [
      "https://www.minimaid.co.jp/houseclean/aircon/"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2026-12-30",
     "taxIn": 5500,
     "market": false
    },
@@ -1077,7 +1077,7 @@
    }
   ],
   "companies": 17,
-  "checkedAt": "2026-12-17",
+  "checkedAt": "2026-12-30",
   "stats": null
  },
  "bath": {
@@ -1118,7 +1118,7 @@
      "https://www.minimaid.co.jp/service/price/",
      "https://www.minimaid.co.jp/houseclean/bath/"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2026-12-30",
     "taxIn": 16500,
     "market": false
    },
@@ -1371,7 +1371,7 @@
    }
   ],
   "companies": 20,
-  "checkedAt": "2026-12-05",
+  "checkedAt": "2026-12-30",
   "stats": {
    "n": 10,
    "min": 14300,
@@ -1670,7 +1670,7 @@
     "sources": [
      "https://www.minimaid.co.jp/service/price/"
     ],
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2026-12-30",
     "taxIn": 18500,
     "market": false
    },
@@ -1871,7 +1871,7 @@
    }
   ],
   "companies": 19,
-  "checkedAt": "2026-12-29",
+  "checkedAt": "2026-12-30",
   "stats": {
    "n": 13,
    "min": 15000,
@@ -1943,7 +1943,7 @@
      "https://www.minimaid.co.jp/service/price/",
      "https://www.minimaid.co.jp/houseclean/fan/"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2026-12-30",
     "taxIn": 16500,
     "market": false
    },
@@ -2157,7 +2157,7 @@
    }
   ],
   "companies": 19,
-  "checkedAt": "2026-12-05",
+  "checkedAt": "2026-12-30",
   "stats": {
    "n": 13,
    "min": 14300,
@@ -2215,7 +2215,7 @@
     "sources": [
      "https://www.minimaid.co.jp/houseclean/"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2026-12-30",
     "taxIn": 9900,
     "market": false
    },
@@ -2442,7 +2442,7 @@
    }
   ],
   "companies": 19,
-  "checkedAt": "2026-12-05",
+  "checkedAt": "2026-12-30",
   "stats": {
    "n": 12,
    "min": 8000,
@@ -2500,7 +2500,7 @@
     "sources": [
      "https://www.minimaid.co.jp/houseclean/"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2026-12-30",
     "taxIn": 9350,
     "market": false
    },
@@ -2727,7 +2727,7 @@
    }
   ],
   "companies": 19,
-  "checkedAt": "2026-12-05",
+  "checkedAt": "2026-12-30",
   "stats": {
    "n": 11,
    "min": 8000,
@@ -3346,7 +3346,7 @@
      "https://www.minimaid.co.jp/service/price/",
      "https://www.minimaid.co.jp/houseclean/"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2026-12-30",
     "taxIn": null,
     "market": false
    },
@@ -3508,7 +3508,7 @@
    }
   ],
   "companies": 16,
-  "checkedAt": "2026-12-05",
+  "checkedAt": "2026-12-30",
   "stats": null
  },
  "screen": {
@@ -4004,7 +4004,7 @@
     "sources": [
      "https://www.minimaid.co.jp/houseclean/bath/"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2026-12-30",
     "taxIn": 4620,
     "market": false
    },
@@ -4101,7 +4101,7 @@
    }
   ],
   "companies": 10,
-  "checkedAt": "2026-12-05",
+  "checkedAt": "2026-12-30",
   "stats": null
  },
  "floor_wax": {
@@ -4141,7 +4141,7 @@
     "sources": [
      "https://www.minimaid.co.jp/houseclean/"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2026-12-30",
     "taxIn": null,
     "market": false
    },
@@ -4303,7 +4303,7 @@
    }
   ],
   "companies": 14,
-  "checkedAt": "2026-12-05",
+  "checkedAt": "2026-12-30",
   "stats": null
  },
  "carpet": {
@@ -4330,7 +4330,7 @@
     "sources": [
      "https://www.minimaid.co.jp/houseclean/"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2026-12-30",
     "taxIn": null,
     "market": false
    },
@@ -4401,7 +4401,7 @@
    }
   ],
   "companies": 6,
-  "checkedAt": "2026-12-05",
+  "checkedAt": "2026-12-30",
   "stats": null
  },
  "sofa": {

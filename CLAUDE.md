@@ -1257,3 +1257,9 @@ GSC実数診断:
 - 直した所: partners.ts（quickAnswer・description・prices・areaNote・guarantee・facts・unconfirmed・reviewPoints・FAQ）・prices-A.tsv のキッチン行 → gen-service-prices.py で再生成（gas-stove-cleaning・sink-water-stains の表に出る）。頁全体の確認日 12/20 は動かしていない（照合したのは該当箇所だけ）
 - 残り（12/30 0:00 の回）: 新料金表・ハートクリーニングの京都/岐阜の注記・prices-A.tsv の洗面台/トイレ/カーペット/床ワックスの注記（いずれも新しい公式ページと合わない）。**2/1 に感謝キャンペーンの期限を見直す**
 - precheck 全項目OK・計測リンク不変
+
+### 2026-12-30 朝 ①朝ルーチン：各社の公式料金表（31頁）の確認日を行ごとの表示に変更
+- 見出しと説明文に一番新しい1社の確認日（例：12/29）が出て、全社をその日に確認したように読めた → `ServicePriceTable.tsx` の見出しから日付を外し、表の「確認日・出典」の列に行ごとの日付を表示。対象はサービス詳細10頁とガイド21頁。料金の値は変えていない
+- ミニメイドの13行は 12/30 0:00 の回で値を直したのに checked_at が 12/5 のままだった。公式（12/30 09:18・curl 既定UA・200・robots 許可：/service/price/・/houseclean/・/houseclean/aircon/・/houseclean/bath/）と全額一致を確認し 12/30 に。**prices-*.tsv の値を直すときは同じ行の checked_at も直す**（行ごとに画面へ出る）
+- エリア頁の「対応エリアに含まれていない社（◯日確認）」は一番古い日付（min）を使っており、同じ問題はない
+- precheck 全項目OK・計測リンク不変・sitemap lastmod 31件

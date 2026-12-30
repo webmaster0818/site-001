@@ -2,6 +2,7 @@ import Link from "next/link";
 import PRICES from "@/app/data/servicePrices.json";
 
 // 各社の公式料金ページで確認した料金（scripts/gen-service-prices.py → app/data/servicePrices.json）
+// 確認日は行ごとに出す（2026-12-30）。見出しに一番新しい1社の日付を出すと、全社をその日に確認したように読めるため
 type Row = {
   company: string;
   href: string | null;
@@ -62,7 +63,7 @@ export function ServicePriceSection({ svcKey, label }: { svcKey: string; label: 
               <th>業者</th>
               <th>公式の料金</th>
               <th>区分・条件</th>
-              <th>出典</th>
+              <th>確認日・出典</th>
             </tr>
           </thead>
           <tbody>
@@ -75,6 +76,7 @@ export function ServicePriceSection({ svcKey, label }: { svcKey: string; label: 
                   {r.notes ? <span className="block text-xs text-base-content/60">{r.notes}</span> : null}
                 </td>
                 <td className="text-xs">
+                  <span className="block whitespace-nowrap">{fmtDate(r.checkedAt)}</span>
                   {r.sources.map((u, j) => (
                     <a key={j} href={u} target="_blank" rel="nofollow noopener" className="block">
                       {host(u)}
@@ -125,12 +127,11 @@ export default function ServicePriceTable({ name, keys: keysProp, heading }: { n
   const keys = keysProp ?? (name ? SERVICE_PRICE_KEYS[name] : undefined) ?? [];
   const svcs = keys.map((k) => DATA[k.key]).filter(Boolean);
   if (svcs.length === 0) return null;
-  const checked = svcs.map((s) => s.checkedAt).sort().slice(-1)[0];
   return (
     <>
-      <h2 className="text-xl font-bold border-l-4 border-primary pl-3 mb-3">{heading ?? "各社の公式料金"}（{fmtDate(checked)}確認）</h2>
+      <h2 className="text-xl font-bold border-l-4 border-primary pl-3 mb-3">{heading ?? "各社の公式料金"}</h2>
       <p className="text-sm leading-relaxed mb-4">
-        当サイトが各社の公式サイトの料金ページを{fmtDate(checked)}に確認し、掲載されている料金をそのまま転記しています。区分・条件が業者ごとに異なるため、単純に比べられない行があります。「相場」と書かれた行は、見積もりサイトに登録された事業者の料金の相場です。最新の料金と適用条件は各社の公式サイトでご確認ください。
+        当サイトが各社の公式サイトで確認した料金を掲載しています。確認した日は業者ごとに異なるため、表の「確認日・出典」の列に行ごとに記載しています。区分・条件が業者ごとに異なるため、単純に比べられない行があります。「相場」と書かれた行は、見積もりサイトに登録された事業者の料金の相場です。最新の料金と適用条件は各社の公式サイトでご確認ください。
       </p>
       {keys.map((k) => (
         <ServicePriceSection key={k.key} svcKey={k.key} label={k.label} />
