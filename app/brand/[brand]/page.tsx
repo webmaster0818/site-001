@@ -67,7 +67,7 @@ const BRAND_GUIDE: Record<
     faq: [
       {
         q: "おそうじ本舗の料金はいくらですか？",
-        a: "公式サイトの通常価格（税込）は、エアコン（壁掛け・お掃除機能なし）14,300円／台（2台以上の注文は12,100円／台）、お掃除機能付き24,200円／台（2台以上は22,000円／台）、キッチン・浴室・レンジフードが各19,800円／式、トイレ9,900円／式です。複数箇所をまとめるセット料金と、2026年内の作業を対象にした大掃除キャンペーンのセット価格もあります（このページの「大掃除キャンペーン」の表を参照）。",
+        a: "公式サイトの通常価格（税込）は、エアコン（壁掛け・お掃除機能なし）14,300円／台（2台以上の注文は12,100円／台）、お掃除機能付き24,200円／台（2台以上は22,000円／台）、キッチン・浴室・レンジフードが各19,800円／式、トイレ9,900円／式です。複数箇所をまとめるセット料金と、2027年1月6日〜31日の作業が2,200円引きになる大掃除キャンペーンのセット価格もあります（このページの「大掃除キャンペーン」の表を参照）。",
         src: "https://www.osoujihonpo.com/house-cleaning/faq/price_payment/",
         checked: "2026-12-24",
       },
@@ -491,7 +491,7 @@ export default async function BrandPage({ params }: { params: Promise<{ brand: s
               ))}
               {brand === "osoujihonpo" && (
                 <li>
-                  ・公式サイトの通常価格（税込）です。2026年内と2027年1月の作業を対象にしたセット価格は
+                  ・公式サイトの通常価格（税込）です。2027年1月6日〜31日の作業を対象にしたセット価格は
                   <a href="#yearend" className="underline text-primary">大掃除キャンペーンの表</a>をご覧ください。
                 </li>
               )}
@@ -560,14 +560,14 @@ export default async function BrandPage({ params }: { params: Promise<{ brand: s
       {brand === "osoujihonpo" && (
         <section className="container mx-auto px-4 pb-8 max-w-4xl" id="yearend">
           <div className="card p-6">
-            <h2 className="text-xl font-bold text-ink mb-3">おそうじ本舗の大掃除キャンペーン（2026年内・2027年1月の作業）</h2>
+            <h2 className="text-xl font-bold text-ink mb-3">おそうじ本舗の大掃除キャンペーン（2027年1月の作業）</h2>
             <p className="text-sm text-ink-soft leading-relaxed mb-3">
-              公式の「大掃除キャンペーン」のセット価格（税込）です。2027年1月6日〜31日の作業を指定すると「オフピーク割」でさらに2,200円引きになります。申込時に「オフピーク割」の選択（電話の場合は希望の申し出）が必要です。
+              公式の「大掃除キャンペーン」のセット価格（税込）です。公式の表示価格は2026年内の作業を対象にしたもので、2027年1月6日〜31日の作業を指定すると「オフピーク割」でさらに2,200円引きになります。1月1日〜5日と2月以降の作業の価格は、公式のページに記載がありません。申込時に「オフピーク割」の選択（電話の場合は希望の申し出）が必要です。
             </p>
             <div className="overflow-x-auto">
               <table className="table">
                 <thead>
-                  <tr><th>セット</th><th>内容</th><th>2026年内の作業</th><th>1月6日〜31日の作業（当サイト計算）</th></tr>
+                  <tr><th>セット</th><th>内容</th><th>公式の表示価格（2026年内の作業・終了）</th><th>1月6日〜31日の作業（当サイト計算）</th></tr>
                 </thead>
                 <tbody>
                   {HONPO_YEAREND_SETS.map(([name, content, price, off]) => (
@@ -585,7 +585,7 @@ export default async function BrandPage({ params }: { params: Promise<{ brand: s
               <li>・オフピーク割の対象はこのキャンペーンのセットのみで、単品のサービスは対象外</li>
               <li>・セット内のエアコンは、2台以上の注文で1台あたりの料金が下がる「まとめ割」の対象外</li>
               <li>
-                ・公式サイトの見積もり依頼で使える歳末感謝クーポン（2,200円引き・利用期限は2026年12月25日）は、オフピーク割と併用可。クーポンの対象は2027年3月末までの作業で、年末は混み合うため作業日が1月以降になる場合があると案内されています（
+                ・公式サイトの見積もり依頼で使えた歳末感謝クーポン（2,200円引き）は、2026年12月25日で利用期限が終わりました。期限までに使った場合の対象は2027年3月末までの作業で、オフピーク割と併用可と案内されています（
                 <a href="https://www.osoujihonpo.com/info/news/2026-1210-01/" className="underline text-primary" target="_blank" rel="noopener noreferrer">公式のお知らせ</a>）
               </li>
             </ul>
@@ -605,7 +605,7 @@ export default async function BrandPage({ params }: { params: Promise<{ brand: s
             <p className="text-xs text-muted mt-3">
               出典：
               <a href="https://www.osoujihonpo.com/campaign/yearend-oosouji/" className="underline" target="_blank" rel="noopener noreferrer">おそうじ本舗「大掃除キャンペーン」</a>
-              と各サービスページ（{HONPO_HUB_CHECKED}確認）。サービス内容と価格は予告なく変更する場合があると記載されています。
+              （2027-01-01確認）と各サービスページ（{HONPO_HUB_CHECKED}確認）。サービス内容と価格は予告なく変更する場合があると記載されています。
             </p>
           </div>
         </section>
