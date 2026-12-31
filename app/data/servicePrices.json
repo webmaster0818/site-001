@@ -301,19 +301,6 @@
  "aircon_auto": {
   "rows": [
    {
-    "company": "あなたの町のハウスクリーニング屋さん",
-    "href": "/review/machino-housecleaning/",
-    "price": "+6,600円(税込)〜",
-    "unit": "お掃除機能付きエアコン1台（壁掛け料金への加算）",
-    "notes": "壁掛け12,100円(税込)〜に加算",
-    "sources": [
-     "https://machino-housecleaning.com/service/air-conditioner/"
-    ],
-    "checkedAt": "2026-12-05",
-    "taxIn": 6600,
-    "market": false
-   },
-   {
     "company": "ハートクリーニング",
     "href": "/review/heart-cleaning/",
     "price": "17,380円（税込）",
@@ -536,6 +523,19 @@
     "market": false
    },
    {
+    "company": "あなたの町のハウスクリーニング屋さん",
+    "href": "/review/machino-housecleaning/",
+    "price": "+6,600円(税込)〜",
+    "unit": "お掃除機能付きエアコン1台（壁掛け料金への加算）",
+    "notes": "壁掛け12,100円(税込)〜に加算",
+    "sources": [
+     "https://machino-housecleaning.com/service/air-conditioner/"
+    ],
+    "checkedAt": "2026-12-05",
+    "taxIn": null,
+    "market": false
+   },
+   {
     "company": "ミガクる（MIGXL）",
     "href": "/review/migxl/",
     "price": "15,300円/1台",
@@ -578,9 +578,9 @@
   "companies": 19,
   "checkedAt": "2026-12-30",
   "stats": {
-   "n": 14,
-   "min": 6600,
-   "median": 19800,
+   "n": 13,
+   "min": 17380,
+   "median": 20900,
    "max": 26400
   }
  },

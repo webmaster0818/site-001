@@ -1268,5 +1268,6 @@ GSC実数診断:
 - **仕組み**: `app/data/priceRanges.ts` が servicePrices.json からビルド時に最安・中央値・最高・社数を出す（18社）。料金を直すときは従来どおり scripts/svcprice の TSV → gen-service-prices.py。集計から外すもの＝相場表示（ミツモア・ユアマイスター）・特別価格（「特別価格／感謝価格／期間限定価格」と書かれた行）・税込か不明・空室限定・加算額の行。アールクリーニングの期限つき価格は元から入らないので 1/1 の差し替えで幅は動かない
 - **公式照合（12/31 09:18〜09:21・curl 既定UA・200・robots 許可）**: 13社は集計に使う全額が一致＝`RECHECKED_COMPANIES`（この頁だけの確認日。servicePrices.json の確認日は他の頁に出るため動かしていない）。おそうじLabo はレンジフード（公式トップは「9,800円〜」のみ）を確認できず 12/5 のまま。東京ガス（robots.txt が 503）・ベアーズ（料金が HTML に無い）・ナックダスキン・クリーンクルー（開いていない）も 12/5 のまま
 - セット料金は8社・19通りを単品合計と比較（`SET_ROWS`・差 7.4〜22.2%）。集計できない「ガスコンロ単独」「浴室＋洗面所」等の幅は載せない
-- ⚠️ 未修正（観測中〜1/13）: servicePrices.json の aircon_auto の最安 6,600円は「あなたの町」の**加算額**（壁掛け料金に足す額）を最安に数えた誤り＝guide-detail 3頁に「最安 6,600円」と出る。gen-service-prices.py の comparable で `+` 始まりを外す。同じ旧相場は TOP・layout・ランキング3頁・エリア頁に残る
+- ✅ 同日 10時台に訂正: guide-detail 3頁（aircon-water-leak・aircon-not-cooling・aircon-cleaning-spray）の「お掃除機能付き 最安 6,600円」は「あなたの町」の**加算額**を最安に数えた誤り → `ServicePriceTable.tsx` の aircon_auto は /price/ と同じ `PRICE_RANGES` を使う（15社・最安 17,380・中央値 20,900・最高 26,400円）。gen-service-prices.py も `+` 始まりの行を集計対象から外した
+- ⚠️ 未修正: 同じ旧相場は TOP・layout・ランキング3頁・/faq/・エリア頁に残る（1/13 の判定後に判断）
 - precheck 全項目OK・計測リンク不変・sitemap lastmod は /price/ の1件

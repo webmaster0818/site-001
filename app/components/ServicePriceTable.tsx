@@ -1,5 +1,6 @@
 import Link from "next/link";
 import PRICES from "@/app/data/servicePrices.json";
+import { PRICE_RANGES } from "@/app/data/priceRanges";
 
 // 各社の公式料金ページで確認した料金（scripts/gen-service-prices.py → app/data/servicePrices.json）
 // 確認日は行ごとに出す（2026-12-30）。見出しに一番新しい1社の日付を出すと、全社をその日に確認したように読めるため
@@ -46,12 +47,19 @@ const host = (u: string) => {
 export function ServicePriceSection({ svcKey, label }: { svcKey: string; label: string }) {
   const svc = DATA[svcKey];
   if (!svc) return null;
+  // お掃除機能付きは /price/ と同じ集計を使う（2026-12-31: 加算額 6,600円を最安に数えていた誤りの訂正）
+  const shared = svcKey === "aircon_auto" ? PRICE_RANGES.airconAuto : null;
   return (
     <section className="mb-8" id={`price-${svcKey}`}>
       <h3 className="font-bold mb-2">
         {label}：公式サイトに料金を掲載している{svc.companies}社
       </h3>
-      {svc.stats && (
+      {shared && (
+        <p className="text-sm mb-2">
+          税込の基本料金が比べられる{shared.list.length}社では、最安 {yen(shared.min)}・中央値 {yen(shared.median)}・最高 {yen(shared.max)}です（各社の最も安い区分で集計。通常価格より安い特別価格と、壁掛け料金への加算額は含みません）。
+        </p>
+      )}
+      {!shared && svc.stats && (
         <p className="text-sm mb-2">
           税込の基本料金が比べられる{svc.stats.n}社では、最安 {yen(svc.stats.min)}・中央値 {yen(svc.stats.median)}・最高 {yen(svc.stats.max)}です（各社の最も安い区分で集計）。
         </p>

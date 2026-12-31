@@ -68,6 +68,7 @@ for r in rows:
     is_market = "相場" in r["price"]
     unit = r["unit_condition"].strip()
     comparable = (v is not None and not is_market and not any(w in (unit + r["price"]) for w in UNIT_WORDS)
+                  and not (r["service"] in STAT_SERVICES and r["price"].strip().startswith(("+", "＋")))  # 他の料金への加算額は総額ではない
                   and "単独" not in r["price"] and "セット" not in r["notes"][:20])
     svc["rows"].append({
         "company": DISPLAY.get(r["company"], r["company"]),
