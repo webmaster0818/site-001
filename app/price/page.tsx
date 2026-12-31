@@ -3,6 +3,7 @@ import { Metadata } from "next";
 import {Sparkles, DollarSign, TrendingUp, Info } from "lucide-react";
 import { withPageSocial } from "../siteOpenGraph";
 import { PriceTopAnswer } from "../components/OosoujiPriceAnswer";
+import { CHECKED_GROUPS, COMPANY_COUNT, EXCLUDED, PRICE_RANGES as R, SET_CHECKED, SET_ROWS, setRate, type Range } from "../data/priceRanges";
 
 export const metadata: Metadata = withPageSocial({
   title: "ハウスクリーニング料金相場一覧【エアコン・浴室・キッチン】 | クリーンナビ",
@@ -13,39 +14,41 @@ export const metadata: Metadata = withPageSocial({
   },
 });
 
-// 料金相場データ
-const PRICE_DATA = [
+const yen = (n: number) => n.toLocaleString("ja-JP");
+const jpDate = (d: string) => {
+ const [y, m, day] = d.split("-").map(Number);
+ return `${y}年${m}月${day}日`;
+};
+const RATES = SET_ROWS.map(setRate);
+
+// 2026-12-31: 出典のない相場の幅をやめ、各社の公式料金データ（app/data/servicePrices.json）の集計に差し替え。集計できない項目（ガスコンロ単独など）は載せない
+const PRICE_DATA: { service: string; category: string; prices: { type: string; range: Range }[]; notes: string }[] = [
  {
  service: "エアコンクリーニング",
  category: "aircon",
  prices: [
- {type: "壁掛けエアコン（通常タイプ）", price: "8,000〜15,000円"},
- {type: "お掃除機能付きエアコン", price: "15,000〜25,000円"},
- {type: "業務用エアコン（天井埋込型）", price: "20,000〜40,000円"},
+ {type: "壁掛けエアコン（お掃除機能なし・1台）", range: R.airconWall},
+ {type: "壁掛けエアコン（お掃除機能付き・1台）", range: R.airconAuto},
+ {type: "天井埋込エアコン（家庭用・お掃除機能なし・1台）", range: R.airconCeiling},
  ],
- notes: "※2台目以降の割引を設けている業者があります。繁忙期（5〜8月）は料金が上がる場合があります。",
+ notes: "※2台目以降の割引を設けている業者があります。ワンヒッターは、5〜7月と12月は1台・1か所あたり3,300円が加算されると公式サイトに記載しています（2026年12月31日確認）。",
  },
  {
  service: "浴室クリーニング",
  category: "bathroom",
  prices: [
- {type: "浴室のみ", price: "15,000〜20,000円"},
- {type: "浴室+洗面所", price: "20,000〜28,000円"},
- {type: "浴室+トイレ", price: "22,000〜30,000円"},
- {type: "浴室+洗面所+トイレ", price: "28,000〜38,000円"},
+ {type: "浴室のみ", range: R.bath},
  ],
- notes: "※カビ除去、防カビコーティングは追加料金が発生する場合があります。",
+ notes: "※浴室の広さで追加料金が発生する業者があります。洗面所・トイレと合わせた料金は、下の「セット料金と単品合計の比較」をご覧ください。",
  },
  {
  service: "キッチンクリーニング",
  category: "kitchen",
  prices: [
- {type: "キッチン全体", price: "12,000〜18,000円"},
- {type: "換気扇・レンジフード", price: "10,000〜16,000円"},
- {type: "ガスコンロ", price: "6,000〜10,000円"},
- {type: "キッチン+換気扇セット", price: "18,000〜28,000円"},
+ {type: "キッチン（換気扇を除く）", range: R.kitchen},
+ {type: "レンジフード", range: R.rangehood},
  ],
- notes: "※固着した油汚れがある場合は、追加料金が発生することがあります。",
+ notes: "※キッチンはI型など各社の基本の区分の料金です。L型・アイランド型や間口の広いキッチンは追加料金になる業者があります。",
  },
 ];
 
@@ -109,9 +112,12 @@ export default function PricePage() {
  <section className="py-12 bg-white">
  <div className="container mx-auto px-4">
  <div className="max-w-5xl mx-auto">
- <h3 className="text-3xl font-bold text-gray-900 text-center mb-12">
+ <h3 className="text-3xl font-bold text-gray-900 text-center mb-6">
  サービス別料金相場
  </h3>
+ <p className="text-gray-700 mb-8">
+ 当サイトが各社の公式料金ページで確認した料金を集計し、{COMPANY_COUNT}社の最安から最高までの幅と中央値を掲載しています。金額は税込で、1社に複数の区分がある場合は最も安い区分を使っています。
+ </p>
 
  <div className="space-y-8">
  {PRICE_DATA.map((service, idx) =>(
@@ -135,10 +141,15 @@ export default function PricePage() {
  {service.prices.map((item, i) =>(
  <div
  key={i}
- className="flex items-center justify-between py-3 border-b last:border-b-0"
+ className="py-3 border-b last:border-b-0"
  >
+ <div className="flex flex-wrap items-center justify-between gap-x-4">
  <div className="font-medium text-gray-900">{item.type}</div>
- <div className="text-xl font-bold text-green-600">{item.price}</div>
+ <div className="text-xl font-bold text-green-600">{yen(item.range.min)}〜{yen(item.range.max)}円</div>
+ </div>
+ <p className="text-sm text-gray-700 mt-1">
+ 中央値 {yen(item.range.median)}円・{item.range.list.length}社の集計（{item.range.list.map((x) => `${x.company} ${yen(x.yen)}円`).join("、")}）
+ </p>
  </div>
  ))}
  </div>
@@ -151,6 +162,21 @@ export default function PricePage() {
  </div>
  </div>
  ))}
+ </div>
+
+ <div className="mt-8 text-sm text-gray-700 space-y-2">
+ <p className="font-bold text-gray-900">集計の元にした会社と確認日</p>
+ <ul className="space-y-1">
+ {CHECKED_GROUPS.map((g) => (
+ <li key={g.date}>{jpDate(g.date)}確認：{g.companies.join("、")}</li>
+ ))}
+ </ul>
+ <p>
+ 次の料金は集計に含めていません。見積もりサイトなどの「相場」表示（{EXCLUDED.market.join("、")}）、通常価格より安い特別価格の表示（{EXCLUDED.special.join("、")}の該当メニュー）、税込か税抜かの記載を確認できない料金（{EXCLUDED.tax.join("、")}の該当メニュー）、空室の清掃に限る料金（{EXCLUDED.vacant.join("、")}）です。
+ </p>
+ <p>
+ 出張費・駐車場代・諸経費が別にかかる業者や、対応地域が限られる業者を含みます。ご依頼の前に、各社の公式サイトで最新の料金をご確認ください。
+ </p>
  </div>
  </div>
  </div>
@@ -201,8 +227,38 @@ export default function PricePage() {
  複数箇所をまとめて依頼
  </h4>
  <p className="text-gray-700">
- エアコン+浴室など、複数箇所をセットで依頼すると割引が適用される場合があります。
- 総額で10〜20%程度安くなる場合もあります。
+ 複数の箇所や台数をまとめると、単品の合計より安いセット料金になる業者があります。
+ 当サイトが公式料金を確認した{new Set(SET_ROWS.map((r) => r.company)).size}社・{SET_ROWS.length}通りの組み合わせでは、単品合計との差は{Math.min(...RATES)}〜{Math.max(...RATES)}%でした（{SET_CHECKED}確認）。
+ </p>
+ <h5 id="set-price" className="font-bold text-gray-900 mt-4 mb-2">セット料金と単品合計の比較（税込）</h5>
+ <div className="overflow-x-auto">
+ <table className="table table-sm text-sm bg-white">
+ <thead>
+ <tr>
+ <th>組み合わせ</th>
+ <th>業者</th>
+ <th>単品の合計</th>
+ <th>セット料金</th>
+ <th>差</th>
+ </tr>
+ </thead>
+ <tbody>
+ {SET_ROWS.map((r) => (
+ <tr key={r.combo + r.company}>
+ <td>{r.combo}</td>
+ <td>
+ {r.company}（<a href={r.url} target="_blank" rel="nofollow noopener noreferrer" className="underline text-primary">公式</a>）
+ </td>
+ <td className="whitespace-nowrap">{yen(r.single)}円{r.from ? "〜" : ""}</td>
+ <td className="whitespace-nowrap">{yen(r.set)}円{r.from ? "〜" : ""}</td>
+ <td className="whitespace-nowrap">−{yen(r.single - r.set)}円（{setRate(r)}%）</td>
+ </tr>
+ ))}
+ </tbody>
+ </table>
+ </div>
+ <p className="text-xs text-gray-600 mt-2">
+ 差の割合は、各社の公式料金をもとに当サイトで計算しました。ミニメイド・サービスは、このほかに諸経費1,100円（税込）がかかります。おそうじ革命は、洗面所とトイレを合わせて1点と数えます。
  </p>
  </div>
 
