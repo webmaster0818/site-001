@@ -187,7 +187,7 @@ const SRC2 = {
 const BATHTUB_PRICES: DiyGuide["prices"] = [
   { brand: "おそうじ本舗", menu: "風呂・浴室クリーニング（浴槽・壁面・床・天井など。約2時間）", price: "19,800円／式", src: HONPO_BATH },
   { brand: "おそうじ本舗", menu: "エプロン内部洗浄（浴室エプロンを外して内部を洗浄するオプション）", price: "＋3,300円／式", src: HONPO_BATH },
-  { brand: "おそうじ本舗", menu: "浴室（風呂釜）の追い焚き配管除菌クリーニング", price: "22,000円／式", src: HONPO_BATH },
+  { brand: "おそうじ本舗", menu: "浴室（風呂釜）の追い焚き配管除菌クリーニング（浴室クリーニングのオプション。単品は25,300円／式）", price: "22,000円／式", src: HONPO_BATH },
   { brand: "ダスキン", menu: "浴室1室（床面積3m²・高さ2.4m未満）", price: "22,000円", src: DUSKIN_BATH },
   { brand: "ダスキン", menu: "浴槽エプロン内部クリーニング（浴室クリーニングとセットの場合）", price: "＋5,060円", src: DUSKIN_BATH },
   { brand: "ダスキン", menu: "浴槽追いだき配管内除菌クリーニング（オプション）", price: "＋6,600円", src: DUSKIN_BATH },
