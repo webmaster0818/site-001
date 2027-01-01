@@ -20,26 +20,26 @@ company	service	offered	price	unit_condition	notes	source_url	checked_at
 カジタク	sofa	no			ハウスクリーニング一覧にソファのメニューなし	https://www.kajitaku.com/house-cleaning/	2026-12-05
 カジタク	whole_house	yes	31,680円	空室クリーニング 1R・1K 25㎡以下（税込価格表）	お部屋に荷物が無い場合のサービス。間取り・延床面積別：1LDK 39,600円〜、2DK・2LDK 63,360円〜、3DK・3LDK 95,040円〜、4DK・4LDK 158,400円〜、5LDK戸建最大190,080円（いずれも税込価格欄）	https://www.kajitaku.com/kuushitsu/index.html	2026-12-05
 カジタク	ventilation_fan	yes	3,300円	浴室換気扇（浴室クリーニングのオプション）	トイレ換気扇もトイレ・洗面所クリーニングのオプション3,300円。単独注文不可	https://www.kajitaku.com/house-cleaning/	2026-12-05
-ベアーズ	aircon_wall	yes	14,190円（税込）	家庭用壁掛けエアコン 通常タイプ1台	料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。キャンペーン価格の設定なし（campaignWorkingFee空）	https://www.happy-bears.com/houseclean/aircon/	2026-12-05
-ベアーズ	aircon_auto	yes	21,780円（税込）	家庭用壁掛けエアコン お掃除機能付き1台	料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/aircon/	2026-12-05
-ベアーズ	aircon_ceiling	yes	31,240円（税込）	家庭用埋め込みエアコン 1・2方向（通常タイプ）	家庭用4方向（通常）35,090円／1・2方向（お掃除機能付き）46,640円／4方向（お掃除機能付き）50,490円。業務用埋め込み36,520〜59,290円。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/aircon_embedded	2026-12-05
-ベアーズ	aircon_outdoor	yes	+5,500円（税込）	室外機（エアコンクリーニングのオプション）	壁掛け・埋め込みエアコンのオプション。単独メニューなし	https://www.happy-bears.com/houseclean/aircon/	2026-12-05
-ベアーズ	bath	yes	19,910円（税込）	バスルーム（2帖以下）通常タイプ	2帖以上は1帖追加毎に3,300円加算。2点ユニットバス27,280円・3点ユニットバス34,650円。7,700円未満（税込）のみの依頼は別途5,500円（税込）。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/bath/	2026-12-05
-ベアーズ	bath_kama	yes	29,700円（税込）	追い焚き配管洗浄 通常タイプ	ジェットバスタイプ73,700円。浴室クリーニングのオプションとしても+29,700円（税込）。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/furogama	2026-12-05
-ベアーズ	kitchen	yes	18,920円（税込）	I型キッチン	L型24,200円／U型29,370円。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/kitchen/	2026-12-05
-ベアーズ	rangehood	yes	17,600円（税込）	換気扇（シロッコファン／プロペラ）のクリーニング	シロッコ・プロペラとも同額。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/fan/	2026-12-05
-ベアーズ	toilet	yes	10,340円（税込）	トイレ 通常タイプ	基本作業にトイレ換気扇カバーを含む。3点ユニットバス34,650円。7,700円未満（税込）のみの依頼は別途5,500円（税込）。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/toilet	2026-12-05
-ベアーズ	washroom	yes	10,340円（税込）	洗面所 通常タイプ	2点ユニットバス27,280円・3点ユニットバス34,650円。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/lavatory	2026-12-05
-ベアーズ	washing_machine	yes	23,540円（税込）	洗濯機・洗濯槽 タテ型	暮らしサポートサービス枠のメニュー（ハウスクリーニング一覧に掲載）。ページ内比較表にも「縦型：23,540円」。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/kurashi/cleaning/washing-machine	2026-12-05
-ベアーズ	washing_machine	yes	35,170円（税込）	洗濯機・洗濯槽 ドラム式	ページ内比較表にも「ドラム型：35,170円」。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/kurashi/cleaning/washing-machine	2026-12-05
-ベアーズ	balcony	yes	13,200円（税込）	ベランダのクリーニング（2帖まで）	2帖以上は1帖追加ごとに1,100円（税込）、10帖以上は10帖ごとに11,000円（税込）。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/veranda	2026-12-05
-ベアーズ	window	yes	7,370円（税込）	窓・サッシのクリーニング（基本料金。窓の単位は明記なし）	オプション：腰高窓一式（窓2枚・網戸1枚・サッシ）+5,280円／小窓一式+2,640円／出窓一式+7,370円（いずれも税込）。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/window	2026-12-05
-ベアーズ	screen	yes	7,370円（税込）	窓・網戸・サッシクリーニングに含む	網戸単独メニューなし。窓一式（窓2枚・網戸1枚・サッシ）単位のオプション加算	https://www.happy-bears.com/houseclean/window	2026-12-05
-ベアーズ	floor_wax	yes	16,500円（税込）	床・フローリング洗浄+ワックス（20㎡まで）	20㎡以上は1㎡追加ごと990円（税込）。剥離洗浄+ワックスは29,700円（20㎡超は1㎡ごと1,980円）。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/floor/	2026-12-05
-ベアーズ	carpet	yes	25,300円（税込）	敷き詰めタイプ20㎡まで／ラグタイプ10㎡まで	暮らしサポートサービス枠。シミ抜き+6,875円等のオプションあり。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/kurashi/cleaning/carpet	2026-12-05
-ベアーズ	sofa	yes	要見積	ソファークリーニング	料金欄は「要見積」（暮らしサポートサービス枠）	https://www.happy-bears.com/kurashi/cleaning/sofa	2026-12-05
-ベアーズ	whole_house	yes	30,800円（税込）	引っ越し前後・空室 マンション・アパート20㎡以下 1R／1K	「Aエリア」料金表。1DK 36,300円／1LDK・2DK 56,100円／2LDK・3DK 75,900円／3LDK・4DK 97,900円／戸建2LDK・3DK 113,850円／91㎡以上は要見積（税込）。プランAPI上は「要見積」表示もあり	https://www.happy-bears.com/houseclean/all/	2026-12-05
-ベアーズ	whole_house	yes	46,200円（税込）	居住中の全体清掃（最小区分・約300分）	30㎡以下1LDK 54,450円／50㎡以下 84,150円／75㎡以下 113,850円／90㎡以下 146,850円／戸建 170,775円〜／91㎡以上は要見積（税込）。最小区分の面積表記は取得テキストで確認できず	https://www.happy-bears.com/houseclean/allclean/	2026-12-05
+ベアーズ	aircon_wall	yes	14,190円（税込）	家庭用壁掛けエアコン 通常タイプ1台	料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。キャンペーン価格の設定なし（campaignWorkingFee空）	https://www.happy-bears.com/houseclean/aircon/	2027-01-01
+ベアーズ	aircon_auto	yes	21,780円（税込）	家庭用壁掛けエアコン お掃除機能付き1台	料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/aircon/	2027-01-01
+ベアーズ	aircon_ceiling	yes	31,240円（税込）	家庭用埋め込みエアコン 1・2方向（通常タイプ）	家庭用4方向（通常）35,090円／1・2方向（お掃除機能付き）46,640円／4方向（お掃除機能付き）50,490円。業務用埋め込み36,520〜59,290円。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/aircon_embedded	2027-01-01
+ベアーズ	aircon_outdoor	yes	+5,500円（税込）	室外機（エアコンクリーニングのオプション）	壁掛け・埋め込みエアコンのオプション。単独メニューなし	https://www.happy-bears.com/houseclean/aircon/	2027-01-01
+ベアーズ	bath	yes	19,910円（税込）	バスルーム（2帖以下）通常タイプ	2帖以上は1帖追加毎に3,300円加算。2点ユニットバス27,280円・3点ユニットバス34,650円。7,700円未満（税込）のみの依頼は別途5,500円（税込）。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/bath/	2027-01-01
+ベアーズ	bath_kama	yes	29,700円（税込）	追い焚き配管洗浄 通常タイプ	ジェットバスタイプ73,700円。浴室クリーニングのオプションとしても+29,700円（税込）。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/furogama	2027-01-01
+ベアーズ	kitchen	yes	18,920円（税込）	I型キッチン	L型24,200円／U型29,370円。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/kitchen/	2027-01-01
+ベアーズ	rangehood	yes	17,600円（税込）	換気扇（シロッコファン／プロペラ）のクリーニング	シロッコ・プロペラとも同額。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/fan/	2027-01-01
+ベアーズ	toilet	yes	10,340円（税込）	トイレ 通常タイプ	基本作業にトイレ換気扇カバーを含む。3点ユニットバス34,650円。7,700円未満（税込）のみの依頼は別途5,500円（税込）。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/toilet	2027-01-01
+ベアーズ	washroom	yes	10,340円（税込）	洗面所 通常タイプ	2点ユニットバス27,280円・3点ユニットバス34,650円。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/lavatory	2027-01-01
+ベアーズ	washing_machine	yes	23,540円（税込）	洗濯機・洗濯槽 タテ型	暮らしサポートサービス枠のメニュー（ハウスクリーニング一覧に掲載）。ページ内比較表にも「縦型：23,540円」。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/kurashi/cleaning/washing-machine	2027-01-01
+ベアーズ	washing_machine	yes	35,170円（税込）	洗濯機・洗濯槽 ドラム式	ページ内比較表にも「ドラム型：35,170円」。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/kurashi/cleaning/washing-machine	2027-01-01
+ベアーズ	balcony	yes	13,200円（税込）	ベランダのクリーニング（2帖まで）	2帖以上は1帖追加ごとに1,100円（税込）、10帖以上は10帖ごとに11,000円（税込）。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/veranda	2027-01-01
+ベアーズ	window	yes	7,370円（税込）	窓・サッシのクリーニング（基本料金。窓の単位は明記なし）	オプション：腰高窓一式（窓2枚・網戸1枚・サッシ）+5,280円／小窓一式+2,640円／出窓一式+7,370円（いずれも税込）。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/window	2027-01-01
+ベアーズ	screen	yes	7,370円（税込）	窓・網戸・サッシクリーニングに含む	網戸単独メニューなし。窓一式（窓2枚・網戸1枚・サッシ）単位のオプション加算	https://www.happy-bears.com/houseclean/window	2027-01-01
+ベアーズ	floor_wax	yes	16,500円（税込）	床・フローリング洗浄+ワックス（20㎡まで）	20㎡以上は1㎡追加ごと990円（税込）。剥離洗浄+ワックスは29,700円（20㎡超は1㎡ごと1,980円）。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/houseclean/floor/	2027-01-01
+ベアーズ	carpet	yes	25,300円（税込）	敷き詰めタイプ20㎡まで／ラグタイプ10㎡まで	暮らしサポートサービス枠。シミ抜き+6,875円等のオプションあり。料金は公式API（/api/v1/…/plans）からJS描画され「（税込）」付きで表示。	https://www.happy-bears.com/kurashi/cleaning/carpet	2027-01-01
+ベアーズ	sofa	yes	要見積	ソファークリーニング	料金欄は「要見積」（暮らしサポートサービス枠）	https://www.happy-bears.com/kurashi/cleaning/sofa	2027-01-01
+ベアーズ	whole_house	yes	30,800円（税込）	引っ越し前後・空室 マンション・アパート20㎡以下 1R／1K	「Aエリア」料金表。1DK 36,300円／1LDK・2DK 56,100円／2LDK・3DK 75,900円／3LDK・4DK 97,900円／戸建2LDK・3DK 113,850円／91㎡以上は要見積（税込）。プランAPI上は「要見積」表示もあり	https://www.happy-bears.com/houseclean/all/	2027-01-01
+ベアーズ	whole_house	yes	46,200円（税込）	居住中の全体清掃 マンション1R／1K（約360分）	20㎡以下の料金。30㎡以下1LDK 54,450円／50㎡以下 84,150円／75㎡以下 113,850円／90㎡以下 146,850円／戸建 75㎡以下 170,775円・90㎡以下 220,275円／91㎡以上は要見積（税込）	https://www.happy-bears.com/houseclean/allclean/	2027-01-01
 ベアーズ	ventilation_fan	no			浴室・トイレ換気扇の単独メニューなし。浴室クリーニング基本作業に換気扇の表面・フィルター清掃、トイレクリーニングに換気扇カバーを含む	https://www.happy-bears.com/houseclean/bath/	2026-12-05
 CaSy（カジー）	aircon_wall	yes	13,200円(税込)	標準タイプ1台	ページ表記「通常料金」。2台目以降2,200円引き。一覧ページは「13,200円〜（税込）」。駐車場がない場合は別途駐車料金（東京23区内1,980円・その他990円（税込））。	https://casy.co.jp/service/housecleaning/air-conditioner	2026-12-05
 CaSy（カジー）	aircon_auto	yes	21,780円(税込)	お掃除ロボ付きタイプ1台	2台目以降2,200円引き。一覧ページは「21,780円〜（税込）」。駐車場がない場合は別途駐車料金（東京23区内1,980円・その他990円（税込））。	https://casy.co.jp/service/housecleaning/air-conditioner	2026-12-05

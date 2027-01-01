@@ -75,18 +75,18 @@ company	service	offered	price	unit_condition	notes	source_url	checked_at
 ワンヒッター	sofa	no			料金一覧（エアコン・水まわり・洗濯機）に該当メニューなし。「メニューに無い場所もご相談ください」と記載	https://one-hitter.jp/menu/	2026-12-05
 ワンヒッター	whole_house	no			料金一覧（エアコン・水まわり・洗濯機）に該当メニューなし。「メニューに無い場所もご相談ください」と記載	https://one-hitter.jp/menu/	2026-12-05
 ワンヒッター	ventilation_fan	no			料金一覧（エアコン・水まわり・洗濯機）に該当メニューなし。「メニューに無い場所もご相談ください」と記載	https://one-hitter.jp/menu/	2026-12-05
-おそうじLabo	aircon_wall	yes	9,800円（税込）	ノーマルタイプエアコン1台（通常価格）	初回限定8,800円、2台目以降7,800円/台。「このページを見た方限定の価格」と表記。対応エリアは大阪府・兵庫県の一部のみ。初回限定は通常価格から1,000円引き	https://osojilabo.com/	2026-12-05
-おそうじLabo	aircon_auto	yes	18,000円（税込）	お掃除機能付きエアコン1台（通常価格）	初回限定17,000円、2台目以降16,000円/台。対応エリアは大阪府・兵庫県の一部のみ。初回限定は通常価格から1,000円引き	https://osojilabo.com/	2026-12-05
-おそうじLabo	aircon_ceiling	yes	13,800円（税込）	家庭用天井埋め込み型エアコン1台（通常価格）	初回限定12,800円、2台目以降11,800円/台。業務用天井埋め込み・天井吊り下げ26,000円	https://osojilabo.com/	2026-12-05
-おそうじLabo	aircon_outdoor	yes	+3,300円（税込）	室外機洗浄（エアコンのオプション）1台	業務用大型室外機+8,800円	https://osojilabo.com/	2026-12-05
-おそうじLabo	bath	yes	15,000円（税込）	お風呂	対応エリアは大阪府・兵庫県の一部のみ。初回限定は通常価格から1,000円引き	https://osojilabo.com/	2026-12-05
-おそうじLabo	kitchen	yes	15,000円（税込）	キッチン	対応エリアは大阪府・兵庫県の一部のみ。初回限定は通常価格から1,000円引き	https://osojilabo.com/	2026-12-05
-おそうじLabo	rangehood	yes	15,000円（税込）	換気扇 レンジフードタイプ	プロペラタイプ9,800円	https://osojilabo.com/	2026-12-05
-おそうじLabo	toilet	yes	8,000円（税込）	トイレ	対応エリアは大阪府・兵庫県の一部のみ。初回限定は通常価格から1,000円引き	https://osojilabo.com/	2026-12-05
-おそうじLabo	washroom	yes	8,000円（税込）	洗面所	対応エリアは大阪府・兵庫県の一部のみ。初回限定は通常価格から1,000円引き	https://osojilabo.com/	2026-12-05
-おそうじLabo	balcony	yes	7,000円（税込）	ベランダ・バルコニー 10平米あたり	対応エリアは大阪府・兵庫県の一部のみ。初回限定は通常価格から1,000円引き	https://osojilabo.com/	2026-12-05
-おそうじLabo	window	yes	要お見積もり	窓・サッシ	金額の記載なし	https://osojilabo.com/	2026-12-05
-おそうじLabo	whole_house	yes	14,000円（税込）	空室クリーニング 1R・1K	1DK 21,000円／1LDK 25,000円／2LDK 35,000円／3LDK 50,000円／4LDK 70,000円。在室クリーニングは1R・1K 18,000円〜4LDK 75,000円	https://osojilabo.com/	2026-12-05
+おそうじLabo	aircon_wall	yes	9,800円（税込）	ノーマルタイプエアコン1台（通常価格）	初回限定8,800円、2台目以降7,800円/台。「このページを見た方限定の価格」と表記。対応エリアは大阪府・兵庫県の一部のみ。初回限定は通常価格から1,000円引き	https://osojilabo.com/	2027-01-01
+おそうじLabo	aircon_auto	yes	18,000円（税込）	お掃除機能付きエアコン1台（通常価格）	初回限定17,000円、2台目以降16,000円/台。対応エリアは大阪府・兵庫県の一部のみ。初回限定は通常価格から1,000円引き	https://osojilabo.com/	2027-01-01
+おそうじLabo	aircon_ceiling	yes	13,800円（税込）	家庭用天井埋め込み型エアコン1台（通常価格）	初回限定12,800円、2台目以降11,800円/台。業務用天井埋め込み・天井吊り下げ26,000円	https://osojilabo.com/	2027-01-01
+おそうじLabo	aircon_outdoor	yes	+3,300円（税込）	室外機洗浄（エアコンのオプション）1台	業務用大型室外機+8,800円	https://osojilabo.com/	2027-01-01
+おそうじLabo	bath	yes	15,000円（税込）	お風呂	対応エリアは大阪府・兵庫県の一部のみ。初回限定は通常価格から1,000円引き	https://osojilabo.com/	2027-01-01
+おそうじLabo	kitchen	yes	15,000円（税込）	キッチン	対応エリアは大阪府・兵庫県の一部のみ。初回限定は通常価格から1,000円引き	https://osojilabo.com/	2027-01-01
+おそうじLabo	rangehood	yes	15,000円（税込）	換気扇 レンジフードタイプ	プロペラタイプ9,800円	https://osojilabo.com/	2027-01-01
+おそうじLabo	toilet	yes	8,000円（税込）	トイレ	対応エリアは大阪府・兵庫県の一部のみ。初回限定は通常価格から1,000円引き	https://osojilabo.com/	2027-01-01
+おそうじLabo	washroom	yes	8,000円（税込）	洗面所	対応エリアは大阪府・兵庫県の一部のみ。初回限定は通常価格から1,000円引き	https://osojilabo.com/	2027-01-01
+おそうじLabo	balcony	yes	7,000円（税込）	ベランダ・バルコニー 10平米あたり	対応エリアは大阪府・兵庫県の一部のみ。初回限定は通常価格から1,000円引き	https://osojilabo.com/	2027-01-01
+おそうじLabo	window	yes	要お見積もり	窓・サッシ	金額の記載なし	https://osojilabo.com/	2027-01-01
+おそうじLabo	whole_house	yes	14,000円（税込）	空室クリーニング 1R・1K	1DK 21,000円／1LDK 25,000円／2LDK 35,000円／3LDK 50,000円／4LDK 70,000円。在室クリーニングは1R・1K 18,000円〜4LDK 75,000円	https://osojilabo.com/	2027-01-01
 おそうじLabo	bath_kama	no			公式トップの料金欄（エアコン・水回り・その他ハウスクリーニング）に該当メニューなし	https://osojilabo.com/	2026-12-05
 おそうじLabo	washing_machine	no			公式トップの料金欄（エアコン・水回り・その他ハウスクリーニング）に該当メニューなし	https://osojilabo.com/	2026-12-05
 おそうじLabo	screen	no			公式トップの料金欄（エアコン・水回り・その他ハウスクリーニング）に該当メニューなし	https://osojilabo.com/	2026-12-05
