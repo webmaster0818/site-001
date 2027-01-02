@@ -94,25 +94,25 @@ company	service	offered	price	unit_condition	notes	source_url	checked_at
 おそうじLabo	carpet	no			公式トップの料金欄（エアコン・水回り・その他ハウスクリーニング）に該当メニューなし	https://osojilabo.com/	2026-12-05
 おそうじLabo	sofa	no			公式トップの料金欄（エアコン・水回り・その他ハウスクリーニング）に該当メニューなし	https://osojilabo.com/	2026-12-05
 おそうじLabo	ventilation_fan	no			公式トップの料金欄（エアコン・水回り・その他ハウスクリーニング）に該当メニューなし	https://osojilabo.com/	2026-12-05
-お掃除マスター	aircon_wall	yes	9,000円~	エアコン（タイプ区分の記載なし）	業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）	https://osoji-master.info/service/index.html	2026-12-05
-お掃除マスター	bath	yes	12,600円~	バスルーム	業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）	https://osoji-master.info/service/index.html	2026-12-05
-お掃除マスター	kitchen	yes	8,000円~	キッチン	業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）	https://osoji-master.info/service/index.html	2026-12-05
-お掃除マスター	rangehood	yes	8,000円~	換気扇・レンジフード	業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）	https://osoji-master.info/service/index.html	2026-12-05
-お掃除マスター	toilet	yes	8,000円~	トイレ	業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）	https://osoji-master.info/service/index.html	2026-12-05
-お掃除マスター	washroom	yes	8,000円~	洗面台	業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）	https://osoji-master.info/service/index.html	2026-12-05
-お掃除マスター	washing_machine	yes	12,600円~	洗濯機（縦型/ドラムの区分記載なし）	業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）	https://osoji-master.info/service/index.html	2026-12-05
-お掃除マスター	window	yes	1,000円~/1枚	ガラス・サッシ 1枚	業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）	https://osoji-master.info/service/index.html	2026-12-05
-お掃除マスター	floor_wax	yes	1,000円~/1帖	カーペット・フローリング 1帖	カーペットと共通の料金表記。業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）	https://osoji-master.info/service/index.html	2026-12-05
-お掃除マスター	carpet	yes	1,000円~/1帖	カーペット・フローリング 1帖	フローリングと共通の料金表記。業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）	https://osoji-master.info/service/index.html	2026-12-05
-お掃除マスター	aircon_auto	no			サービスご案内（料金一覧）に該当メニューなし	https://osoji-master.info/service/index.html	2026-12-05
-お掃除マスター	aircon_ceiling	no			サービスご案内（料金一覧）に該当メニューなし	https://osoji-master.info/service/index.html	2026-12-05
-お掃除マスター	aircon_outdoor	no			サービスご案内（料金一覧）に該当メニューなし	https://osoji-master.info/service/index.html	2026-12-05
-お掃除マスター	bath_kama	no			サービスご案内（料金一覧）に該当メニューなし	https://osoji-master.info/service/index.html	2026-12-05
-お掃除マスター	balcony	no			サービスご案内（料金一覧）に該当メニューなし	https://osoji-master.info/service/index.html	2026-12-05
-お掃除マスター	screen	no			サービスご案内（料金一覧）に該当メニューなし	https://osoji-master.info/service/index.html	2026-12-05
-お掃除マスター	sofa	no			サービスご案内（料金一覧）に該当メニューなし	https://osoji-master.info/service/index.html	2026-12-05
-お掃除マスター	whole_house	no			サービスご案内（料金一覧）に該当メニューなし	https://osoji-master.info/service/index.html	2026-12-05
-お掃除マスター	ventilation_fan	no			サービスご案内（料金一覧）に該当メニューなし	https://osoji-master.info/service/index.html	2026-12-05
+お掃除マスター	aircon_wall	yes	9,000円~	エアコン（タイプ区分の記載なし）	業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）	https://osoji-master.info/service/index.html	2027-01-02
+お掃除マスター	bath	yes	12,600円~	バスルーム	業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）	https://osoji-master.info/service/index.html	2027-01-02
+お掃除マスター	kitchen	yes	8,000円~	キッチン	業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）	https://osoji-master.info/service/index.html	2027-01-02
+お掃除マスター	rangehood	yes	8,000円~	換気扇・レンジフード	業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）	https://osoji-master.info/service/index.html	2027-01-02
+お掃除マスター	toilet	yes	8,000円~	トイレ	業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）	https://osoji-master.info/service/index.html	2027-01-02
+お掃除マスター	washroom	yes	8,000円~	洗面台	業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）	https://osoji-master.info/service/index.html	2027-01-02
+お掃除マスター	washing_machine	yes	12,600円~	洗濯機（縦型/ドラムの区分記載なし）	業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）	https://osoji-master.info/service/index.html	2027-01-02
+お掃除マスター	window	yes	1,000円~/1枚	ガラス・サッシ 1枚	網戸の掃除も料金に含む（FAQ）。業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）	https://osoji-master.info/service/index.html	2027-01-02
+お掃除マスター	floor_wax	yes	1,000円~/1帖	カーペット・フローリング 1帖	カーペットと共通の料金表記。業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）	https://osoji-master.info/service/index.html	2027-01-02
+お掃除マスター	carpet	yes	1,000円~/1帖	カーペット・フローリング 1帖	フローリングと共通の料金表記。業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）	https://osoji-master.info/service/index.html	2027-01-02
+お掃除マスター	aircon_auto	no			サービスご案内（料金一覧）に該当メニューなし	https://osoji-master.info/service/index.html	2027-01-02
+お掃除マスター	aircon_ceiling	unknown		天吊りタイプ	FAQに、機種によっては対応できないため見積もりで確認と記載。料金の記載なし	https://osoji-master.info/question/index.html	2027-01-02
+お掃除マスター	aircon_outdoor	yes	単独の清掃料金記載なし	室外機（床据え置き型）	FAQに、屋根や壁などに吊り下げた室外機は対応できないと記載	https://osoji-master.info/question/index.html	2027-01-02
+お掃除マスター	bath_kama	no			サービスご案内（料金一覧）に該当メニューなし	https://osoji-master.info/service/index.html	2027-01-02
+お掃除マスター	balcony	no			サービスご案内（料金一覧）に該当メニューなし	https://osoji-master.info/service/index.html	2027-01-02
+お掃除マスター	screen	yes	単独の清掃料金記載なし	網戸	FAQに、ガラス・サッシの料金に網戸の掃除も含むと記載	https://osoji-master.info/question/index.html	2027-01-02
+お掃除マスター	sofa	no			サービスご案内（料金一覧）に該当メニューなし	https://osoji-master.info/service/index.html	2027-01-02
+お掃除マスター	whole_house	no			サービスご案内（料金一覧）に該当メニューなし	https://osoji-master.info/service/index.html	2027-01-02
+お掃除マスター	ventilation_fan	no			サービスご案内（料金一覧）に該当メニューなし	https://osoji-master.info/service/index.html	2027-01-02
 風呂釜洗浄キレイユ	bath	yes	17,600円（税込）	バスルームクリーニング（一式）	2帖以上は1帖あたり3,100円加算。エプロン内部高圧洗浄（本体セット）4,400円。本部・加盟店で対応し店舗により料金が異なる場合あり	https://kireiyu.com/menu/bathcleaning.php	2026-12-05
 風呂釜洗浄キレイユ	bath_kama	yes	22,000円（税込）	風呂釜洗浄（追い焚き配管）単品	他メニューとのセット利用19,800円。本部・加盟店で対応し店舗により料金が異なる場合あり	https://kireiyu.com/menu/kireiyu.php	2026-12-05
 風呂釜洗浄キレイユ	aircon_wall	no			浴室まわり専門（メニュー一覧は風呂釜洗浄・バスルーム・浴室コーティング・鏡コーティングのみ）	https://kireiyu.com/menu/	2026-12-05
@@ -132,25 +132,25 @@ company	service	offered	price	unit_condition	notes	source_url	checked_at
 風呂釜洗浄キレイユ	sofa	no			浴室まわり専門（メニュー一覧は風呂釜洗浄・バスルーム・浴室コーティング・鏡コーティングのみ）	https://kireiyu.com/menu/	2026-12-05
 風呂釜洗浄キレイユ	whole_house	no			浴室まわり専門（メニュー一覧は風呂釜洗浄・バスルーム・浴室コーティング・鏡コーティングのみ）	https://kireiyu.com/menu/	2026-12-05
 風呂釜洗浄キレイユ	ventilation_fan	no			浴室まわり専門（メニュー一覧は風呂釜洗浄・バスルーム・浴室コーティング・鏡コーティングのみ）	https://kireiyu.com/menu/	2026-12-05
-あなたの町のハウスクリーニング屋さん	aircon_wall	yes	12,100円(税込)〜	壁掛けエアコン1台目	期間限定価格（期限の記載なし。トップでは¥14,300〜(税込)と併記）。2台目11,000円(税込)〜。「〜」付きは見積りで確定と記載	https://machino-housecleaning.com/service/air-conditioner/	2026-12-05
-あなたの町のハウスクリーニング屋さん	aircon_auto	yes	+6,600円(税込)〜	お掃除機能付きエアコン1台（壁掛け料金への加算）	壁掛け12,100円(税込)〜に加算	https://machino-housecleaning.com/service/air-conditioner/	2026-12-05
-あなたの町のハウスクリーニング屋さん	aircon_ceiling	yes	27,500円(税込)〜	天井埋込式 1・2方向タイプ1台	4方向タイプも27,500円(税込)〜。2台目以降26,400円(税込)〜	https://machino-housecleaning.com/service/air-conditioner/	2026-12-05
-あなたの町のハウスクリーニング屋さん	aircon_outdoor	yes	4,378円(税込)〜	室外機洗浄（エアコンのオプション）	エアコン洗浄料金表のオプション項目	https://machino-housecleaning.com/service/air-conditioner/	2026-12-05
-あなたの町のハウスクリーニング屋さん	bath	yes	14,300円(税込)〜	浴室 一台	「〜」付きは見積りで確定と記載	https://machino-housecleaning.com/service/bathroom/	2026-12-05
-あなたの町のハウスクリーニング屋さん	bath_kama	unknown		追い焚き配管洗浄（浴室クリーニングのオプション）	浴室ページに「オプションの追い焚き配管で徹底洗浄」と記載があるが料金表に金額の記載なし	https://machino-housecleaning.com/service/bathroom/	2026-12-05
-あなたの町のハウスクリーニング屋さん	kitchen	yes	16,500円(税込)〜	キッチンセットプラン 一式	「〜」付きは見積りで確定と記載	https://machino-housecleaning.com/service/kitchen/	2026-12-05
-あなたの町のハウスクリーニング屋さん	rangehood	yes	14,300円(税込)〜	レンジフード 一台	「〜」付きは見積りで確定と記載	https://machino-housecleaning.com/service/range-food/	2026-12-05
-あなたの町のハウスクリーニング屋さん	toilet	yes	9,350円(税込)〜	トイレ 一台	「〜」付きは見積りで確定と記載	https://machino-housecleaning.com/service/toilet/	2026-12-05
-あなたの町のハウスクリーニング屋さん	washroom	yes	8,250円(税込)〜	洗面台 一台	「〜」付きは見積りで確定と記載	https://machino-housecleaning.com/service/washstand/	2026-12-05
-あなたの町のハウスクリーニング屋さん	balcony	yes	17,600円(税込)〜	バルコニー高圧洗浄 15平米以下	15平米以上は要見積もり	https://machino-housecleaning.com/service/balcony/	2026-12-05
-あなたの町のハウスクリーニング屋さん	window	yes	3,300円(税込)〜	掃き出し窓 1枚	天窓5,500円〜／腰高窓2,200円〜／小窓1,650円〜（各1枚）	https://machino-housecleaning.com/service/window/	2026-12-05
-あなたの町のハウスクリーニング屋さん	screen	yes	単独の清掃料金記載なし	網戸	窓・サッシクリーニングの説明に網戸清掃を含むが料金表は窓のみ。網戸の張り替え3,300円(税込)	https://machino-housecleaning.com/service/window/	2026-12-05
-あなたの町のハウスクリーニング屋さん	floor_wax	yes	16,500円(税込)/20㎡以下	WAX 20㎡以下	1㎡毎+715円。剥離作業22,000円/20㎡以下（1㎡毎+1,210円）	https://machino-housecleaning.com/service/floor/	2026-12-05
-あなたの町のハウスクリーニング屋さん	whole_house	yes	33,000円(税込)～	まるごとクリーニング マンション・アパート在宅 1R/1K（〜4LDK 106,700円）	空室の場合1R/1K 22,000円～4LDK 92,400円。一戸建て在宅2LDK 73,700円～4LDK 148,500円・空室66,000円～115,500円。トップの一覧は「24,200円(税込)〜/1R」と表示（料金表と不一致）	https://machino-housecleaning.com/service/all/	2026-12-05
-あなたの町のハウスクリーニング屋さん	washing_machine	no			サービス一覧に該当メニューなし	https://machino-housecleaning.com/service/	2026-12-05
-あなたの町のハウスクリーニング屋さん	carpet	no			サービス一覧に該当メニューなし	https://machino-housecleaning.com/service/	2026-12-05
-あなたの町のハウスクリーニング屋さん	sofa	no			サービス一覧に該当メニューなし	https://machino-housecleaning.com/service/	2026-12-05
-あなたの町のハウスクリーニング屋さん	ventilation_fan	no			サービス一覧に該当メニューなし	https://machino-housecleaning.com/service/	2026-12-05
+あなたの町のハウスクリーニング屋さん	aircon_wall	yes	12,100円(税込)〜	壁掛けエアコン1台目	期間限定価格（期限の記載なし。トップでは¥14,300〜(税込)と併記）。2台目11,000円(税込)〜。「〜」付きは見積りで確定と記載	https://machino-housecleaning.com/service/air-conditioner/	2027-01-02
+あなたの町のハウスクリーニング屋さん	aircon_auto	yes	+6,600円(税込)〜	お掃除機能付きエアコン1台（壁掛け料金への加算）	壁掛け12,100円(税込)〜に加算	https://machino-housecleaning.com/service/air-conditioner/	2027-01-02
+あなたの町のハウスクリーニング屋さん	aircon_ceiling	yes	27,500円(税込)〜	天井埋込式 1・2方向タイプ1台	4方向タイプも27,500円(税込)〜。2台目以降26,400円(税込)〜	https://machino-housecleaning.com/service/air-conditioner/	2027-01-02
+あなたの町のハウスクリーニング屋さん	aircon_outdoor	yes	4,378円(税込)〜	室外機洗浄（エアコンのオプション）	エアコン洗浄料金表のオプション項目	https://machino-housecleaning.com/service/air-conditioner/	2027-01-02
+あなたの町のハウスクリーニング屋さん	bath	yes	14,300円(税込)〜	浴室 一台	「〜」付きは見積りで確定と記載	https://machino-housecleaning.com/service/bathroom/	2027-01-02
+あなたの町のハウスクリーニング屋さん	bath_kama	unknown		追い焚き配管洗浄（浴室クリーニングのオプション）	浴室ページに「オプションの追い焚き配管で徹底洗浄」と記載があるが料金表に金額の記載なし	https://machino-housecleaning.com/service/bathroom/	2027-01-02
+あなたの町のハウスクリーニング屋さん	kitchen	yes	16,500円(税込)〜	キッチンセットプラン 一式	「〜」付きは見積りで確定と記載	https://machino-housecleaning.com/service/kitchen/	2027-01-02
+あなたの町のハウスクリーニング屋さん	rangehood	yes	14,300円(税込)〜	レンジフード 一台	「〜」付きは見積りで確定と記載	https://machino-housecleaning.com/service/range-food/	2027-01-02
+あなたの町のハウスクリーニング屋さん	toilet	yes	9,350円(税込)〜	トイレ 一台	「〜」付きは見積りで確定と記載	https://machino-housecleaning.com/service/toilet/	2027-01-02
+あなたの町のハウスクリーニング屋さん	washroom	yes	8,250円(税込)〜	洗面台 一台	「〜」付きは見積りで確定と記載	https://machino-housecleaning.com/service/washstand/	2027-01-02
+あなたの町のハウスクリーニング屋さん	balcony	yes	17,600円(税込)〜	バルコニー高圧洗浄 15平米以下	15平米以上は要見積もり	https://machino-housecleaning.com/service/balcony/	2027-01-02
+あなたの町のハウスクリーニング屋さん	window	yes	3,300円(税込)〜	掃き出し窓 1枚	天窓5,500円〜／腰高窓2,200円〜／小窓1,650円〜（各1枚）	https://machino-housecleaning.com/service/window/	2027-01-02
+あなたの町のハウスクリーニング屋さん	screen	yes	単独の清掃料金記載なし	網戸	窓・サッシクリーニングの説明に網戸清掃を含むが料金表は窓のみ。網戸の張り替え3,300円(税込)	https://machino-housecleaning.com/service/window/	2027-01-02
+あなたの町のハウスクリーニング屋さん	floor_wax	yes	16,500円(税込)/20㎡以下	WAX 20㎡以下	1㎡毎+715円。剥離作業22,000円/20㎡以下（1㎡毎+1,210円）	https://machino-housecleaning.com/service/floor/	2027-01-02
+あなたの町のハウスクリーニング屋さん	whole_house	yes	33,000円(税込)～	まるごとクリーニング マンション・アパート在宅 1R/1K（〜4LDK 106,700円）	空室の場合1R/1K 22,000円～4LDK 92,400円。一戸建て在宅2LDK 73,700円～4LDK 148,500円・空室66,000円～115,500円。トップの一覧は「24,200円(税込)〜/1R」と表示（料金表と不一致）	https://machino-housecleaning.com/service/all/	2027-01-02
+あなたの町のハウスクリーニング屋さん	washing_machine	no			サービス一覧に該当メニューなし	https://machino-housecleaning.com/service/	2027-01-02
+あなたの町のハウスクリーニング屋さん	carpet	no			サービス一覧に該当メニューなし	https://machino-housecleaning.com/service/	2027-01-02
+あなたの町のハウスクリーニング屋さん	sofa	no			サービス一覧に該当メニューなし	https://machino-housecleaning.com/service/	2027-01-02
+あなたの町のハウスクリーニング屋さん	ventilation_fan	no			サービス一覧に該当メニューなし	https://machino-housecleaning.com/service/	2027-01-02
 ミツモア（エアコンクリーニング）	aircon_wall	yes	相場 7,500～9,000円	壁掛け（お掃除機能なし）全国	マッチング型。事業者ごとの見積もり。相場は「直近2年間の見積もり料金より算出（2026年11月29日更新）」。税込/税抜の表記なし	https://meetsmore.com/services/air-conditioner-cleaning	2026-12-05
 ミツモア（エアコンクリーニング）	aircon_auto	yes	相場 12,000～15,000円	壁掛け（お掃除機能付き）全国	マッチング型。事業者ごとの見積もり。相場は「直近2年間の見積もり料金より算出（2026年11月29日更新）」。税込/税抜の表記なし	https://meetsmore.com/services/air-conditioner-cleaning	2026-12-05
 ミツモア（エアコンクリーニング）	aircon_ceiling	yes	相場 16,000～20,000円	天井埋込1・2方向 全国	天井埋込4方向は相場18,000～25,000円。マッチング型。事業者ごとの見積もり。相場は「直近2年間の見積もり料金より算出（2026年11月29日更新）」。税込/税抜の表記なし	https://meetsmore.com/services/air-conditioner-cleaning	2026-12-05

@@ -76,7 +76,7 @@
     "sources": [
      "https://machino-housecleaning.com/service/air-conditioner/"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2027-01-02",
     "taxIn": 12100,
     "market": false
    },
@@ -245,7 +245,7 @@
     "sources": [
      "https://osoji-master.info/service/index.html"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2027-01-02",
     "taxIn": null,
     "market": false
    },
@@ -290,7 +290,7 @@
    }
   ],
   "companies": 20,
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "stats": {
    "n": 12,
    "min": 9680,
@@ -531,7 +531,7 @@
     "sources": [
      "https://machino-housecleaning.com/service/air-conditioner/"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2027-01-02",
     "taxIn": null,
     "market": false
    },
@@ -576,7 +576,7 @@
    }
   ],
   "companies": 19,
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "stats": {
    "n": 13,
    "min": 17380,
@@ -726,7 +726,7 @@
     "sources": [
      "https://machino-housecleaning.com/service/air-conditioner/"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2027-01-02",
     "taxIn": 27500,
     "market": false
    },
@@ -836,7 +836,7 @@
    }
   ],
   "companies": 17,
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "stats": null
  },
  "aircon_outdoor": {
@@ -889,7 +889,7 @@
     "sources": [
      "https://machino-housecleaning.com/service/air-conditioner/"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2027-01-02",
     "taxIn": 4378,
     "market": false
    },
@@ -1077,7 +1077,7 @@
    }
   ],
   "companies": 17,
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "stats": null
  },
  "bath": {
@@ -1091,7 +1091,7 @@
     "sources": [
      "https://machino-housecleaning.com/service/bathroom/"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2027-01-02",
     "taxIn": 14300,
     "market": false
    },
@@ -1326,7 +1326,7 @@
     "sources": [
      "https://osoji-master.info/service/index.html"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2027-01-02",
     "taxIn": null,
     "market": false
    },
@@ -1371,7 +1371,7 @@
    }
   ],
   "companies": 20,
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "stats": {
    "n": 10,
    "min": 14300,
@@ -1813,7 +1813,7 @@
     "sources": [
      "https://osoji-master.info/service/index.html"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2027-01-02",
     "taxIn": null,
     "market": false
    },
@@ -1826,7 +1826,7 @@
     "sources": [
      "https://machino-housecleaning.com/service/kitchen/"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2027-01-02",
     "taxIn": null,
     "market": false
    },
@@ -1871,7 +1871,7 @@
    }
   ],
   "companies": 19,
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "stats": {
    "n": 13,
    "min": 15000,
@@ -1890,7 +1890,7 @@
     "sources": [
      "https://machino-housecleaning.com/service/range-food/"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2027-01-02",
     "taxIn": 14300,
     "market": false
    },
@@ -2112,7 +2112,7 @@
     "sources": [
      "https://osoji-master.info/service/index.html"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2027-01-02",
     "taxIn": null,
     "market": false
    },
@@ -2157,7 +2157,7 @@
    }
   ],
   "companies": 19,
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "stats": {
    "n": 13,
    "min": 14300,
@@ -2202,7 +2202,7 @@
     "sources": [
      "https://machino-housecleaning.com/service/toilet/"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2027-01-02",
     "taxIn": 9350,
     "market": false
    },
@@ -2397,7 +2397,7 @@
     "sources": [
      "https://osoji-master.info/service/index.html"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2027-01-02",
     "taxIn": null,
     "market": false
    },
@@ -2442,7 +2442,7 @@
    }
   ],
   "companies": 19,
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "stats": {
    "n": 12,
    "min": 8000,
@@ -2487,7 +2487,7 @@
     "sources": [
      "https://machino-housecleaning.com/service/washstand/"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2027-01-02",
     "taxIn": 8250,
     "market": false
    },
@@ -2682,7 +2682,7 @@
     "sources": [
      "https://osoji-master.info/service/index.html"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2027-01-02",
     "taxIn": null,
     "market": false
    },
@@ -2727,7 +2727,7 @@
    }
   ],
   "companies": 19,
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "stats": {
    "n": 11,
    "min": 8000,
@@ -3006,7 +3006,7 @@
     "sources": [
      "https://osoji-master.info/service/index.html"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2027-01-02",
     "taxIn": null,
     "market": false
    },
@@ -3064,7 +3064,7 @@
    }
   ],
   "companies": 11,
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "stats": null
  },
  "balcony": {
@@ -3130,7 +3130,7 @@
     "sources": [
      "https://machino-housecleaning.com/service/balcony/"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2027-01-02",
     "taxIn": 17600,
     "market": false
    },
@@ -3266,7 +3266,7 @@
    }
   ],
   "companies": 13,
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "stats": null
  },
  "window": {
@@ -3459,11 +3459,11 @@
     "href": "/review/osoujimaster/",
     "price": "1,000円~/1枚",
     "unit": "ガラス・サッシ 1枚",
-    "notes": "業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）",
+    "notes": "網戸の掃除も料金に含む（FAQ）。業者紹介型（加盟店スタッフが訪問）・現地見積り。税込/税抜の表記なし（FAQでは洗面台料金を「税抜き」と表記）",
     "sources": [
      "https://osoji-master.info/service/index.html"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2027-01-02",
     "taxIn": null,
     "market": false
    },
@@ -3476,7 +3476,7 @@
     "sources": [
      "https://machino-housecleaning.com/service/window/"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2027-01-02",
     "taxIn": null,
     "market": false
    },
@@ -3508,7 +3508,7 @@
    }
   ],
   "companies": 16,
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "stats": null
  },
  "screen": {
@@ -3698,7 +3698,7 @@
     "sources": [
      "https://machino-housecleaning.com/service/all/"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2027-01-02",
     "taxIn": 33000,
     "market": false
    },
@@ -3951,7 +3951,7 @@
    }
   ],
   "companies": 15,
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "stats": null
  },
  "ventilation_fan": {
@@ -4258,7 +4258,7 @@
     "sources": [
      "https://osoji-master.info/service/index.html"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2027-01-02",
     "taxIn": null,
     "market": false
    },
@@ -4271,7 +4271,7 @@
     "sources": [
      "https://machino-housecleaning.com/service/floor/"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2027-01-02",
     "taxIn": null,
     "market": false
    },
@@ -4303,7 +4303,7 @@
    }
   ],
   "companies": 14,
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "stats": null
  },
  "carpet": {
@@ -4382,7 +4382,7 @@
     "sources": [
      "https://osoji-master.info/service/index.html"
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2027-01-02",
     "taxIn": null,
     "market": false
    },
@@ -4401,7 +4401,7 @@
    }
   ],
   "companies": 6,
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "stats": null
  },
  "sofa": {
